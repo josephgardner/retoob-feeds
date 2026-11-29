@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.algoplay.retoob",
-  "versionCode": 15,
-  "versionName": "0.7.1",
-  "apkUrl": "https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.7.1-preview.1/retoob-tv-0.7.1-preview.1.apk",
+  "versionCode": 16,
+  "versionName": "0.7.2",
+  "apkUrl": "https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.7.2-preview.1/retoob-tv-0.7.2-preview.1.apk",
   "size": 3011834,
-  "sha256": "f032b9dacdea5a8dfeb6d08b3a6cb41a6e2d47b9d538cce82079520715d7cb41",
-  "notes": "Retoob TV 0.7.1 preview 1\n\nHome and Feeds avoid repeating freshness calculations for unchanged videos when feeds refresh or you switch sections.\n\nFresh Home shows its newest valid cached shelves while other saved feeds continue loading. Removed background work for the old combined-video Home feed.\n\nSaved subscriptions, hidden choices, source ordering and playback behavior are preserved. Install over the existing signed preview."
+  "sha256": "9b21d0c50ebff4b5d22f8c3f2c0b8c689501551a8033086aaf4fc06fdd0b110b",
+  "notes": "Retoob now opens at the front of Home on a fresh launch. Saved video shelves appear as soon as they are ready, and thumbnails and feed updates load in the background. After you move the remote, background updates respect your selection. Back from playback returns to the same card."
 }

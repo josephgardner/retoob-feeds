@@ -4,7 +4,7 @@
 
 Retoob is a video-feed viewer for **Android TV and Google TV**. Browse community-curated videos from across the web, follow the feeds you care about, and watch them from a remote-friendly interface. Your subscriptions are based on public, portable feeds rather than a single centralized video list.
 
-**[Download Retoob TV 0.5.0 preview 2 (APK)](https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.5.0-preview.2/retoob-tv-0.5.0-preview.2.apk)** · [Release notes and checksums](https://github.com/josephgardner/retoob-feeds/releases/tag/tv-v0.5.0-preview.2) · [Browse public feeds](https://algoplay.com/retoob-feeds/)
+**[Download Retoob TV 0.7.2 preview 1 (APK)](https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.7.2-preview.1/retoob-tv-0.7.2-preview.1.apk)** · [Release notes and checksums](https://github.com/josephgardner/retoob-feeds/releases/tag/tv-v0.7.2-preview.1) · [Browse public feeds](https://algoplay.com/retoob-feeds/)
 
 > **Preview:** Retoob is currently distributed here as an Android TV APK for sideloading. This repository contains the public feeds, publishing tools, documentation, and TV releases; the Android app's source is maintained separately.
 
@@ -23,17 +23,19 @@ Two real 1920×1080 captures from an Android TV emulator:
 
 ## Install on Android TV / Google TV
 
-1. [Download the preview APK](https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.5.0-preview.2/retoob-tv-0.5.0-preview.2.apk).
+1. [Download the preview APK](https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.7.2-preview.1/retoob-tv-0.7.2-preview.1.apk).
 2. Transfer the APK to your TV and open it with a file manager that can install APKs. If prompted, allow installation from that app in your TV's **Install unknown apps** settings. The exact menu names vary by device.
 3. Install and launch **Retoob**.
 
 **With ADB:** If your TV or emulator is connected and listed by `adb devices`, install from the folder containing the APK:
 
 ```sh
-adb install -r retoob-tv-0.5.0-preview.2.apk
+adb install -r retoob-tv-0.7.2-preview.1.apk
 ```
 
 The release page also offers `SHA256SUMS` to verify the downloaded file.
+
+If Retoob is already installed, open **Settings → Check for updates**.
 
 ## Get started
 
