@@ -36,8 +36,8 @@ publisher's chosen order. An empty feed uses `"items": []`.
 
 ### Document requirements
 
-- Serve the full list in a single response. Omit `next_url`, the JSON Feed
-  pagination field.
+- Serve the full list in a single response. Omit
+  <a id="feed-next-url" href="#feed-next-url">`next_url`</a>, the JSON Feed pagination field.
 - Encode the response as one UTF-8 JSON object. Keys must be unique within each
   object.
 - Include at most 1,000 cards. The response must fit within 10 MiB
@@ -56,45 +56,55 @@ U+0000 through U+001F. Never reuse a card ID for a different video.
 
 ### Required feed fields
 
-- `version` — `https://jsonfeed.org/version/1.1`
-- `title` — Nonblank plain-text list name
-- `feed_url` — Stable list identity and the effective URL of the successful response
+- <a id="feed-version" href="#feed-version">`version`</a> — `https://jsonfeed.org/version/1.1`
+- <a id="feed-title" href="#feed-title">`title`</a> — Nonblank plain-text list name
+- <a id="feed-url" href="#feed-url">`feed_url`</a>
+  — Stable list identity and the effective URL of the successful response
   after redirects, using the reader's normal HTTPS URL canonicalization
-- `items` — Complete ordered array of cards
-- `_retoob.profile` — `"b-draft-1"`
+- <a id="feed-items" href="#feed-items">`items`</a> — Complete ordered array of cards
+- <a id="feed-profile" href="#feed-profile">`_retoob.profile`</a> — `"b-draft-1"`
 
 ### Optional feed fields
 
-- `home_page_url` — HTTPS page for the feed
-- `description` — Plain-text summary
+- <a id="feed-home-page-url" href="#feed-home-page-url">`home_page_url`</a> — HTTPS page for the feed
+- <a id="feed-description" href="#feed-description">`description`</a> — Plain-text summary
 
 ### Required card fields
 
-- `id` — Stable card identity within the feed, preserved through edits and reordering
-- `title` — Nonblank plain-text card title
-- `url` — Human-facing HTTPS page for the card
-- `content_text` — Plain text, which may be empty
-- `_retoob.media_id` — Stable identity of the underlying video across feeds
-- `_retoob.playback` — Playback descriptor defined below
+- <a id="card-id" href="#card-id">`id`</a>
+  — Stable card identity within the feed, preserved through edits and reordering
+- <a id="card-title" href="#card-title">`title`</a> — Nonblank plain-text card title
+- <a id="card-url" href="#card-url">`url`</a> — Human-facing HTTPS page for the card
+- <a id="card-content-text" href="#card-content-text">`content_text`</a>
+  — Plain-text body of the card, such as a short description or context.
+  Use `""` for an empty body.
+- <a id="card-media-id" href="#card-media-id">`_retoob.media_id`</a>
+  — Stable identity of the underlying video across feeds
+- <a id="card-playback" href="#card-playback">`_retoob.playback`</a> — Playback descriptor defined below
 
 ### Optional card fields
 
-- `image` — HTTPS thumbnail URL
-- `date_published` — The card's publication time
-- `date_modified` — The card's modification time
-- `_retoob.recommendations` — Source occurrences, possibly empty
+- <a id="card-image" href="#card-image">`image`</a> — HTTPS thumbnail URL
+- <a id="card-date-published" href="#card-date-published">`date_published`</a>
+  — The card's publication time
+- <a id="card-date-modified" href="#card-date-modified">`date_modified`</a> — The card's modification time
+- <a id="card-recommendations" href="#card-recommendations">`_retoob.recommendations`</a>
+  — Source occurrences, possibly empty
 
 ## Playback
 
-Set item `_retoob.playback.mode` to one of these values.
+Set item <a id="playback-mode" href="#playback-mode">`_retoob.playback.mode`</a> to one of these values.
 
-- `direct` plays a media file or stream. Supply one JSON Feed `attachments`
-  entry with `url` and `mime_type`.
-- `external` opens a provider watch page. Supply a nonblank `playback.provider`
-  and the item’s `external_url`.
-- `web` opens a browser page using the item’s `external_url`.
-- `unavailable` displays the card without playback. The optional plain-text
-  `playback.reason` overrides the reader’s default reason.
+- <a id="playback-direct" href="#playback-direct">`direct`</a> plays a media file or stream. Supply one JSON Feed
+  <a id="card-attachments" href="#card-attachments">`attachments`</a> entry with
+  <a id="attachment-url" href="#attachment-url">`url`</a> and
+  <a id="attachment-mime-type" href="#attachment-mime-type">`mime_type`</a>.
+- <a id="playback-external" href="#playback-external">`external`</a> opens a provider watch page. Supply a nonblank
+  <a id="playback-provider" href="#playback-provider">`playback.provider`</a> and the item’s
+  <a id="card-external-url" href="#card-external-url">`external_url`</a>.
+- <a id="playback-web" href="#playback-web">`web`</a> opens a browser page using the item’s [`external_url`](#card-external-url).
+- <a id="playback-unavailable" href="#playback-unavailable">`unavailable`</a> displays the card without playback. The optional plain-text
+  <a id="playback-reason" href="#playback-reason">`playback.reason`</a> overrides the reader’s default reason.
 
 Publish MP4 as `video/mp4`, DASH as `application/dash+xml`, and HLS as
 `application/vnd.apple.mpegurl` or `application/x-mpegurl`. A YouTube
@@ -103,46 +113,62 @@ descriptor uses provider `youtube` and the canonical watch URL
 `media_id`. Choose playback handlers in the reader. When a valid descriptor
 has no supported handler, a reader may offer the human-facing item `url`.
 
-The optional `playback.start_seconds` defaults to zero. Offsets and durations
-are integers from 0 through 2,147,483,647. Write them as JSON integers without a
-decimal point or exponent.
+The optional <a id="playback-start-seconds" href="#playback-start-seconds">`playback.start_seconds`</a>
+defaults to zero. Offsets and durations are integers from 0 through 2,147,483,647.
+Write them as JSON integers without a decimal point or exponent.
 
 ## Creator, dates, and provenance
 
 ### Optional item `_retoob` fields
 
-- `creator` — Object with a nonblank `name` and optional HTTPS `url` for the media
+- <a id="card-creator" href="#card-creator">`creator`</a>
+  — Object with a nonblank `name` and optional HTTPS `url` for the media
   creator
-- `duration_seconds` — Video duration
-- `media_published_at` — Publication time of the underlying video
-- `sort_at` — Listed date for reader views that sort by date. If absent, use
+- <a id="card-duration-seconds" href="#card-duration-seconds">`duration_seconds`</a> — Video duration
+- <a id="card-media-published-at" href="#card-media-published-at">`media_published_at`</a>
+  — Publication time of the underlying video
+- <a id="card-sort-at" href="#card-sort-at">`sort_at`</a>
+  — Listed date for reader views that sort by date. If absent, use
   `date_published`. An explicit `null` means the listed date is unknown.
-- `date_basis` — `publication`, `recommendation`, `import`, or `unknown`. Use `unknown`
+- <a id="card-date-basis" href="#card-date-basis">`date_basis`</a>
+  — `publication`, `recommendation`, `import`, or `unknown`. Use `unknown`
   exactly when the listed date is unavailable. If omitted, use `publication` for a known
   listed date and `unknown` otherwise.
 
 ### Recommendation fields
 
-Each recommendation has an `id` unique within the card and a `basis`.
+Each recommendation has an <a id="recommendation-id" href="#recommendation-id">`id`</a> unique within the card
+and a <a id="recommendation-basis" href="#recommendation-basis">`basis`</a>.
 Use `mention` for a source post that links to the video and `explicit` for
 a deliberate recommendation. Use `inferred` or `unknown` where applicable.
 Keep separate occurrences when multiple posts link to one video.
 
 The following recommendation fields are optional.
 
-- `kind` — `manual`, `feed`, `playlist`, `community`, or `catalogue`. Defaults to
+- <a id="recommendation-kind" href="#recommendation-kind">`kind`</a>
+  — `manual`, `feed`, `playlist`, `community`, or `catalogue`. Defaults to
   `manual` for explicit recommendations and `feed` otherwise.
-- `attributed_to` — Display name
-- `attribution_url` — Attribution link. Include `attributed_to` when supplying this link.
-- `source_url` — Source link
-- `discussion_url` — Discussion link
-- `upstream_id` — Source's own occurrence ID
-- `note` — Plain-text note associated with this occurrence
-- `published_at` — Time of the recommendation, if recorded as such
-- `created_at` — Time the occurrence record was created
-- `source_date` — Upstream publication date object with `value` and `precision`
-- `date_untrusted` — Boolean marking uncertain date evidence. Defaults to false.
-- `start_seconds` — Playback offset associated with this occurrence. Defaults to zero.
+- <a id="recommendation-attributed-to" href="#recommendation-attributed-to">`attributed_to`</a>
+  — Display name
+- <a id="recommendation-attribution-url" href="#recommendation-attribution-url">`attribution_url`</a>
+  — Attribution link. Include `attributed_to` when supplying this link.
+- <a id="recommendation-source-url" href="#recommendation-source-url">`source_url`</a> — Source link
+- <a id="recommendation-discussion-url" href="#recommendation-discussion-url">`discussion_url`</a>
+  — Discussion link
+- <a id="recommendation-upstream-id" href="#recommendation-upstream-id">`upstream_id`</a>
+  — Source's own occurrence ID
+- <a id="recommendation-note" href="#recommendation-note">`note`</a>
+  — Plain-text note associated with this occurrence
+- <a id="recommendation-published-at" href="#recommendation-published-at">`published_at`</a>
+  — Time of the recommendation, if recorded as such
+- <a id="recommendation-created-at" href="#recommendation-created-at">`created_at`</a>
+  — Time the occurrence record was created
+- <a id="recommendation-source-date" href="#recommendation-source-date">`source_date`</a>
+  — Upstream publication date object with `value` and `precision`
+- <a id="recommendation-date-untrusted" href="#recommendation-date-untrusted">`date_untrusted`</a>
+  — Boolean marking uncertain date evidence. Defaults to false.
+- <a id="recommendation-start-seconds" href="#recommendation-start-seconds">`start_seconds`</a>
+  — Playback offset associated with this occurrence. Defaults to zero.
 
 ### Date and URL formats
 
@@ -193,7 +219,7 @@ Profile B uses distinct feed URLs and a separate reader cache namespace from
 URLs for readers and independent direct subscriptions.
 
 In a [version 1 collection](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.html), a publisher may add
-`replaces_url` to an entry with the new Profile B `url`. Use distinct new and
+<a id="collection-replaces-url" href="#collection-replaces-url">`replaces_url`</a> to an entry with the new Profile B `url`. Use distinct new and
 old URLs. Use each URL at most once as a target or predecessor and omit the
 predecessor as a target in the same collection. Those rules exclude chains,
 cycles, and conflicting replacements.
