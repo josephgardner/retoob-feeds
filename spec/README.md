@@ -15,6 +15,5 @@ Put these entries in order, then begin the introduction.
 - **Supersedes** and **Superseded by** link to the relevant versioned specs when applicable.
 - **Schemas** links to the feed and collection schemas and their human-readable references.
 
-Make defined field names link to their own anchors. Prefix the anchor with the
-object name when fields can share a name. Profile B uses `#feed-title` and
-`#card-title`, for example.
+Use section headings for permalinks within the draft. Link inherited fields
+to their sections in the JSON Feed specification.

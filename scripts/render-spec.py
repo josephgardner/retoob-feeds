@@ -3,6 +3,7 @@
 import argparse
 import html
 import pathlib
+import re
 
 import markdown2
 
@@ -25,8 +26,10 @@ main p, main li { line-height: 1.6; }
 table { border-collapse: collapse; margin: 1em 0; display: block; overflow-x: auto; }
 th, td { border: 1px solid #657184; padding: 6px 10px; text-align: left; vertical-align: top; }
 main code { color: #e6edf3; background: #28323f; border-radius: 4px; padding: 1px 4px; }
-main a[id] { scroll-margin-top: 1rem; }
-main a[id]:target code { outline: 2px solid var(--blue); outline-offset: 2px; }
+main :is(h2, h3, h4, h5, h6, a, span)[id] { scroll-margin-top: 1rem; }
+main :is(a, span)[id]:target code { outline: 2px solid var(--blue); outline-offset: 2px; }
+.section-permalink { font-size: .75em; margin-left: .25em; text-decoration: none; }
+.section-permalink:hover { text-decoration: underline; }
 main pre { color: #e6edf3; background: #1c232d; border: 1px solid #657184; padding: 14px; overflow-x: auto; }
 main pre code { color: inherit; background: transparent; padding: 0; }
 """
@@ -37,6 +40,11 @@ def render(source, output, site_root="../"):
     text = source.read_text()
     title = text.splitlines()[0].lstrip('# ').strip()
     body = markdown2.markdown(text, extras=['tables', 'fenced-code-blocks', 'header-ids'])
+    body = re.sub(
+        r'<(h[2-6]) id="([^"]+)">(.*?)</\1>',
+        r'<\1 id="\2">\3 <a class="section-permalink" href="#\2" aria-label="Section permalink">§</a></\1>',
+        body,
+    )
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text('<!doctype html><html lang="en"><meta charset="utf-8">'
                       '<meta name="viewport" content="width=device-width,initial-scale=1">'
