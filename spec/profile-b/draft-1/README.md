@@ -1,15 +1,24 @@
 # Retoob Feed Profile B, draft 1
 
-**Status:** Public draft. This version describes the `b-draft-1` format. A connector can publish a
-playable video list at any public HTTPS URL. Readers subscribe directly by URL,
-with no Retoob account, backend, or source-specific integration.
+**Project:** [Retoob repository on GitHub](https://github.com/josephgardner/retoob-feeds)
+
+**Status:** Public draft. This version describes the `b-draft-1` format.
 
 **Supersedes** [Profile 1](../../profile-1/).
 
+**Schemas:** [Feed](https://algoplay.com/retoob-feeds/schemas/retoob-feed-b-draft-1.schema.json)
+([reference](https://algoplay.com/retoob-feeds/schemas/retoob-feed-b-draft-1.schema.html)) ·
+[Collection](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.json)
+([reference](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.html))
+
+A connector can publish a playable video list at any public HTTPS URL. Readers
+subscribe directly by URL, with no Retoob account, backend, or source-specific
+integration.
+
 Feeds use [JSON Feed 1.1](https://www.jsonfeed.org/version/1.1/) with Retoob fields
-in `_retoob`. The [feed schema](https://algoplay.com/retoob-feeds/schemas/retoob-feed-b-draft-1.schema.json) checks
-document structure. This document also defines identity, refresh, safety, and
-migration rules. Publishers and readers may ignore unknown descriptive fields.
+in `_retoob`. The feed schema checks document structure. This document also
+defines identity, refresh, safety, and migration rules. Publishers and readers
+may ignore unknown descriptive fields.
 
 ## Feed and card identity
 
