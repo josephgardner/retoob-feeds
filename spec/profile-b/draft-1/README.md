@@ -51,7 +51,8 @@ U+0000 through U+001F. Never reuse a card ID for a different video.
 ### Optional card fields
 
 - `image` — HTTPS thumbnail URL
-- `date_published`, `date_modified` — The card's publication and modification times
+- `date_published` — The card's publication time
+- `date_modified` — The card's modification time
 - `_retoob.recommendations` — Source occurrences, possibly empty
 
 ## Playback
@@ -102,9 +103,10 @@ The following recommendation fields are optional.
 
 - `kind` — `manual`, `feed`, `playlist`, `community`, or `catalogue`. Defaults to
   `manual` for explicit recommendations and `feed` otherwise.
-- `attributed_to`, `attribution_url` — Display name and optional attribution link.
-  Supply the name when including the link.
-- `source_url`, `discussion_url` — Source and discussion links
+- `attributed_to` — Display name
+- `attribution_url` — Attribution link. Include `attributed_to` when supplying this link.
+- `source_url` — Source link
+- `discussion_url` — Discussion link
 - `upstream_id` — Source's own occurrence ID
 - `note` — Plain-text note associated with this occurrence
 - `published_at` — Time of the recommendation, if recorded as such
