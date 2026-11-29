@@ -38,7 +38,9 @@ def render(source, output, site_root="../"):
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text('<!doctype html><html lang="en"><meta charset="utf-8">'
                       '<meta name="viewport" content="width=device-width,initial-scale=1">'
-                      '<title>' + html.escape(title) + '</title><link rel="stylesheet" href="' + root + 'viewer.css">'
+                      '<title>' + html.escape(title) + '</title>'
+                      '<link rel="icon" href="' + root + 'favicon.svg" type="image/svg+xml" sizes="any">'
+                      '<link rel="stylesheet" href="' + root + 'viewer.css">'
                       '<style>' + STYLE + '</style><header><a href="' + root + '">Algoplay feeds</a><a href="' + REPOSITORY +
                       '">GitHub repository</a></header><main>' + body + '</main></html>\n')
 
