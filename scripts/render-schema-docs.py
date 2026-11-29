@@ -6,6 +6,11 @@ import pathlib
 import subprocess
 
 REPOSITORY = 'https://github.com/josephgardner/retoob-feeds'
+SPECIFICATIONS = {
+    'retoob-feed-v1.schema.json': '../spec/profile-1/',
+    'retoob-feed-b-draft-1.schema.json': '../spec/profile-b/draft-1/',
+    'retoob-directory-v1.schema.json': '../spec/profile-1/#8-feed-collections',
+}
 
 
 def render(source, output):
@@ -16,9 +21,11 @@ def render(source, output):
         text = page.read_text()
         if text.count('<h1>') != 1:
             raise ValueError('Unexpected schema page layout')
+        specification = SPECIFICATIONS.get(schema.name, '../spec/')
         links = ('<p class="schema-links" style="display:flex;flex-wrap:wrap;gap:0 1.5rem"><a href="' +
                  html.escape(schema.name, quote=True) + '">Raw JSON Schema</a><a href="' + REPOSITORY +
-                 '">GitHub repository</a><a href="../spec/">Specification</a><a href="../">Feed directory</a></p>')
+                 '">GitHub repository</a><a href="' + specification +
+                 '">Specification</a><a href="../">Feed directory</a></p>')
         page.write_text(text.replace('<h1>', links + '<h1>'))
 
 

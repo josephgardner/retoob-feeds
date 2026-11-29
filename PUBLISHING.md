@@ -68,7 +68,7 @@ The schema URI identifies the project-owned schema, independently of feed origin
 keep the canonical URI available even if the test publisher moves.
 
 GitHub Pages controls MIME types and caching: `.json` is `application/json`, which
-the TV reader accepts. [Profile 1](https://algoplay.com/retoob-feeds/spec/)
+the TV reader accepts. [Profile 1](https://algoplay.com/retoob-feeds/spec/profile-1/)
 specifies `application/feed+json`. [Profile B draft 1](https://algoplay.com/retoob-feeds/spec/profile-b/draft-1/)
 explicitly accepts `application/json` for static hosting. The original manual connector does not crawl arbitrary Git repositories.
 The separate HN and HackerTube source refreshes are described below.
