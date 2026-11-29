@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 44,
+    "revision": 45,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,129 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:dLgCkD23wdU",
+        "dateBasis": "publication",
+        "itemId": "dLgCkD23wdU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=dLgCkD23wdU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y87edb/",
+            "id": "reddit-documentaries-1y87edb",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1y87edb",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T06:06:32Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-29T06:06:32Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1y87edb/",
+      "date_published": "2026-11-29T06:06:32Z",
+      "external_url": "https://www.youtube.com/watch?v=dLgCkD23wdU",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/dLgCkD23wdU/",
+      "image": "https://i.ytimg.com/vi/dLgCkD23wdU/hqdefault.jpg",
+      "title": "Ghosts of True Freedom (2026) [00:29:44]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/dLgCkD23wdU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:iCMt7ynK9jg",
+        "dateBasis": "publication",
+        "itemId": "iCMt7ynK9jg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=iCMt7ynK9jg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y80arw/",
+            "id": "reddit-documentaries-1y80arw",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1y80arw",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-28T23:59:08Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-28T23:59:08Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1y80arw/",
+      "date_published": "2026-11-28T23:59:08Z",
+      "external_url": "https://www.youtube.com/watch?v=iCMt7ynK9jg",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/iCMt7ynK9jg/",
+      "image": "https://i.ytimg.com/vi/iCMt7ynK9jg/hqdefault.jpg",
+      "title": "Longstay (2009) [19:48] - Meral Uslu/Maria Mok: TBS, Dutch long-term, forensic psychiatric care.",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/iCMt7ynK9jg/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:UyRVWmSsYjM",
+        "dateBasis": "publication",
+        "itemId": "UyRVWmSsYjM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=UyRVWmSsYjM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y7w4y0/",
+            "id": "reddit-documentaries-1y7w4y0",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1y7w4y0",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-28T20:46:38Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-28T20:46:38Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1y7w4y0/",
+      "date_published": "2026-11-28T20:46:38Z",
+      "external_url": "https://www.youtube.com/watch?v=UyRVWmSsYjM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/UyRVWmSsYjM/",
+      "image": "https://i.ytimg.com/vi/UyRVWmSsYjM/hqdefault.jpg",
+      "title": "Informers: Hunting the Enemy Within (2025) - BBC investigation into Russia's serial denouncers and the fear they create [00:22:02]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/UyRVWmSsYjM/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:TDwbqZbNhE8",
@@ -232,47 +355,6 @@
       "image": "https://i.ytimg.com/vi/jqNqQfZNJTw/hqdefault.jpg",
       "title": "The Tic Tac: Navy Pilots Chased This Object in 2004 (2026) - The radar tracks, the intercept, the infrared video and the 2023 hearing in Congress, told with the real Navy footage and the pilot’s own words [00:13:28]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/jqNqQfZNJTw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:0tUzsUT933A",
-        "dateBasis": "publication",
-        "itemId": "0tUzsUT933A",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=0tUzsUT933A"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y7kocj/",
-            "id": "reddit-documentaries-1y7kocj",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1y7kocj",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-28T12:10:09Z"
-            }
-          }
-        ],
-        "revision": 44,
-        "sortAt": "2026-11-28T12:10:09Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1y7kocj/",
-      "date_published": "2026-11-28T12:10:09Z",
-      "external_url": "https://www.youtube.com/watch?v=0tUzsUT933A",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/0tUzsUT933A/",
-      "image": "https://i.ytimg.com/vi/0tUzsUT933A/hqdefault.jpg",
-      "title": "The Rise & Fall of Rocko's Modern Life Retro Television Episode 2 (2026) [1:22:07] Documentary Review",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/0tUzsUT933A/"
     },
     {
       "_retoob": {
@@ -21789,88 +21871,6 @@
       "image": "https://i.ytimg.com/vi/gGJJVl_FbCk/hqdefault.jpg",
       "title": "The Big Scary S Word (2021): A historical overview of American democratic socialism, from 1840s Wisconsin and Milwaukee's Sewer Socialists to the Bank of North Dakota [00:48:02]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/gGJJVl_FbCk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:we-F0Gi0Lqs",
-        "dateBasis": "publication",
-        "itemId": "we-F0Gi0Lqs",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=we-F0Gi0Lqs"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w5g61b/",
-            "id": "reddit-documentaries-1w5g61b",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w5g61b",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-02T17:00:26Z"
-            }
-          }
-        ],
-        "revision": 10,
-        "sortAt": "2026-09-02T17:00:26Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1w5g61b/",
-      "date_published": "2026-09-02T17:00:26Z",
-      "external_url": "https://www.youtube.com/watch?v=we-F0Gi0Lqs",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/we-F0Gi0Lqs/",
-      "image": "https://i.ytimg.com/vi/we-F0Gi0Lqs/hqdefault.jpg",
-      "title": "Sex for Grades (2019): Undercover inside Nigerian and Ghanaian universities [00:53:51]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/we-F0Gi0Lqs/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:h6cyR7c7t9Q",
-        "dateBasis": "publication",
-        "itemId": "h6cyR7c7t9Q",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=h6cyR7c7t9Q"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w5cflo/",
-            "id": "reddit-documentaries-1w5cflo",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w5cflo",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-02T14:46:28Z"
-            }
-          }
-        ],
-        "revision": 10,
-        "sortAt": "2026-09-02T14:46:28Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1w5cflo/",
-      "date_published": "2026-09-02T14:46:28Z",
-      "external_url": "https://www.youtube.com/watch?v=h6cyR7c7t9Q",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/h6cyR7c7t9Q/",
-      "image": "https://i.ytimg.com/vi/h6cyR7c7t9Q/hqdefault.jpg",
-      "title": "Not Everything is Black (2019) - Six blind people around the world are given a camera and asked to take pictures of anything they want. [00:56:51]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/h6cyR7c7t9Q/"
     }
   ],
   "title": "Documentaries",

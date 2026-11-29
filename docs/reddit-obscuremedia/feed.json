@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 47,
+    "revision": 48,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:8g-NMrQyp9U",
+        "dateBasis": "publication",
+        "itemId": "8g-NMrQyp9U",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=8g-NMrQyp9U"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y87r48/",
+            "id": "reddit-obscuremedia-1y87r48",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y87r48",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T06:26:53Z"
+            }
+          }
+        ],
+        "revision": 48,
+        "sortAt": "2026-11-29T06:26:53Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y87r48/",
+      "date_published": "2026-11-29T06:26:53Z",
+      "external_url": "https://www.youtube.com/watch?v=8g-NMrQyp9U",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/8g-NMrQyp9U/",
+      "image": "https://i.ytimg.com/vi/8g-NMrQyp9U/hqdefault.jpg",
+      "title": "A Vietnamese song: Ngày Sau Sẽ Ra Sao (1970)s?",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/8g-NMrQyp9U/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:TnoXEactSyY",
+        "dateBasis": "publication",
+        "itemId": "TnoXEactSyY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=TnoXEactSyY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y84hmn/",
+            "id": "reddit-obscuremedia-1y84hmn",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y84hmn",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T03:30:36Z"
+            }
+          }
+        ],
+        "revision": 48,
+        "sortAt": "2026-11-29T03:30:36Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y84hmn/",
+      "date_published": "2026-11-29T03:30:36Z",
+      "external_url": "https://www.youtube.com/watch?v=TnoXEactSyY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/TnoXEactSyY/",
+      "image": "https://i.ytimg.com/vi/TnoXEactSyY/hqdefault.jpg",
+      "title": "Yellowneck (1955) is a little-known adventure drama about Confederate deserters attempting to reach Cuba through the unforgiving Florida Everglades. An unusual and overlooked film that blends survival, history, and wilderness adventure.",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/TnoXEactSyY/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:tNKnDbD2EZM",
@@ -20989,88 +21071,6 @@
       "image": "https://i.ytimg.com/vi/53q-iNAj3JE/hqdefault.jpg",
       "title": "Briardoons - California Dreamin' (1970)",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/53q-iNAj3JE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:nuYfawy8xwI",
-        "dateBasis": "publication",
-        "itemId": "nuYfawy8xwI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=nuYfawy8xwI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w50r6c/",
-            "id": "reddit-obscuremedia-1w50r6c",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w50r6c",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-02T05:04:14Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-02T05:04:14Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w50r6c/",
-      "date_published": "2026-09-02T05:04:14Z",
-      "external_url": "https://www.youtube.com/watch?v=nuYfawy8xwI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/nuYfawy8xwI/",
-      "image": "https://i.ytimg.com/vi/nuYfawy8xwI/hqdefault.jpg",
-      "title": "Waltzing Matilda (1958) - an old Australian cartoon based on the song of the same name",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/nuYfawy8xwI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:LXlmfW9cVbU",
-        "dateBasis": "publication",
-        "itemId": "LXlmfW9cVbU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=LXlmfW9cVbU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w4y2um/",
-            "id": "reddit-obscuremedia-1w4y2um",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w4y2um",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-02T02:51:47Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-02T02:51:47Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w4y2um/",
-      "date_published": "2026-09-02T02:51:47Z",
-      "external_url": "https://www.youtube.com/watch?v=LXlmfW9cVbU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/LXlmfW9cVbU/",
-      "image": "https://i.ytimg.com/vi/LXlmfW9cVbU/hqdefault.jpg",
-      "title": "Bob Seger - Carol, Live (1971)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/LXlmfW9cVbU/"
     }
   ],
   "title": "Obscure finds",
