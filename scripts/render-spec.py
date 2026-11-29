@@ -30,15 +30,16 @@ main pre code { color: inherit; background: transparent; padding: 0; }
 """
 
 
-def render(source, output):
+def render(source, output, site_root="../"):
+    root = html.escape(site_root, quote=True)
     text = source.read_text()
     title = text.splitlines()[0].lstrip('# ').strip()
     body = markdown2.markdown(text, extras=['tables', 'fenced-code-blocks', 'header-ids'])
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text('<!doctype html><html lang="en"><meta charset="utf-8">'
                       '<meta name="viewport" content="width=device-width,initial-scale=1">'
-                      '<title>' + html.escape(title) + '</title><link rel="stylesheet" href="../viewer.css">'
-                      '<style>' + STYLE + '</style><header><a href="../">Algoplay feeds</a><a href="' + REPOSITORY +
+                      '<title>' + html.escape(title) + '</title><link rel="stylesheet" href="' + root + 'viewer.css">'
+                      '<style>' + STYLE + '</style><header><a href="' + root + '">Algoplay feeds</a><a href="' + REPOSITORY +
                       '">GitHub repository</a></header><main>' + body + '</main></html>\n')
 
 
@@ -46,5 +47,6 @@ if __name__ == '__main__':
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument('--source', type=pathlib.Path, required=True)
     p.add_argument('--output', type=pathlib.Path, required=True)
+    p.add_argument('--site-root', default='../', help='URL from this page to the feed directory')
     args = p.parse_args()
-    render(args.source, args.output)
+    render(args.source, args.output, args.site_root)

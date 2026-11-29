@@ -67,7 +67,8 @@ Want to look around? [Explore the public directory](https://algoplay.com/retoob-
 
 Retoob feeds are an open format: JSON Feed 1.1 with the Retoob profile 1 extension, plus an optional collection format for lists of feeds. Anyone can publish or read them without the app, a Retoob account or the feeds in this repository.
 
-- [Feed specification](https://algoplay.com/retoob-feeds/spec/) ([source](spec/README.md)): the rules for publishers and readers
+- [Profile B draft 1](https://algoplay.com/retoob-feeds/spec/profile-b/draft-1/) ([source](spec/profile-b/draft-1/README.md)) documents the format used by the default catalogue and includes examples.
+- [Profile 1 specification](https://algoplay.com/retoob-feeds/spec/) ([source](spec/README.md)) documents the original feed format.
 - [Feed schema](docs/schemas/retoob-feed-v1.schema.json) ([reference](https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.html))
 - [Collection schema](docs/schemas/retoob-directory-v1.schema.json) ([reference](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.html))
 - [Conformance checker](scripts/check-protocol.py)

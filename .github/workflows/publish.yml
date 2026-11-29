@@ -29,7 +29,7 @@ jobs:
         run: |
           python -m pip install -r scripts/requirements-protocol.txt
           python scripts/check-protocol.py docs/*/feed.json
-          python scripts/profile_b.py docs/pilots/profile-b/*/feed.json
+          python scripts/profile_b.py --schema spec/profile-b/draft-1/examples/*.json docs/pilots/profile-b/*/feed.json
       - name: Build legacy HTML routes outside the Git tree
         run: python scripts/prepare-pages.py --source docs --output "$RUNNER_TEMP/retoob-pages"
       - name: Render the specification and schema reference outside the Git tree
@@ -37,6 +37,9 @@ jobs:
           python -m pip install -r scripts/requirements-docs.txt
           python scripts/render-schema-docs.py --source docs/schemas --output "$RUNNER_TEMP/retoob-pages/schemas"
           python scripts/render-spec.py --source spec/README.md --output "$RUNNER_TEMP/retoob-pages/spec/index.html"
+          draft=spec/profile-b/draft-1
+          python scripts/render-spec.py --source "$draft/README.md" --output "$RUNNER_TEMP/retoob-pages/$draft/index.html" --site-root ../../../
+          cp -R "$draft/examples" "$RUNNER_TEMP/retoob-pages/$draft/examples"
       - uses: actions/configure-pages@v6
       - name: Name the artifact for this build attempt
         id: artifact

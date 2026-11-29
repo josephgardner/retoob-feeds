@@ -1,0 +1,61 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Weekend screening",
+  "home_page_url": "https://feeds.example/manual/",
+  "feed_url": "https://feeds.example/manual/feed.json",
+  "_retoob": {
+    "profile": "b-draft-1"
+  },
+  "items": [
+    {
+      "id": "opening",
+      "title": "Opening film",
+      "content_text": "Opening film",
+      "url": "https://films.example/opening",
+      "attachments": [
+        {
+          "url": "https://video.example/opening.mp4",
+          "mime_type": "video/mp4"
+        }
+      ],
+      "date_published": "2026-10-05T12:00:00Z",
+      "_retoob": {
+        "media_id": "https://films.example/opening",
+        "playback": {
+          "mode": "direct"
+        },
+        "recommendations": [
+          {
+            "id": "pick-1",
+            "basis": "explicit",
+            "attributed_to": "Weekend curator",
+            "note": "Start here. The opening shot sets up the next video."
+          }
+        ]
+      }
+    },
+    {
+      "id": "follow-up",
+      "title": "Follow-up video",
+      "content_text": "Follow-up video",
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "external_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "date_published": "2026-11-26T12:00:00Z",
+      "_retoob": {
+        "media_id": "youtube:dQw4w9WgXcQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube"
+        },
+        "recommendations": [
+          {
+            "id": "pick-2",
+            "basis": "explicit",
+            "attributed_to": "Weekend curator",
+            "note": "Watch second for the callback to the opening film."
+          }
+        ]
+      }
+    }
+  ]
+}

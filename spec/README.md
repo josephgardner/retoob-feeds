@@ -5,6 +5,9 @@
 **Status:** Draft. Describes profile 1 as implemented by Retoob TV and the
 publishers in this repository. Not an IETF standard.
 
+The default Algoplay catalogue uses [Profile B, draft 1](profile-b/draft-1/).
+This page documents the original Profile 1 format.
+
 **Schemas:** [Feed](https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json)
 ([reference](https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.html)) ·
 [Collection](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.json)

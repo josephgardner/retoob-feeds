@@ -1,9 +1,13 @@
 """Profile B draft exporter and validation for published connector snapshots."""
 import copy
 from datetime import datetime
+import json
+from pathlib import Path
+import re
 from urllib.parse import urlsplit
 
 PROFILE = 'b-draft-1'
+MAX_FEED_BYTES = 10 * 1024 * 1024
 
 
 CARD_FIELDS = {
@@ -52,6 +56,14 @@ def text(value):
     return value
 
 
+def identifier(value):
+    value = text(value)
+    # Match the TV's String length, which counts UTF-16 code units.
+    if len(value.encode('utf-16-le')) > 2048 or any(ord(character) < 32 for character in value):
+        raise ValueError('Invalid identifier')
+    return value
+
+
 def date(value):
     if datetime.fromisoformat(value.replace('Z', '+00:00')).tzinfo is None:
         raise ValueError('Expected an RFC 3339 date with timezone')
@@ -66,9 +78,9 @@ def validate(feed):
         raise ValueError('Expected one bounded complete list')
     ids, media_ids = set(), set()
     for item in feed['items']:
-        item_id = text(item['id'])
+        item_id = identifier(item['id'])
         profile = item['_retoob']
-        media_id = text(profile['media_id'])
+        media_id = identifier(profile['media_id'])
         if item_id in ids or media_id in media_ids:
             raise ValueError('Duplicate card or media identity')
         ids.add(item_id)
@@ -89,10 +101,11 @@ def validate(feed):
         for field in ('sort_at', 'media_published_at'):
             if profile.get(field) is not None:
                 date(profile[field])
+        sort_at = profile.get('sort_at', item.get('date_published'))
         if 'date_basis' in profile:
             if profile['date_basis'] not in ('publication', 'recommendation', 'import', 'unknown'):
                 raise ValueError('Unsupported date basis')
-            if (profile.get('sort_at') is None) != (profile['date_basis'] == 'unknown'):
+            if (sort_at is None) != (profile['date_basis'] == 'unknown'):
                 raise ValueError('Date basis and listed date disagree')
         if 'duration_seconds' in profile:
             nonnegative_integer(profile['duration_seconds'])
@@ -108,7 +121,11 @@ def validate(feed):
         elif playback['mode'] in ('external', 'web'):
             if playback['mode'] == 'external':
                 text(playback['provider'])
-            https_url(item['external_url'])
+            external_url = https_url(item['external_url'])
+            if playback.get('provider') == 'youtube' and playback['mode'] == 'external':
+                watch = re.fullmatch(r'https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})', external_url)
+                if not watch or media_id != f'youtube:{watch[1]}':
+                    raise ValueError('YouTube watch URL must identify the same video as media_id')
         elif playback['mode'] == 'unavailable':
             text(playback.get('reason', 'Unavailable'))
         else:
@@ -118,7 +135,7 @@ def validate(feed):
             raise ValueError('Expected recommendation array')
         rec_ids = set()
         for rec in occurrences:
-            rec_id = text(rec['id'])
+            rec_id = identifier(rec['id'])
             if rec_id in rec_ids or rec['basis'] not in ('mention', 'explicit', 'inferred', 'unknown'):
                 raise ValueError('Invalid recommendation identity or basis')
             rec_ids.add(rec_id)
@@ -137,6 +154,37 @@ def validate(feed):
             for field in ('note', 'attributed_to'):
                 if field in rec and not isinstance(rec[field], str):
                     raise ValueError('Expected descriptive text')
+
+
+def schema_validator():
+    from jsonschema import Draft202012Validator, FormatChecker
+
+    path = Path(__file__).resolve().parents[1] / 'docs/schemas/retoob-feed-b-draft-1.schema.json'
+    schema = json.loads(path.read_text(encoding='utf-8'))
+    Draft202012Validator.check_schema(schema)
+    return Draft202012Validator(schema, format_checker=FormatChecker())
+
+
+def validate_file(path, validator):
+    def unique_object(pairs):
+        result = dict(pairs)
+        if len(result) != len(pairs):
+            raise ValueError('Duplicate JSON object key')
+        return result
+
+    def invalid_constant(value):
+        raise ValueError(f'Invalid JSON constant {value}')
+
+    with path.open('rb') as stream:
+        data = stream.read(MAX_FEED_BYTES + 1)
+    if len(data) > MAX_FEED_BYTES:
+        raise ValueError('Feed exceeds 10 MiB')
+    feed = json.loads(data.decode('utf-8'), object_pairs_hook=unique_object, parse_constant=invalid_constant)
+    error = next(validator.iter_errors(feed), None)
+    if error is not None:
+        raise ValueError(f'{error.json_path}: {error.message}')
+    validate(feed)
+    return feed
 
 
 def convert_feed(source, feed_url):
@@ -183,13 +231,16 @@ def convert_feed(source, feed_url):
 
 if __name__ == '__main__':
     import argparse
-    import json
-    from pathlib import Path
 
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--schema', action='store_true', help='also check the draft schema and file encoding/size')
     parser.add_argument('feeds', nargs='+', type=Path)
     args = parser.parse_args()
+    validator = schema_validator() if args.schema else None
     for path in args.feeds:
-        document = json.loads(path.read_text())
-        validate(document)
+        if validator is None:
+            document = json.loads(path.read_text(encoding='utf-8'))
+            validate(document)
+        else:
+            document = validate_file(path, validator)
         print(f'Validated Profile B {path} ({len(document["items"])} cards)')

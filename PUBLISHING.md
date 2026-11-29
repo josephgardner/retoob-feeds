@@ -68,16 +68,20 @@ The schema URI identifies the project-owned schema, independently of feed origin
 keep the canonical URI available even if the test publisher moves.
 
 GitHub Pages controls MIME types and caching: `.json` is `application/json`, which
-the existing TV reader accepts. The current protocol specifies
-`application/feed+json`, so this demonstrates reader interoperability with a
-**documented hosting deviation**, not full HTTP conformance. The original manual connector does not crawl arbitrary Git repositories.
+the TV reader accepts. [Profile 1](https://algoplay.com/retoob-feeds/spec/)
+specifies `application/feed+json`. [Profile B draft 1](https://algoplay.com/retoob-feeds/spec/profile-b/draft-1/)
+explicitly accepts `application/json` for static hosting. The original manual connector does not crawl arbitrary Git repositories.
 The separate HN and HackerTube source refreshes are described below.
 
-The offline validator uses a pinned local schema, checks complete counts and unique
+The Profile 1 offline validator uses a pinned local schema, checks complete counts and unique
 identities, and never fetches a feed-supplied schema URL. Older profile-1 feeds
 without `_retoob.schema` remain valid. Unknown schema identifiers need explicit
 review; a reader may ignore additive discovery fields. It is not a network/SSRF,
 provider-permission, or cross-page conformance audit.
+
+For Profile B, run `python3 scripts/profile_b.py --schema PATH` after installing
+`scripts/requirements-protocol.txt`. The checker uses the pinned draft schema
+and verifies unique identities, listed-date consistency, and YouTube media IDs.
 
 ## Hacker News feeds
 

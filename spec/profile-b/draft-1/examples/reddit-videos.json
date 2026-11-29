@@ -1,0 +1,79 @@
+{
+  "version": "https://jsonfeed.org/version/1.1",
+  "title": "Reddit videos",
+  "home_page_url": "https://feeds.example/reddit-videos/",
+  "feed_url": "https://feeds.example/reddit-videos/feed.json",
+  "_retoob": {
+    "profile": "b-draft-1"
+  },
+  "items": [
+    {
+      "id": "card-1",
+      "title": "Example YouTube submission",
+      "content_text": "Example YouTube submission",
+      "url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "external_url": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "date_published": "2026-11-27T20:00:00Z",
+      "_retoob": {
+        "media_id": "youtube:dQw4w9WgXcQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube"
+        },
+        "recommendations": [
+          {
+            "id": "post-2",
+            "basis": "mention",
+            "attributed_to": "r/videos",
+            "source_url": "https://reddit.example/r/videos/comments/post2/",
+            "source_date": {
+              "value": "2026-11-27T20:00:00Z",
+              "precision": "exact"
+            }
+          },
+          {
+            "id": "post-1",
+            "basis": "mention",
+            "attributed_to": "r/videos",
+            "source_url": "https://reddit.example/r/videos/comments/post1/",
+            "source_date": {
+              "value": "2026-11-27T15:00:00Z",
+              "precision": "exact"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "card-2",
+      "title": "Example native Reddit clip",
+      "content_text": "Example native Reddit clip",
+      "url": "https://reddit.example/r/videos/comments/post3/",
+      "attachments": [
+        {
+          "url": "https://video.example/exampleclip/DASHPlaylist.mpd",
+          "mime_type": "application/dash+xml"
+        }
+      ],
+      "date_published": "2026-11-27T18:00:00Z",
+      "_retoob": {
+        "media_id": "reddit:exampleclip",
+        "playback": {
+          "mode": "direct"
+        },
+        "recommendations": [
+          {
+            "id": "post-3",
+            "basis": "mention",
+            "attributed_to": "r/videos",
+            "source_url": "https://reddit.example/r/videos/comments/post3/",
+            "source_date": {
+              "value": "2026-11-27T18:00:00Z",
+              "precision": "exact"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
