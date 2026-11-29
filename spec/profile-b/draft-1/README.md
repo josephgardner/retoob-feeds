@@ -16,28 +16,6 @@ current list. Omit `next_url`. Use `items: []` for a valid empty list. A feed
 must fit within 10 MiB (10,485,760 bytes) after decoding HTTP content encodings,
 and contain at most 1,000 items. The array defines publisher order.
 
-| Feed field | Required | Meaning |
-| --- | --- | --- |
-| `version` | Yes | `https://jsonfeed.org/version/1.1` |
-| `title` | Yes | Nonblank plain-text list name |
-| `feed_url` | Yes | Stable list identity and the effective URL of the successful response after redirects, using the reader's normal HTTPS URL canonicalization |
-| `items` | Yes | Complete ordered array of cards |
-| `_retoob.profile` | Yes | `"b-draft-1"` |
-| `home_page_url` | No | HTTPS page for the feed |
-| `description` | No | Plain-text summary |
-
-| Item field | Required | Meaning |
-| --- | --- | --- |
-| `id` | Yes | Stable card identity within the feed, preserved through edits and reordering |
-| `title` | Yes | Nonblank plain-text card title |
-| `url` | Yes | Human-facing HTTPS page for the card |
-| `content_text` | Yes | Plain text, which may be empty |
-| `image` | No | HTTPS thumbnail URL |
-| `date_published`, `date_modified` | No | The card's publication and modification times |
-| `_retoob.media_id` | Yes | Stable identity of the underlying video across feeds |
-| `_retoob.playback` | Yes | Playback descriptor defined below |
-| `_retoob.recommendations` | No | Source occurrences, possibly empty |
-
 Card IDs and media IDs are each unique in one feed. A reader uses the pair
 of feed identity and card ID for selection. A new effective URL creates a new
 list identity. A media ID can appear in multiple feeds and link cards about
@@ -47,16 +25,46 @@ stable identity when migrating. Treat IDs as opaque nonblank strings. Use at
 most 1,024 characters (1,024 UTF-16 code units for the TV reader) and omit
 U+0000 through U+001F. Never reuse a card ID for a different video.
 
+### Required feed fields
+
+- `version` — `https://jsonfeed.org/version/1.1`
+- `title` — Nonblank plain-text list name
+- `feed_url` — Stable list identity and the effective URL of the successful response
+  after redirects, using the reader's normal HTTPS URL canonicalization
+- `items` — Complete ordered array of cards
+- `_retoob.profile` — `"b-draft-1"`
+
+### Optional feed fields
+
+- `home_page_url` — HTTPS page for the feed
+- `description` — Plain-text summary
+
+### Required card fields
+
+- `id` — Stable card identity within the feed, preserved through edits and reordering
+- `title` — Nonblank plain-text card title
+- `url` — Human-facing HTTPS page for the card
+- `content_text` — Plain text, which may be empty
+- `_retoob.media_id` — Stable identity of the underlying video across feeds
+- `_retoob.playback` — Playback descriptor defined below
+
+### Optional card fields
+
+- `image` — HTTPS thumbnail URL
+- `date_published`, `date_modified` — The card's publication and modification times
+- `_retoob.recommendations` — Source occurrences, possibly empty
+
 ## Playback
 
 Set item `_retoob.playback.mode` to one of these values.
 
-| Mode | Fields | Purpose |
-| --- | --- | --- |
-| `direct` | One JSON Feed `attachments` entry with `url` and `mime_type` | Play a media file or stream |
-| `external` | A nonblank `playback.provider` and item `external_url` | Open a provider watch page |
-| `web` | Item `external_url` | Open a browser page |
-| `unavailable` | Optional plain-text `playback.reason` | Display the card without playback and show a default reason if omitted |
+- `direct` plays a media file or stream. Supply one JSON Feed `attachments`
+  entry with `url` and `mime_type`.
+- `external` opens a provider watch page. Supply a nonblank `playback.provider`
+  and the item’s `external_url`.
+- `web` opens a browser page using the item’s `external_url`.
+- `unavailable` displays the card without playback. The optional plain-text
+  `playback.reason` overrides the reader’s default reason.
 
 Publish MP4 as `video/mp4`, DASH as `application/dash+xml`, and HLS as
 `application/vnd.apple.mpegurl` or `application/x-mpegurl`. A YouTube
@@ -71,31 +79,41 @@ decimal point or exponent.
 
 ## Creator, dates, and provenance
 
-| Optional item `_retoob` field | Meaning |
-| --- | --- |
-| `creator` | Object with a nonblank `name` and optional HTTPS `url` for the media creator |
-| `duration_seconds` | Video duration |
-| `media_published_at` | Publication time of the underlying video |
-| `sort_at` | Listed date for reader views that sort by date. If absent, use `date_published`. An explicit `null` means the listed date is unknown. |
-| `date_basis` | `publication`, `recommendation`, `import`, or `unknown`. Use `unknown` exactly when the listed date is unavailable. If omitted, use `publication` for a known listed date and `unknown` otherwise. |
+### Optional item `_retoob` fields
+
+- `creator` — Object with a nonblank `name` and optional HTTPS `url` for the media
+  creator
+- `duration_seconds` — Video duration
+- `media_published_at` — Publication time of the underlying video
+- `sort_at` — Listed date for reader views that sort by date. If absent, use
+  `date_published`. An explicit `null` means the listed date is unknown.
+- `date_basis` — `publication`, `recommendation`, `import`, or `unknown`. Use `unknown`
+  exactly when the listed date is unavailable. If omitted, use `publication` for a known
+  listed date and `unknown` otherwise.
+
+### Recommendation fields
 
 Each recommendation has an `id` unique within the card and a `basis`.
 Use `mention` for a source post that links to the video and `explicit` for
 a deliberate recommendation. Use `inferred` or `unknown` where applicable.
 Keep separate occurrences when multiple posts link to one video.
 
-| Optional recommendation field | Meaning |
-| --- | --- |
-| `kind` | `manual`, `feed`, `playlist`, `community`, or `catalogue`. Defaults to `manual` for explicit recommendations and `feed` otherwise. |
-| `attributed_to`, `attribution_url` | Display name and optional attribution link. Supply the name when including the link. |
-| `source_url`, `discussion_url` | Source and discussion links |
-| `upstream_id` | Source's own occurrence ID |
-| `note` | Plain-text note associated with this occurrence |
-| `published_at` | Time of the recommendation, if recorded as such |
-| `created_at` | Time the occurrence record was created |
-| `source_date` | Upstream publication date object with `value` and `precision` |
-| `date_untrusted` | Boolean marking uncertain date evidence. Defaults to false. |
-| `start_seconds` | Playback offset associated with this occurrence. Defaults to zero. |
+The following recommendation fields are optional.
+
+- `kind` — `manual`, `feed`, `playlist`, `community`, or `catalogue`. Defaults to
+  `manual` for explicit recommendations and `feed` otherwise.
+- `attributed_to`, `attribution_url` — Display name and optional attribution link.
+  Supply the name when including the link.
+- `source_url`, `discussion_url` — Source and discussion links
+- `upstream_id` — Source's own occurrence ID
+- `note` — Plain-text note associated with this occurrence
+- `published_at` — Time of the recommendation, if recorded as such
+- `created_at` — Time the occurrence record was created
+- `source_date` — Upstream publication date object with `value` and `precision`
+- `date_untrusted` — Boolean marking uncertain date evidence. Defaults to false.
+- `start_seconds` — Playback offset associated with this occurrence. Defaults to zero.
+
+### Date and URL formats
 
 Use RFC 3339 timestamps with time zone, seconds, and up to nine fractional
 digits. A `source_date` has precision `exact` (UTC timestamp ending in `Z`),
