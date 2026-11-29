@@ -36,10 +36,12 @@ jobs:
         run: |
           python -m pip install -r scripts/requirements-docs.txt
           python scripts/render-schema-docs.py --source docs/schemas --output "$RUNNER_TEMP/retoob-pages/schemas"
-          python scripts/render-spec.py --source spec/README.md --output "$RUNNER_TEMP/retoob-pages/spec/index.html"
+          original=spec/profile-1
+          python scripts/render-spec.py --source "$original/README.md" --output "$RUNNER_TEMP/retoob-pages/$original/index.html" --site-root ../../
           draft=spec/profile-b/draft-1
           python scripts/render-spec.py --source "$draft/README.md" --output "$RUNNER_TEMP/retoob-pages/$draft/index.html" --site-root ../../../
           cp -R "$draft/examples" "$RUNNER_TEMP/retoob-pages/$draft/examples"
+          cp spec/index.html "$RUNNER_TEMP/retoob-pages/spec/index.html"
       - uses: actions/configure-pages@v6
       - name: Name the artifact for this build attempt
         id: artifact

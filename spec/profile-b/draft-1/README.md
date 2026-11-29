@@ -160,7 +160,7 @@ empty snapshot to remove all cards on the next successful refresh.
 ## Profile 1 and collection migration
 
 Profile B uses distinct feed URLs and a separate reader cache namespace from
-[Profile 1](https://algoplay.com/retoob-feeds/spec/). The Algoplay rollout retains the original Profile 1
+[Profile 1](../../profile-1/). The Algoplay rollout retains the original Profile 1
 URLs for readers and independent direct subscriptions.
 
 In a [version 1 collection](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.html), a publisher may add
