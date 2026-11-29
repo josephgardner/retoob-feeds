@@ -22,10 +22,19 @@ may ignore unknown descriptive fields.
 
 ## Feed and card identity
 
-Serve one UTF-8 JSON object, without duplicate keys, containing the complete
-current list. Omit `next_url`. Use `items: []` for a valid empty list. A feed
-must fit within 10 MiB (10,485,760 bytes) after decoding HTTP content encodings,
-and contain at most 1,000 items. The array defines publisher order.
+The `items` array contains every video card currently in the feed, in the
+publisher's chosen order. An empty feed uses `"items": []`.
+
+### Document requirements
+
+- Serve the full list in a single response. Omit `next_url`, the JSON Feed
+  pagination field.
+- Encode the response as one UTF-8 JSON object. Keys must be unique within each
+  object.
+- Include at most 1,000 cards. The response must fit within 10 MiB
+  (10,485,760 bytes) after decoding HTTP content encodings.
+
+### Feed, card, and media identities
 
 Card IDs and media IDs are each unique in one feed. A reader uses the pair
 of feed identity and card ID for selection. A new effective URL creates a new
