@@ -1,5 +1,7 @@
 # Retoob Feed Profile 1
 
+**Project:** [Retoob repository on GitHub](https://github.com/josephgardner/retoob-feeds)
+
 **Status:** Draft. Describes profile 1 as implemented by Retoob TV and the
 publishers in this repository. Not an IETF standard.
 
