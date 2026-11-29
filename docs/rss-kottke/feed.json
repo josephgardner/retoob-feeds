@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 68,
+    "itemCount": 69,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 18,
+    "revision": 19,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:2udmcgt7sKQ",
+        "dateBasis": "publication",
+        "itemId": "2udmcgt7sKQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=2udmcgt7sKQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/11/amazing-interview-with-pedro-pascal",
+            "id": "rss-aaf9b05047d6ca8a9d345653438fabe1",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-11-29:50073",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T19:25:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-11-29T19:25:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/11/amazing-interview-with-pedro-pascal. Not a verified endorsement.",
+      "date_published": "2026-11-29T19:25:00Z",
+      "external_url": "https://www.youtube.com/watch?v=2udmcgt7sKQ",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/2udmcgt7sKQ/",
+      "image": "https://i.ytimg.com/vi/2udmcgt7sKQ/hqdefault.jpg",
+      "title": "Amazing Interview With Pedro Pascal",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/2udmcgt7sKQ/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:-XToMWLJEIg",
