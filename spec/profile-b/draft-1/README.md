@@ -11,12 +11,21 @@
 [Collection](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.json)
 ([reference](https://algoplay.com/retoob-feeds/schemas/retoob-directory-v1.schema.html))
 
-A connector can publish a playable video list at any public HTTPS URL. Readers
-subscribe directly by URL, with no Retoob account, backend, or source-specific
-integration.
+## Introduction
 
-Feeds use [JSON Feed 1.1](https://www.jsonfeed.org/version/1.1/) with Retoob fields
-in `_retoob`. The feed schema checks document structure. This document also
+A Retoob feed is a list of playable videos that people can follow by URL.
+A film club, for example, can publish a list of short films it recommends.
+Members add the feed URL to a reader such as Retoob TV, browse the list, and
+play the films from their existing hosts. The reader checks the same feed
+URL for updates.
+
+A publisher serves the feed as a JSON document at a public HTTPS URL and
+shares that URL. They can write the document by hand or use a connector to
+generate it from a source such as a playlist or a community's video posts.
+Publishers and readers can use the format without a Retoob account or backend.
+
+Profile B uses [JSON Feed 1.1](https://www.jsonfeed.org/version/1.1/) with Retoob
+fields in `_retoob`. The feed schema checks document structure. This draft also
 defines identity, refresh, safety, and migration rules. Publishers and readers
 may ignore unknown descriptive fields.
 
