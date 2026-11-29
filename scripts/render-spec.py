@@ -18,7 +18,7 @@ STYLE = """
 header { border-bottom-color: #657184; }
 header > a:first-child { color: inherit; }
 a:focus-visible { outline-color: #8ab4ff; }
-header > a:first-child:focus-visible { color: #141821; }
+header > a:first-child:focus-visible { background: transparent; }
 main { max-width: 820px; overflow-wrap: anywhere; }
 main h2 { margin-top: 2.5em; }
 main p, main li { line-height: 1.6; }
@@ -41,8 +41,11 @@ def render(source, output, site_root="../"):
                       '<title>' + html.escape(title) + '</title>'
                       '<link rel="icon" href="' + root + 'favicon.svg" type="image/svg+xml" sizes="any">'
                       '<link rel="stylesheet" href="' + root + 'viewer.css">'
-                      '<style>' + STYLE + '</style><header><a href="' + root + '">Algoplay feeds</a><a href="' + REPOSITORY +
-                      '">GitHub repository</a></header><main>' + body + '</main></html>\n')
+                      '<style>' + STYLE + '</style><header>'
+                      '<a href="' + root + '"><img src="' + root + 'retoob-wordmark-dark.svg"'
+                      ' alt="Retoob feed directory" width="166" height="36"></a>'
+                      '<a href="' + REPOSITORY + '">GitHub repository</a>'
+                      '</header><main>' + body + '</main></html>\n')
 
 
 if __name__ == '__main__':
