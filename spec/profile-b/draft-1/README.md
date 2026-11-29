@@ -4,6 +4,8 @@
 playable video list at any public HTTPS URL. Readers subscribe directly by URL,
 with no Retoob account, backend, or source-specific integration.
 
+**Supersedes** [Profile 1](../../profile-1/).
+
 Feeds use [JSON Feed 1.1](https://www.jsonfeed.org/version/1.1/) with Retoob fields
 in `_retoob`. The [feed schema](https://algoplay.com/retoob-feeds/schemas/retoob-feed-b-draft-1.schema.json) checks
 document structure. This document also defines identity, refresh, safety, and

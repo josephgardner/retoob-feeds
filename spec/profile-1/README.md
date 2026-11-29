@@ -4,7 +4,7 @@
 
 **Status:** Original profile. Retoob TV continues to read Profile 1 feeds.
 
-The [current draft](../) describes the default Algoplay catalogue format.
+**Superseded by** [Profile B, draft 1](../profile-b/draft-1/).
 
 **Schemas:** [Feed](https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json)
 ([reference](https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.html)) ·
