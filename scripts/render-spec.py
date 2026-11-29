@@ -7,11 +7,27 @@ import pathlib
 import markdown2
 
 REPOSITORY = 'https://github.com/josephgardner/retoob-feeds'
-STYLE = ('main{max-width:820px}main h2{margin-top:2.5em}table{border-collapse:collapse;margin:1em 0;display:block;overflow-x:auto}'
-         'th,td{border:1px solid #b9af9b;padding:6px 10px;text-align:left;vertical-align:top}'
-         'main code{color:#141821;background:#f1e5ce;border-radius:4px;padding:1px 4px}'
-         'main pre{color:#141821;background:#fffaf0;border:1px solid #b9af9b;padding:14px;overflow-x:auto}'
-         'main pre code{color:inherit;background:transparent;padding:0}main p,main li{line-height:1.6}')
+# The specification is a long-form reading surface, independent of the feed directory palette.
+STYLE = """
+:root {
+  color-scheme: dark;
+  background: #15181e;
+  color: #e6edf3;
+  --blue: #8ab4ff;
+}
+header { border-bottom-color: #657184; }
+header > a:first-child { color: inherit; }
+a:focus-visible { outline-color: #8ab4ff; }
+header > a:first-child:focus-visible { color: #141821; }
+main { max-width: 820px; overflow-wrap: anywhere; }
+main h2 { margin-top: 2.5em; }
+main p, main li { line-height: 1.6; }
+table { border-collapse: collapse; margin: 1em 0; display: block; overflow-x: auto; }
+th, td { border: 1px solid #657184; padding: 6px 10px; text-align: left; vertical-align: top; }
+main code { color: #e6edf3; background: #28323f; border-radius: 4px; padding: 1px 4px; }
+main pre { color: #e6edf3; background: #1c232d; border: 1px solid #657184; padding: 14px; overflow-x: auto; }
+main pre code { color: inherit; background: transparent; padding: 0; }
+"""
 
 
 def render(source, output):
