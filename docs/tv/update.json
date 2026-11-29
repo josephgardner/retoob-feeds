@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.algoplay.retoob",
-  "versionCode": 14,
-  "versionName": "0.7.0",
-  "apkUrl": "https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.7.0-preview.1/retoob-tv-0.7.0-preview.1.apk",
+  "versionCode": 15,
+  "versionName": "0.7.1",
+  "apkUrl": "https://github.com/josephgardner/retoob-feeds/releases/download/tv-v0.7.1-preview.1/retoob-tv-0.7.1-preview.1.apk",
   "size": 3011834,
-  "sha256": "75b0f9a2e9166704200a6d22b0a39a78f65994f1a66cb2bb2442a239e417f456",
-  "notes": "Retoob TV 0.7.0 preview 1\n\nThe Bauhaus redesign brings a geometric yellow e, orange RSS arc and blue dot to the Retoob wordmark, launcher and TV banner. TV screens use cream text on charcoal with clear yellow focus.\n\nHome shelves, See all cards, the feed selector, Settings, source notes, Family pairing and update screens share the refreshed presentation. Feed subscriptions, hidden choices, saved positions and playback behavior are preserved.\n\nInstall over the existing signed preview. This update includes the all-feed Profile B reader from 0.6.1."
+  "sha256": "f032b9dacdea5a8dfeb6d08b3a6cb41a6e2d47b9d538cce82079520715d7cb41",
+  "notes": "Retoob TV 0.7.1 preview 1\n\nHome and Feeds avoid repeating freshness calculations for unchanged videos when feeds refresh or you switch sections.\n\nFresh Home shows its newest valid cached shelves while other saved feeds continue loading. Removed background work for the old combined-video Home feed.\n\nSaved subscriptions, hidden choices, source ordering and playback behavior are preserved. Install over the existing signed preview."
 }
