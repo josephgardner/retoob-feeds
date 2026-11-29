@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-musicvideos",
     "publicationEpoch": "reddit-public-20261106-musicvideos",
-    "revision": 43,
+    "revision": 44,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:4Ba_qTPA4Ds",
+        "dateBasis": "publication",
+        "itemId": "4Ba_qTPA4Ds",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=4Ba_qTPA4Ds"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8cfh6/",
+            "id": "reddit-musicvideos-1y8cfh6",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8cfh6",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T11:20:16Z"
+            }
+          }
+        ],
+        "revision": 44,
+        "sortAt": "2026-11-29T11:20:16Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8cfh6/",
+      "date_published": "2026-11-29T11:20:16Z",
+      "external_url": "https://www.youtube.com/watch?v=4Ba_qTPA4Ds",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/4Ba_qTPA4Ds/",
+      "image": "https://i.ytimg.com/vi/4Ba_qTPA4Ds/hqdefault.jpg",
+      "title": "MKTO - classic [funk]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/4Ba_qTPA4Ds/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:u0n4eMGXAyk",
+        "dateBasis": "publication",
+        "itemId": "u0n4eMGXAyk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=u0n4eMGXAyk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8ahaf/",
+            "id": "reddit-musicvideos-1y8ahaf",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8ahaf",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T09:16:05Z"
+            }
+          }
+        ],
+        "revision": 44,
+        "sortAt": "2026-11-29T09:16:05Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8ahaf/",
+      "date_published": "2026-11-29T09:16:05Z",
+      "external_url": "https://www.youtube.com/watch?v=u0n4eMGXAyk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/u0n4eMGXAyk/",
+      "image": "https://i.ytimg.com/vi/u0n4eMGXAyk/hqdefault.jpg",
+      "title": "Kevin Rudolf - Let It Rock [Electropop]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/u0n4eMGXAyk/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:nj_dvOBAk_c",
@@ -20848,88 +20930,6 @@
       "image": "https://i.ytimg.com/vi/KzGB8sqG01Q/hqdefault.jpg",
       "title": "​The Donnas - Do You Wanna Hit It [Garage Rock] [2002] (Better quality rip)",
       "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/KzGB8sqG01Q/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:2kbcZL363I0",
-        "dateBasis": "publication",
-        "itemId": "2kbcZL363I0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=2kbcZL363I0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xe9lot/",
-            "id": "reddit-musicvideos-1xe9lot",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xe9lot",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T14:07:53Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T14:07:53Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xe9lot/",
-      "date_published": "2026-10-24T14:07:53Z",
-      "external_url": "https://www.youtube.com/watch?v=2kbcZL363I0",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/2kbcZL363I0/",
-      "image": "https://i.ytimg.com/vi/2kbcZL363I0/hqdefault.jpg",
-      "title": "Dr. Dre - Keep Their Heads Ringin’ [QUESTION]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/2kbcZL363I0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:QIh-e0gNH_w",
-        "dateBasis": "publication",
-        "itemId": "QIh-e0gNH_w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=QIh-e0gNH_w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xe8zb0/",
-            "id": "reddit-musicvideos-1xe8zb0",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xe8zb0",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T13:41:31Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T13:41:31Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xe8zb0/",
-      "date_published": "2026-10-24T13:41:31Z",
-      "external_url": "https://www.youtube.com/watch?v=QIh-e0gNH_w",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/QIh-e0gNH_w/",
-      "image": "https://i.ytimg.com/vi/QIh-e0gNH_w/hqdefault.jpg",
-      "title": "Limb$ip - Zambada [Alternative Rap] [2026]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/QIh-e0gNH_w/"
     }
   ],
   "title": "Music videos",

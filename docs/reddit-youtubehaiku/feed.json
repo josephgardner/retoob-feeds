@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 36,
+    "revision": 37,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:dmvZ6O1A9iE",
+        "dateBasis": "publication",
+        "itemId": "dmvZ6O1A9iE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=dmvZ6O1A9iE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1y8kkkx/",
+            "id": "reddit-youtubehaiku-1y8kkkx",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1y8kkkx",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T17:43:33Z"
+            }
+          }
+        ],
+        "revision": 37,
+        "sortAt": "2026-11-29T17:43:33Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1y8kkkx/",
+      "date_published": "2026-11-29T17:43:33Z",
+      "external_url": "https://www.youtube.com/watch?v=dmvZ6O1A9iE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/dmvZ6O1A9iE/",
+      "image": "https://i.ytimg.com/vi/dmvZ6O1A9iE/hqdefault.jpg",
+      "title": "[haiku] Dude Where's My Phone",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/dmvZ6O1A9iE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:pEMzGioeLI0",
+        "dateBasis": "publication",
+        "itemId": "pEMzGioeLI0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=pEMzGioeLI0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1y8fc85/",
+            "id": "reddit-youtubehaiku-1y8fc85",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1y8fc85",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T13:59:47Z"
+            }
+          }
+        ],
+        "revision": 37,
+        "sortAt": "2026-11-29T13:59:47Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1y8fc85/",
+      "date_published": "2026-11-29T13:59:47Z",
+      "external_url": "https://www.youtube.com/watch?v=pEMzGioeLI0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/pEMzGioeLI0/",
+      "image": "https://i.ytimg.com/vi/pEMzGioeLI0/hqdefault.jpg",
+      "title": "[Meme] I got new rules, I count 'em",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/pEMzGioeLI0/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:rBK_j07agP0",
@@ -21037,88 +21119,6 @@
       "image": "https://i.ytimg.com/vi/J_Z3nVCXnTA/hqdefault.jpg",
       "title": "A question of all time [poetry]",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/J_Z3nVCXnTA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:S-jXMccfZno",
-        "dateBasis": "publication",
-        "itemId": "S-jXMccfZno",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=S-jXMccfZno"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1ryjwdt/",
-            "id": "reddit-youtubehaiku-1ryjwdt",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1ryjwdt",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-20T02:14:54Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-20T02:14:54Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1ryjwdt/",
-      "date_published": "2026-03-20T02:14:54Z",
-      "external_url": "https://www.youtube.com/watch?v=S-jXMccfZno",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/S-jXMccfZno/",
-      "image": "https://i.ytimg.com/vi/S-jXMccfZno/hqdefault.jpg",
-      "title": "[poetry] Every Time A Painting is Staring at You",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/S-jXMccfZno/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:0SMK3j0fxvc",
-        "dateBasis": "publication",
-        "itemId": "0SMK3j0fxvc",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=0SMK3j0fxvc"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1rxh7kh/",
-            "id": "reddit-youtubehaiku-1rxh7kh",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1rxh7kh",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-18T21:38:59Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-18T21:38:59Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1rxh7kh/",
-      "date_published": "2026-03-18T21:38:59Z",
-      "external_url": "https://www.youtube.com/watch?v=0SMK3j0fxvc",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0SMK3j0fxvc/",
-      "image": "https://i.ytimg.com/vi/0SMK3j0fxvc/hqdefault.jpg",
-      "title": "[Haiku] After 4 years and >$77 billion spent, this will Metaverse's legacy",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0SMK3j0fxvc/"
     }
   ],
   "title": "Quick clips",

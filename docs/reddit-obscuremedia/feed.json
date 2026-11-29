@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 48,
+    "revision": 49,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:lyFqS3mSLdM",
+        "dateBasis": "publication",
+        "itemId": "lyFqS3mSLdM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=lyFqS3mSLdM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y8jt5w/",
+            "id": "reddit-obscuremedia-1y8jt5w",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y8jt5w",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T17:12:31Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-11-29T17:12:31Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y8jt5w/",
+      "date_published": "2026-11-29T17:12:31Z",
+      "external_url": "https://www.youtube.com/watch?v=lyFqS3mSLdM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/lyFqS3mSLdM/",
+      "image": "https://i.ytimg.com/vi/lyFqS3mSLdM/hqdefault.jpg",
+      "title": "Cow on the Moon (1959) — This is an animated short film made in Yugoslavia that follows a young girl getting revenge on a bully for breaking a model rocketship that she made",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/lyFqS3mSLdM/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:8g-NMrQyp9U",
@@ -21030,47 +21071,6 @@
       "image": "https://i.ytimg.com/vi/PQpzSdCbFRA/hqdefault.jpg",
       "title": "Funky Cops - 4Kids English dub - \"Directors Cut\" (2003) The only surviving full episode of the lost 4kids dub.",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/PQpzSdCbFRA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:53q-iNAj3JE",
-        "dateBasis": "publication",
-        "itemId": "53q-iNAj3JE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=53q-iNAj3JE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w5klkl/",
-            "id": "reddit-obscuremedia-1w5klkl",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w5klkl",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-02T19:34:05Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-02T19:34:05Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w5klkl/",
-      "date_published": "2026-09-02T19:34:05Z",
-      "external_url": "https://www.youtube.com/watch?v=53q-iNAj3JE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/53q-iNAj3JE/",
-      "image": "https://i.ytimg.com/vi/53q-iNAj3JE/hqdefault.jpg",
-      "title": "Briardoons - California Dreamin' (1970)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/53q-iNAj3JE/"
     }
   ],
   "title": "Obscure finds",
