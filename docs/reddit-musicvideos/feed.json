@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-musicvideos",
     "publicationEpoch": "reddit-public-20261106-musicvideos",
-    "revision": 44,
+    "revision": 45,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,416 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:gMNyhqBOf5Y",
+        "dateBasis": "publication",
+        "itemId": "gMNyhqBOf5Y",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=gMNyhqBOf5Y"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y92vfm/",
+            "id": "reddit-musicvideos-1y92vfm",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y92vfm",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T08:22:40Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T08:22:40Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y92vfm/",
+      "date_published": "2026-11-30T08:22:40Z",
+      "external_url": "https://www.youtube.com/watch?v=gMNyhqBOf5Y",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/gMNyhqBOf5Y/",
+      "image": "https://i.ytimg.com/vi/gMNyhqBOf5Y/hqdefault.jpg",
+      "title": "@thankyouej – Slide [Latin]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/gMNyhqBOf5Y/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:lsjKK_s_nyY",
+        "dateBasis": "publication",
+        "itemId": "lsjKK_s_nyY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=lsjKK_s_nyY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y906pp/",
+            "id": "reddit-musicvideos-1y906pp",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y906pp",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T05:42:11Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T05:42:11Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y906pp/",
+      "date_published": "2026-11-30T05:42:11Z",
+      "external_url": "https://www.youtube.com/watch?v=lsjKK_s_nyY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/lsjKK_s_nyY/",
+      "image": "https://i.ytimg.com/vi/lsjKK_s_nyY/hqdefault.jpg",
+      "title": "Melanie C - I turn to you [dance pop]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/lsjKK_s_nyY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:3pzzrklxmo4i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-3pzzrklxmo4i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/3pzzrklxmo4i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8zi9m/",
+            "id": "reddit-musicvideos-1y8zi9m",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8zi9m",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T05:04:41Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T05:04:41Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8zi9m/",
+      "date_published": "2026-11-30T05:04:41Z",
+      "external_url": "https://v.redd.it/3pzzrklxmo4i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-3pzzrklxmo4i1/",
+      "image": "https://external-preview.redd.it/enYxcDdoa3htbzRpMewaDzv4TrzYccoBfF0ZnvEOu2AOYBeu57IbvORWfqfw.jpeg?width=140&height=78&format=jpg&auto=webp&s=5764963d8b40a5d0edfd5285e2394d1ea7793437",
+      "title": "Jerovyn - Too young to die music video snippet [alt-hip Hop]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-3pzzrklxmo4i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:v962uhglio4i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-v962uhglio4i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/v962uhglio4i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8z1jt/",
+            "id": "reddit-musicvideos-1y8z1jt",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8z1jt",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T04:40:23Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T04:40:23Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8z1jt/",
+      "date_published": "2026-11-30T04:40:23Z",
+      "external_url": "https://v.redd.it/v962uhglio4i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-v962uhglio4i1/",
+      "image": "https://external-preview.redd.it/ZGxjbHlrZmxpbzRpMad2AP8pZMYzN6NJeHDnLCQ2K_czFnTw5XaRzNwd8V0Y.jpeg?width=140&height=140&format=jpg&auto=webp&s=07f93af62c3ce7fa1f9784db5358ac3465c4aff0",
+      "title": "Jerovyn - ( Tech gone burn her ) snippet [alt hip-hop ]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-v962uhglio4i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:joqrmm7yao4i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-joqrmm7yao4i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/joqrmm7yao4i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8yrfv/",
+            "id": "reddit-musicvideos-1y8yrfv",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8yrfv",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T04:25:50Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T04:25:50Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8yrfv/",
+      "date_published": "2026-11-30T04:25:50Z",
+      "external_url": "https://v.redd.it/joqrmm7yao4i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-joqrmm7yao4i1/",
+      "image": "https://external-preview.redd.it/N8QXfhskx_KoGPf_Ri6_6mypqAHJBBRJJm3yiznV_2w.png?width=140&height=73&auto=webp&s=a78a37c8278c492021378507d420cc825a713641",
+      "title": "Asap Rocky - Sweden Song[ [hiphop]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-joqrmm7yao4i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:o9s7fvsban4i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-o9s7fvsban4i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/o9s7fvsban4i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8ui3t/",
+            "id": "reddit-musicvideos-1y8ui3t",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8ui3t",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T00:52:45Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T00:52:45Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8ui3t/",
+      "date_published": "2026-11-30T00:52:45Z",
+      "external_url": "https://v.redd.it/o9s7fvsban4i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-o9s7fvsban4i1/",
+      "image": "https://external-preview.redd.it/VxTT2ZyEh5s28C1d0hGHAnRP_MeXXDgSfWm4dtklLPA.png?width=140&height=73&auto=webp&s=19cb063c4a9efb3f8f0fdac8258ec066d8d448af",
+      "title": "Caveplex - Life's Simple Calls [ Alternative / Nu-Disco ] [2026] ( Official Video V2 )",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-o9s7fvsban4i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:98EMJ1NVMmw",
+        "dateBasis": "publication",
+        "itemId": "98EMJ1NVMmw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=98EMJ1NVMmw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8u7ak/",
+            "id": "reddit-musicvideos-1y8u7ak",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8u7ak",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T00:38:15Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-30T00:38:15Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8u7ak/",
+      "date_published": "2026-11-30T00:38:15Z",
+      "external_url": "https://www.youtube.com/watch?v=98EMJ1NVMmw",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/98EMJ1NVMmw/",
+      "image": "https://i.ytimg.com/vi/98EMJ1NVMmw/hqdefault.jpg",
+      "title": "Always Grounded - The Eggnog Chronicles [Pop Punk]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/98EMJ1NVMmw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:z_aC5xPQ2f4",
+        "dateBasis": "publication",
+        "itemId": "z_aC5xPQ2f4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=z_aC5xPQ2f4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8ryfg/",
+            "id": "reddit-musicvideos-1y8ryfg",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8ryfg",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T22:54:42Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-29T22:54:42Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8ryfg/",
+      "date_published": "2026-11-29T22:54:42Z",
+      "external_url": "https://www.youtube.com/watch?v=z_aC5xPQ2f4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/z_aC5xPQ2f4/",
+      "image": "https://i.ytimg.com/vi/z_aC5xPQ2f4/hqdefault.jpg",
+      "title": "Ne Yo - closer [dance pop]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/z_aC5xPQ2f4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:EBAzlNJonO8",
+        "dateBasis": "publication",
+        "itemId": "EBAzlNJonO8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=EBAzlNJonO8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8qebt/",
+            "id": "reddit-musicvideos-1y8qebt",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8qebt",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T21:44:59Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-29T21:44:59Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8qebt/",
+      "date_published": "2026-11-29T21:44:59Z",
+      "external_url": "https://www.youtube.com/watch?v=EBAzlNJonO8",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/EBAzlNJonO8/",
+      "image": "https://i.ytimg.com/vi/EBAzlNJonO8/hqdefault.jpg",
+      "title": "Fever Ray - 'If I Had A Heart' [Electronic / Dark Pop] [2009]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/EBAzlNJonO8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:bw3P9LT5Q90",
+        "dateBasis": "publication",
+        "itemId": "bw3P9LT5Q90",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=bw3P9LT5Q90"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1y8pv2l/",
+            "id": "reddit-musicvideos-1y8pv2l",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1y8pv2l",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-29T21:21:18Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-11-29T21:21:18Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1y8pv2l/",
+      "date_published": "2026-11-29T21:21:18Z",
+      "external_url": "https://www.youtube.com/watch?v=bw3P9LT5Q90",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/bw3P9LT5Q90/",
+      "image": "https://i.ytimg.com/vi/bw3P9LT5Q90/hqdefault.jpg",
+      "title": "Myths and Monsters - The Last Ever Episode [synthpop]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/bw3P9LT5Q90/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:4Ba_qTPA4Ds",
@@ -20520,416 +20930,6 @@
       "image": "https://i.ytimg.com/vi/rz4L2LxD7Js/hqdefault.jpg",
       "title": "Knoxey - Cryptologyof the cryptic apology [midwest emo, alt, emo] (2025)",
       "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/rz4L2LxD7Js/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:E9DG-cxTwWk",
-        "dateBasis": "publication",
-        "itemId": "E9DG-cxTwWk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=E9DG-cxTwWk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xetvjb/",
-            "id": "reddit-musicvideos-1xetvjb",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xetvjb",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-25T05:22:56Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-25T05:22:56Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xetvjb/",
-      "date_published": "2026-10-25T05:22:56Z",
-      "external_url": "https://www.youtube.com/watch?v=E9DG-cxTwWk",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/E9DG-cxTwWk/",
-      "image": "https://i.ytimg.com/vi/E9DG-cxTwWk/hqdefault.jpg",
-      "title": "Amanda Palmer - Point Of It All [dark cabaret, punk cabaret, alternative rock, and art pop] 2010",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/E9DG-cxTwWk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:F7KdQ8CTe5E",
-        "dateBasis": "publication",
-        "itemId": "F7KdQ8CTe5E",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=F7KdQ8CTe5E"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xeqkrj/",
-            "id": "reddit-musicvideos-1xeqkrj",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xeqkrj",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-25T02:24:44Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-25T02:24:44Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xeqkrj/",
-      "date_published": "2026-10-25T02:24:44Z",
-      "external_url": "https://www.youtube.com/watch?v=F7KdQ8CTe5E",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/F7KdQ8CTe5E/",
-      "image": "https://i.ytimg.com/vi/F7KdQ8CTe5E/hqdefault.jpg",
-      "title": "Morgan Wallen - Smile [Country] 2024.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/F7KdQ8CTe5E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:5pZpIOE6tMk",
-        "dateBasis": "publication",
-        "itemId": "5pZpIOE6tMk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=5pZpIOE6tMk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xeprau/",
-            "id": "reddit-musicvideos-1xeprau",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xeprau",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-25T01:42:30Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-25T01:42:30Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xeprau/",
-      "date_published": "2026-10-25T01:42:30Z",
-      "external_url": "https://www.youtube.com/watch?v=5pZpIOE6tMk",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/5pZpIOE6tMk/",
-      "image": "https://i.ytimg.com/vi/5pZpIOE6tMk/hqdefault.jpg",
-      "title": "John Thornton - Don't Wanna Wait [pop/RnB] [2026]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/5pZpIOE6tMk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:yEOVToXQp0A",
-        "dateBasis": "publication",
-        "itemId": "yEOVToXQp0A",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=yEOVToXQp0A"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xepqk9/",
-            "id": "reddit-musicvideos-1xepqk9",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xepqk9",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-25T01:41:29Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-25T01:41:29Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xepqk9/",
-      "date_published": "2026-10-25T01:41:29Z",
-      "external_url": "https://www.youtube.com/watch?v=yEOVToXQp0A",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/yEOVToXQp0A/",
-      "image": "https://i.ytimg.com/vi/yEOVToXQp0A/hqdefault.jpg",
-      "title": "Kiz Kaprice - Dancefloor ft ZAANI [hip hop] [2026]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/yEOVToXQp0A/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:tv742dSunjU",
-        "dateBasis": "publication",
-        "itemId": "tv742dSunjU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=tv742dSunjU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xeokgi/",
-            "id": "reddit-musicvideos-1xeokgi",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xeokgi",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-25T00:43:14Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-25T00:43:14Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xeokgi/",
-      "date_published": "2026-10-25T00:43:14Z",
-      "external_url": "https://www.youtube.com/watch?v=tv742dSunjU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/tv742dSunjU/",
-      "image": "https://i.ytimg.com/vi/tv742dSunjU/hqdefault.jpg",
-      "title": "Keep Warm - Like You (Featuring Relient K) (Official Video)(2026)[Pop Punk ]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/tv742dSunjU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:aDAnOLcpzjg",
-        "dateBasis": "publication",
-        "itemId": "aDAnOLcpzjg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=aDAnOLcpzjg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xen5ra/",
-            "id": "reddit-musicvideos-1xen5ra",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xen5ra",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T23:35:52Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T23:35:52Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xen5ra/",
-      "date_published": "2026-10-24T23:35:52Z",
-      "external_url": "https://www.youtube.com/watch?v=aDAnOLcpzjg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/aDAnOLcpzjg/",
-      "image": "https://i.ytimg.com/vi/aDAnOLcpzjg/hqdefault.jpg",
-      "title": "Bruce Albert - Devastated [pop]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/aDAnOLcpzjg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:YL0xKY-WtZQ",
-        "dateBasis": "publication",
-        "itemId": "YL0xKY-WtZQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=YL0xKY-WtZQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xef6d0/",
-            "id": "reddit-musicvideos-1xef6d0",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xef6d0",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T17:54:22Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T17:54:22Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xef6d0/",
-      "date_published": "2026-10-24T17:54:22Z",
-      "external_url": "https://www.youtube.com/watch?v=YL0xKY-WtZQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/YL0xKY-WtZQ/",
-      "image": "https://i.ytimg.com/vi/YL0xKY-WtZQ/hqdefault.jpg",
-      "title": "Fine Here - It's gonna be fine [psychedelic rock] [2026]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/YL0xKY-WtZQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:w3bHjClyPdg",
-        "dateBasis": "publication",
-        "itemId": "w3bHjClyPdg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=w3bHjClyPdg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xeem5k/",
-            "id": "reddit-musicvideos-1xeem5k",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xeem5k",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T17:31:33Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T17:31:33Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xeem5k/",
-      "date_published": "2026-10-24T17:31:33Z",
-      "external_url": "https://www.youtube.com/watch?v=w3bHjClyPdg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/w3bHjClyPdg/",
-      "image": "https://i.ytimg.com/vi/w3bHjClyPdg/hqdefault.jpg",
-      "title": "A2 - SOMEBODY NEW [Alternative Rock] #A2Music #SomebodyNew #AltRock #EmoRock #CinematicRock #Vid...",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/w3bHjClyPdg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:w1sHhCnlQcM",
-        "dateBasis": "publication",
-        "itemId": "w1sHhCnlQcM",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=w1sHhCnlQcM"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xeeh22/",
-            "id": "reddit-musicvideos-1xeeh22",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xeeh22",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T17:25:50Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T17:25:50Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xeeh22/",
-      "date_published": "2026-10-24T17:25:50Z",
-      "external_url": "https://www.youtube.com/watch?v=w1sHhCnlQcM",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/w1sHhCnlQcM/",
-      "image": "https://i.ytimg.com/vi/w1sHhCnlQcM/hqdefault.jpg",
-      "title": "FLVCKKA, Yeri Mua ft. angely2k - NOTYPE Remix [Latin trap/Electronic Hyper Pop] [2025]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/w1sHhCnlQcM/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:KzGB8sqG01Q",
-        "dateBasis": "publication",
-        "itemId": "KzGB8sqG01Q",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=KzGB8sqG01Q"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xeb8xh/",
-            "id": "reddit-musicvideos-1xeb8xh",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xeb8xh",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-24T15:15:55Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-10-24T15:15:55Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xeb8xh/",
-      "date_published": "2026-10-24T15:15:55Z",
-      "external_url": "https://www.youtube.com/watch?v=KzGB8sqG01Q",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/KzGB8sqG01Q/",
-      "image": "https://i.ytimg.com/vi/KzGB8sqG01Q/hqdefault.jpg",
-      "title": "​The Donnas - Do You Wanna Hit It [Garage Rock] [2002] (Better quality rip)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/KzGB8sqG01Q/"
     }
   ],
   "title": "Music videos",
