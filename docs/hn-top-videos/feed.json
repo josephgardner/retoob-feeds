@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 4,
+    "itemCount": 2,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 49,
+    "revision": 50,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -14,19 +14,19 @@
   "items": [
     {
       "_retoob": {
-        "contentKey": "youtube:1MGjFKs9bnU",
+        "contentKey": "youtube:3sPj-J6pjZo",
         "dateBasis": "publication",
-        "itemId": "1MGjFKs9bnU",
+        "itemId": "3sPj-J6pjZo",
         "playback": {
           "mode": "external",
           "provider": "youtube",
           "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=1MGjFKs9bnU"
+          "url": "https://www.youtube.com/watch?v=3sPj-J6pjZo"
         },
         "recommendations": [
           {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50694564",
-            "id": "hn-50694564",
+            "discussionUrl": "https://news.ycombinator.com/item?id=50693565",
+            "id": "hn-50693565",
             "kind": "community",
             "publisher": {
               "name": "Hacker News",
@@ -35,108 +35,24 @@
             "recommendationBasis": "mention",
             "sourceUrl": "https://news.ycombinator.com/",
             "startSeconds": 0,
-            "upstreamItemId": "50694564",
+            "upstreamItemId": "50693565",
             "upstreamPublishedAt": {
               "precision": "exact",
-              "value": "2026-11-30T01:30:42Z"
+              "value": "2026-11-29T23:31:20Z"
             }
           }
         ],
         "revision": 1,
-        "sortAt": "2026-11-30T01:30:42Z",
+        "sortAt": "2026-11-29T23:31:20Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50694564. Not a verified endorsement.",
-      "date_published": "2026-11-30T01:30:42Z",
-      "external_url": "https://www.youtube.com/watch?v=1MGjFKs9bnU",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/1MGjFKs9bnU/",
-      "image": "https://i.ytimg.com/vi/1MGjFKs9bnU/hqdefault.jpg",
-      "title": "Farewell Etaoin Shrdlu [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/1MGjFKs9bnU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:WtvfnRPapb0",
-        "dateBasis": "publication",
-        "itemId": "WtvfnRPapb0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=WtvfnRPapb0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50687412",
-            "id": "hn-50687412",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50687412",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-29T12:44:19Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-11-29T12:44:19Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50687412. Not a verified endorsement.",
-      "date_published": "2026-11-29T12:44:19Z",
-      "external_url": "https://www.youtube.com/watch?v=WtvfnRPapb0",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/WtvfnRPapb0/",
-      "image": "https://i.ytimg.com/vi/WtvfnRPapb0/hqdefault.jpg",
-      "title": "Doom on an E-Paper price tag with 24KB RAM [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/WtvfnRPapb0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:hJ1-BgIanB4",
-        "dateBasis": "publication",
-        "itemId": "hJ1-BgIanB4",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=hJ1-BgIanB4"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50686168",
-            "id": "hn-50686168",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50686168",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-29T08:56:17Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-11-29T08:56:17Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50686168. Not a verified endorsement.",
-      "date_published": "2026-11-29T08:56:17Z",
-      "external_url": "https://www.youtube.com/watch?v=hJ1-BgIanB4",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/hJ1-BgIanB4/",
-      "image": "https://i.ytimg.com/vi/hJ1-BgIanB4/hqdefault.jpg",
-      "title": "The Super El Niño Just Exposed the US Nuclear Waste Problem [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/hJ1-BgIanB4/"
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50693565. Not a verified endorsement.",
+      "date_published": "2026-11-29T23:31:20Z",
+      "external_url": "https://www.youtube.com/watch?v=3sPj-J6pjZo",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/3sPj-J6pjZo/",
+      "image": "https://i.ytimg.com/vi/3sPj-J6pjZo/hqdefault.jpg",
+      "title": "Corey Quinn – AWS Keynote: If I Were Starting over [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/3sPj-J6pjZo/"
     },
     {
       "_retoob": {
