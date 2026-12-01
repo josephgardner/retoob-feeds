@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 37,
+    "revision": 38,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,63 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:ommuBQGJiSw",
+        "dateBasis": "publication",
+        "itemId": "ommuBQGJiSw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=ommuBQGJiSw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1y9m67u/",
+            "id": "reddit-youtubehaiku-1y9m67u",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1y9m67u",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T22:37:05Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1y9m4cl/",
+            "id": "reddit-youtubehaiku-1y9m4cl",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1y9m4cl",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T22:34:50Z"
+            }
+          }
+        ],
+        "revision": 38,
+        "sortAt": "2026-11-30T22:37:05Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1y9m67u/\nhttps://www.reddit.com/r/youtubehaiku/comments/1y9m4cl/",
+      "date_published": "2026-11-30T22:37:05Z",
+      "external_url": "https://www.youtube.com/watch?v=ommuBQGJiSw",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/ommuBQGJiSw/",
+      "image": "https://i.ytimg.com/vi/ommuBQGJiSw/hqdefault.jpg",
+      "title": "[Haiku] The shortest animation EVER made",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/ommuBQGJiSw/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:dmvZ6O1A9iE",
@@ -21078,47 +21135,6 @@
       "image": "https://i.ytimg.com/vi/TvieaEvdNoQ/hqdefault.jpg",
       "title": "So, what did you think of Dune 2? [poetry]",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/TvieaEvdNoQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:J_Z3nVCXnTA",
-        "dateBasis": "publication",
-        "itemId": "J_Z3nVCXnTA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=J_Z3nVCXnTA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1ryomur/",
-            "id": "reddit-youtubehaiku-1ryomur",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1ryomur",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-20T06:19:14Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-20T06:19:14Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1ryomur/",
-      "date_published": "2026-03-20T06:19:14Z",
-      "external_url": "https://www.youtube.com/watch?v=J_Z3nVCXnTA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/J_Z3nVCXnTA/",
-      "image": "https://i.ytimg.com/vi/J_Z3nVCXnTA/hqdefault.jpg",
-      "title": "A question of all time [poetry]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/J_Z3nVCXnTA/"
     }
   ],
   "title": "Quick clips",

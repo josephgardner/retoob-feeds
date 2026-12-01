@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 50,
+    "revision": 51,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,170 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:1v6HHgjFU10",
+        "dateBasis": "publication",
+        "itemId": "1v6HHgjFU10",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=1v6HHgjFU10"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y9km45/",
+            "id": "reddit-obscuremedia-1y9km45",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y9km45",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T21:34:46Z"
+            }
+          }
+        ],
+        "revision": 51,
+        "sortAt": "2026-11-30T21:34:46Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y9km45/",
+      "date_published": "2026-11-30T21:34:46Z",
+      "external_url": "https://www.youtube.com/watch?v=1v6HHgjFU10",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/1v6HHgjFU10/",
+      "image": "https://i.ytimg.com/vi/1v6HHgjFU10/hqdefault.jpg",
+      "title": "I, MIKE KENNY 1964   Arthur Kennedy, Martin Balsam - directed by Ted Pos...",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/1v6HHgjFU10/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:ur8DahOqL40",
+        "dateBasis": "publication",
+        "itemId": "ur8DahOqL40",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=ur8DahOqL40"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y9fsnr/",
+            "id": "reddit-obscuremedia-1y9fsnr",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y9fsnr",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T18:30:50Z"
+            }
+          }
+        ],
+        "revision": 51,
+        "sortAt": "2026-11-30T18:30:50Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y9fsnr/",
+      "date_published": "2026-11-30T18:30:50Z",
+      "external_url": "https://www.youtube.com/watch?v=ur8DahOqL40",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/ur8DahOqL40/",
+      "image": "https://i.ytimg.com/vi/ur8DahOqL40/hqdefault.jpg",
+      "title": "Grendel Grendel Grendel (1981) - The Tale of Beowulf",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/ur8DahOqL40/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:3e7_OidOnS4",
+        "dateBasis": "publication",
+        "itemId": "3e7_OidOnS4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=3e7_OidOnS4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y9au0m/",
+            "id": "reddit-obscuremedia-1y9au0m",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y9au0m",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T15:25:08Z"
+            }
+          }
+        ],
+        "revision": 51,
+        "sortAt": "2026-11-30T15:25:08Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y9au0m/",
+      "date_published": "2026-11-30T15:25:08Z",
+      "external_url": "https://www.youtube.com/watch?v=3e7_OidOnS4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/3e7_OidOnS4/",
+      "image": "https://i.ytimg.com/vi/3e7_OidOnS4/hqdefault.jpg",
+      "title": "THE HUNTER 1952 Operation Ashes starring Barry Nelson rare Cold War era ...",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/3e7_OidOnS4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:M5ZSoUV32GM",
+        "dateBasis": "publication",
+        "itemId": "M5ZSoUV32GM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=M5ZSoUV32GM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1y96o9x/",
+            "id": "reddit-obscuremedia-1y96o9x",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1y96o9x",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T12:14:33Z"
+            }
+          }
+        ],
+        "revision": 51,
+        "sortAt": "2026-11-30T12:14:33Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1y96o9x/",
+      "date_published": "2026-11-30T12:14:33Z",
+      "external_url": "https://www.youtube.com/watch?v=M5ZSoUV32GM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/M5ZSoUV32GM/",
+      "image": "https://i.ytimg.com/vi/M5ZSoUV32GM/hqdefault.jpg",
+      "title": "THE PURSUERS 1961 The Accident   Louis Hayward, Norman Bird, Neil Hallett",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/M5ZSoUV32GM/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:7TgxJVoxKqk",
@@ -20907,170 +21071,6 @@
       "image": "https://i.ytimg.com/vi/5SC2UhOndak/hqdefault.jpg",
       "title": "TJ Bearytales Music Video: Sharing the Gift Of Story (2006)",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/5SC2UhOndak/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:w49paZvjJww",
-        "dateBasis": "publication",
-        "itemId": "w49paZvjJww",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=w49paZvjJww"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w6butf/",
-            "id": "reddit-obscuremedia-1w6butf",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w6butf",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-03T16:12:38Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-03T16:12:38Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w6butf/",
-      "date_published": "2026-09-03T16:12:38Z",
-      "external_url": "https://www.youtube.com/watch?v=w49paZvjJww",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/w49paZvjJww/",
-      "image": "https://i.ytimg.com/vi/w49paZvjJww/hqdefault.jpg",
-      "title": "Weezer - Say It Ain’t So demo version (1992)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/w49paZvjJww/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:y0i4ovikcGg",
-        "dateBasis": "publication",
-        "itemId": "y0i4ovikcGg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=y0i4ovikcGg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w68mbm/",
-            "id": "reddit-obscuremedia-1w68mbm",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w68mbm",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-03T14:14:07Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-03T14:14:07Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w68mbm/",
-      "date_published": "2026-09-03T14:14:07Z",
-      "external_url": "https://www.youtube.com/watch?v=y0i4ovikcGg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/y0i4ovikcGg/",
-      "image": "https://i.ytimg.com/vi/y0i4ovikcGg/hqdefault.jpg",
-      "title": "The Classic Aerobic Woman (1980)s (Side 1)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/y0i4ovikcGg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:XGyE8yNodAU",
-        "dateBasis": "publication",
-        "itemId": "XGyE8yNodAU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=XGyE8yNodAU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w5rvk6/",
-            "id": "reddit-obscuremedia-1w5rvk6",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w5rvk6",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-03T00:14:52Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-03T00:14:52Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w5rvk6/",
-      "date_published": "2026-09-03T00:14:52Z",
-      "external_url": "https://www.youtube.com/watch?v=XGyE8yNodAU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/XGyE8yNodAU/",
-      "image": "https://i.ytimg.com/vi/XGyE8yNodAU/hqdefault.jpg",
-      "title": "I Went Down the Joe Lowsac Rabbit Hole (2026)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/XGyE8yNodAU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:6ps0B9syELA",
-        "dateBasis": "publication",
-        "itemId": "6ps0B9syELA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=6ps0B9syELA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1w5r3ie/",
-            "id": "reddit-obscuremedia-1w5r3ie",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1w5r3ie",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-02T23:41:34Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-02T23:41:34Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1w5r3ie/",
-      "date_published": "2026-09-02T23:41:34Z",
-      "external_url": "https://www.youtube.com/watch?v=6ps0B9syELA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/6ps0B9syELA/",
-      "image": "https://i.ytimg.com/vi/6ps0B9syELA/hqdefault.jpg",
-      "title": "Angry Samoans - Time Has Come Today (1980)s",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/6ps0B9syELA/"
     }
   ],
   "title": "Obscure finds",

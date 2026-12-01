@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-artisanvideos",
     "publicationEpoch": "reddit-public-20261106-artisanvideos",
-    "revision": 19,
+    "revision": 20,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,86 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "reddit:x7qp869i5u4i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-x7qp869i5u4i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/x7qp869i5u4i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1y9nksw/",
+            "id": "reddit-artisanvideos-1y9nksw",
+            "kind": "community",
+            "publisher": {
+              "name": "r/artisanvideos",
+              "url": "https://www.reddit.com/r/artisanvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
+            "upstreamItemId": "1y9nksw",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T23:37:43Z"
+            }
+          }
+        ],
+        "revision": 20,
+        "sortAt": "2026-11-30T23:37:43Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1y9nksw/",
+      "date_published": "2026-11-30T23:37:43Z",
+      "external_url": "https://v.redd.it/x7qp869i5u4i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-x7qp869i5u4i1/",
+      "title": "Making indigo tie-dye earrings by hand [0:20]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-x7qp869i5u4i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:ni3s6eiz3u4i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-ni3s6eiz3u4i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/ni3s6eiz3u4i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1y9ndvn/",
+            "id": "reddit-artisanvideos-1y9ndvn",
+            "kind": "community",
+            "publisher": {
+              "name": "r/artisanvideos",
+              "url": "https://www.reddit.com/r/artisanvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
+            "upstreamItemId": "1y9ndvn",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-30T23:29:12Z"
+            }
+          }
+        ],
+        "revision": 20,
+        "sortAt": "2026-11-30T23:29:12Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1y9ndvn/",
+      "date_published": "2026-11-30T23:29:12Z",
+      "external_url": "https://v.redd.it/ni3s6eiz3u4i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-ni3s6eiz3u4i1/",
+      "title": "Making indigo tie-dye earrings by hand",
+      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-ni3s6eiz3u4i1/"
+    },
     {
       "_retoob": {
         "contentKey": "reddit:p2wsvv61ea4i1",
@@ -21695,88 +21775,6 @@
       "image": "https://i.ytimg.com/vi/BYPQ1FueW6g/hqdefault.jpg",
       "title": "Timeless Wisdom from Fyodor Dostoyevsky - Quotes That Will Change Your Life",
       "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/BYPQ1FueW6g/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:T1KWaBpYY4w",
-        "dateBasis": "publication",
-        "itemId": "T1KWaBpYY4w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=T1KWaBpYY4w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1h1j73r/",
-            "id": "reddit-artisanvideos-1h1j73r",
-            "kind": "community",
-            "publisher": {
-              "name": "r/artisanvideos",
-              "url": "https://www.reddit.com/r/artisanvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
-            "upstreamItemId": "1h1j73r",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2024-11-28T00:19:21Z"
-            }
-          }
-        ],
-        "revision": 6,
-        "sortAt": "2024-11-28T00:19:21Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1h1j73r/",
-      "date_published": "2024-11-28T00:19:21Z",
-      "external_url": "https://www.youtube.com/watch?v=T1KWaBpYY4w",
-      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/T1KWaBpYY4w/",
-      "image": "https://i.ytimg.com/vi/T1KWaBpYY4w/hqdefault.jpg",
-      "title": "Exploring Prague’s Mystical Past Through Its Stunning Architecture 🌌✨",
-      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/T1KWaBpYY4w/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:yO08Oa9u1g8",
-        "dateBasis": "publication",
-        "itemId": "yO08Oa9u1g8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=yO08Oa9u1g8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1g0kiqr/",
-            "id": "reddit-artisanvideos-1g0kiqr",
-            "kind": "community",
-            "publisher": {
-              "name": "r/artisanvideos",
-              "url": "https://www.reddit.com/r/artisanvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
-            "upstreamItemId": "1g0kiqr",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2024-10-10T14:47:23Z"
-            }
-          }
-        ],
-        "revision": 16,
-        "sortAt": "2024-10-10T14:47:23Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1g0kiqr/",
-      "date_published": "2024-10-10T14:47:23Z",
-      "external_url": "https://www.youtube.com/watch?v=yO08Oa9u1g8",
-      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/yO08Oa9u1g8/",
-      "image": "https://i.ytimg.com/vi/yO08Oa9u1g8/hqdefault.jpg",
-      "title": "planning ahead and great memories",
-      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/yO08Oa9u1g8/"
     }
   ],
   "title": "Craft & making",
