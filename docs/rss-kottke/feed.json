@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 70,
+    "itemCount": 72,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 20,
+    "revision": 21,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:kss72f5jxGk",
+        "dateBasis": "publication",
+        "itemId": "kss72f5jxGk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=kss72f5jxGk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/the-stone-age-masterpiece-of-chauvet-cave",
+            "id": "rss-349f881edb46c5d6f11e454c4a96efec",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-01:50083",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-01T21:50:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-01T21:50:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/the-stone-age-masterpiece-of-chauvet-cave. Not a verified endorsement.",
+      "date_published": "2026-12-01T21:50:00Z",
+      "external_url": "https://www.youtube.com/watch?v=kss72f5jxGk",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/kss72f5jxGk/",
+      "image": "https://i.ytimg.com/vi/kss72f5jxGk/hqdefault.jpg",
+      "title": "The Stone Age Masterpiece of Chauvet Cave",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/kss72f5jxGk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:5ctTVpQstC0",
+        "dateBasis": "publication",
+        "itemId": "5ctTVpQstC0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=5ctTVpQstC0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050060-competing-against-each-ot",
+            "id": "rss-eac49d7348152a2716b827630f47b9be",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-01:50060",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-01T16:32:10Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-01T16:32:10Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050060-competing-against-each-ot. Not a verified endorsement.",
+      "date_published": "2026-12-01T16:32:10Z",
+      "external_url": "https://www.youtube.com/watch?v=5ctTVpQstC0",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/5ctTVpQstC0/",
+      "image": "https://i.ytimg.com/vi/5ctTVpQstC0/hqdefault.jpg",
+      "title": "Teens are competing against each other in aura farming...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/5ctTVpQstC0/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:-2--8j4JRcI",
