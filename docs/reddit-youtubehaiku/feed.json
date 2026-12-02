@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 38,
+    "revision": 39,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:Y-gNtYfePOc",
+        "dateBasis": "publication",
+        "itemId": "Y-gNtYfePOc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Y-gNtYfePOc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yad32m/",
+            "id": "reddit-youtubehaiku-1yad32m",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yad32m",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-01T19:45:57Z"
+            }
+          }
+        ],
+        "revision": 39,
+        "sortAt": "2026-12-01T19:45:57Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yad32m/",
+      "date_published": "2026-12-01T19:45:57Z",
+      "external_url": "https://www.youtube.com/watch?v=Y-gNtYfePOc",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Y-gNtYfePOc/",
+      "image": "https://i.ytimg.com/vi/Y-gNtYfePOc/hqdefault.jpg",
+      "title": "[Haiku] Great Grandma, You always know just what to say!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Y-gNtYfePOc/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:5FDvSZUcHoE",
+        "dateBasis": "publication",
+        "itemId": "5FDvSZUcHoE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=5FDvSZUcHoE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1y9tgfo/",
+            "id": "reddit-youtubehaiku-1y9tgfo",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1y9tgfo",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-01T04:11:30Z"
+            }
+          }
+        ],
+        "revision": 39,
+        "sortAt": "2026-12-01T04:11:30Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1y9tgfo/",
+      "date_published": "2026-12-01T04:11:30Z",
+      "external_url": "https://www.youtube.com/watch?v=5FDvSZUcHoE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/5FDvSZUcHoE/",
+      "image": "https://i.ytimg.com/vi/5FDvSZUcHoE/hqdefault.jpg",
+      "title": "[Poetry] Mario is in the audience",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/5FDvSZUcHoE/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:ommuBQGJiSw",
@@ -21053,88 +21135,6 @@
       "image": "https://i.ytimg.com/vi/YtQAzG-j1RQ/hqdefault.jpg",
       "title": "[Haiku] Billions must",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/YtQAzG-j1RQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Xvd9sDHFXRQ",
-        "dateBasis": "publication",
-        "itemId": "Xvd9sDHFXRQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Xvd9sDHFXRQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1rz17kv/",
-            "id": "reddit-youtubehaiku-1rz17kv",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1rz17kv",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-20T16:37:01Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-20T16:37:01Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1rz17kv/",
-      "date_published": "2026-03-20T16:37:01Z",
-      "external_url": "https://www.youtube.com/watch?v=Xvd9sDHFXRQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Xvd9sDHFXRQ/",
-      "image": "https://i.ytimg.com/vi/Xvd9sDHFXRQ/hqdefault.jpg",
-      "title": "[Poetry] Chuck Norris vs. Scout Trooper",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Xvd9sDHFXRQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:TvieaEvdNoQ",
-        "dateBasis": "publication",
-        "itemId": "TvieaEvdNoQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=TvieaEvdNoQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1ryv0jl/",
-            "id": "reddit-youtubehaiku-1ryv0jl",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1ryv0jl",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-20T12:33:23Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-20T12:33:23Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1ryv0jl/",
-      "date_published": "2026-03-20T12:33:23Z",
-      "external_url": "https://www.youtube.com/watch?v=TvieaEvdNoQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/TvieaEvdNoQ/",
-      "image": "https://i.ytimg.com/vi/TvieaEvdNoQ/hqdefault.jpg",
-      "title": "So, what did you think of Dune 2? [poetry]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/TvieaEvdNoQ/"
     }
   ],
   "title": "Quick clips",
