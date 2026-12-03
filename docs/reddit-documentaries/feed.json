@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 48,
+    "revision": 49,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,325 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:6eurHPpkgfA",
+        "dateBasis": "publication",
+        "itemId": "6eurHPpkgfA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=6eurHPpkgfA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ybitld/",
+            "id": "reddit-documentaries-1ybitld",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ybitld",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T02:57:27Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-03T02:57:27Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ybitld/",
+      "date_published": "2026-12-03T02:57:27Z",
+      "external_url": "https://www.youtube.com/watch?v=6eurHPpkgfA",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/6eurHPpkgfA/",
+      "image": "https://i.ytimg.com/vi/6eurHPpkgfA/hqdefault.jpg",
+      "title": "Mao's Great Famine (2010) [00:51:08]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/6eurHPpkgfA/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:C7gZCQWq99I",
+        "dateBasis": "publication",
+        "itemId": "C7gZCQWq99I",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=C7gZCQWq99I"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ybihds/",
+            "id": "reddit-documentaries-1ybihds",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ybihds",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T02:41:12Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-03T02:41:12Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ybihds/",
+      "date_published": "2026-12-03T02:41:12Z",
+      "external_url": "https://www.youtube.com/watch?v=C7gZCQWq99I",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/C7gZCQWq99I/",
+      "image": "https://i.ytimg.com/vi/C7gZCQWq99I/hqdefault.jpg",
+      "title": "Russell Crowe Narrates Fearless Surfer Gang | Bra Boys (2007) |",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/C7gZCQWq99I/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:qVKD3-l_QUo",
+        "dateBasis": "publication",
+        "itemId": "qVKD3-l_QUo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=qVKD3-l_QUo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ybi7e7/",
+            "id": "reddit-documentaries-1ybi7e7",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ybi7e7",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T02:28:07Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ybi601/",
+            "id": "reddit-documentaries-1ybi601",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ybi601",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T02:26:11Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-03T02:28:07Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ybi7e7/\nhttps://www.reddit.com/r/documentaries/comments/1ybi601/",
+      "date_published": "2026-12-03T02:28:07Z",
+      "external_url": "https://www.youtube.com/watch?v=qVKD3-l_QUo",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/qVKD3-l_QUo/",
+      "image": "https://i.ytimg.com/vi/qVKD3-l_QUo/hqdefault.jpg",
+      "title": "Combat Obscura (2018) [1:10:00]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/qVKD3-l_QUo/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:0UcVaRym3kk",
+        "dateBasis": "publication",
+        "itemId": "0UcVaRym3kk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=0UcVaRym3kk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yb9jib/",
+            "id": "reddit-documentaries-1yb9jib",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yb9jib",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T20:22:45Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-02T20:22:45Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yb9jib/",
+      "date_published": "2026-12-02T20:22:45Z",
+      "external_url": "https://www.youtube.com/watch?v=0UcVaRym3kk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/0UcVaRym3kk/",
+      "image": "https://i.ytimg.com/vi/0UcVaRym3kk/hqdefault.jpg",
+      "title": "They lost their club… so they rebuilt it | The Bury FC Story (2026) [00:22:31]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/0UcVaRym3kk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Fm2zfXjIKig",
+        "dateBasis": "publication",
+        "itemId": "Fm2zfXjIKig",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Fm2zfXjIKig"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yb98vv/",
+            "id": "reddit-documentaries-1yb98vv",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yb98vv",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T20:11:35Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yb96q8/",
+            "id": "reddit-documentaries-1yb96q8",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yb96q8",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T20:09:23Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-02T20:11:35Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yb98vv/\nhttps://www.reddit.com/r/documentaries/comments/1yb96q8/",
+      "date_published": "2026-12-02T20:11:35Z",
+      "external_url": "https://www.youtube.com/watch?v=Fm2zfXjIKig",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/Fm2zfXjIKig/",
+      "image": "https://i.ytimg.com/vi/Fm2zfXjIKig/hqdefault.jpg",
+      "title": "The Dark Reality of Jesse James (2006) [51:25]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/Fm2zfXjIKig/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:50ovl-p48ys",
+        "dateBasis": "publication",
+        "itemId": "50ovl-p48ys",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=50ovl-p48ys"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yaw16f/",
+            "id": "reddit-documentaries-1yaw16f",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yaw16f",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T11:16:12Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-02T11:16:12Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yaw16f/",
+      "date_published": "2026-12-02T11:16:12Z",
+      "external_url": "https://www.youtube.com/watch?v=50ovl-p48ys",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/50ovl-p48ys/",
+      "image": "https://i.ytimg.com/vi/50ovl-p48ys/hqdefault.jpg",
+      "title": "Are You Afraid of The Dark ?? Documentary (1996) [10:34]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/50ovl-p48ys/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:n0BEzwVwQMI",
+        "dateBasis": "publication",
+        "itemId": "n0BEzwVwQMI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=n0BEzwVwQMI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yavqpx/",
+            "id": "reddit-documentaries-1yavqpx",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yavqpx",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T10:59:33Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-02T10:59:33Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yavqpx/",
+      "date_published": "2026-12-02T10:59:33Z",
+      "external_url": "https://www.youtube.com/watch?v=n0BEzwVwQMI",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/n0BEzwVwQMI/",
+      "image": "https://i.ytimg.com/vi/n0BEzwVwQMI/hqdefault.jpg",
+      "title": "Dentistry Before Anesthesia Was Brutal (2026) - A short animated documentary on how dentists conquered pain from 1788 to modern lidocaine [00:13:34]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/n0BEzwVwQMI/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:Mdj-EeFIKZc",
@@ -21584,309 +21903,6 @@
       "image": "https://i.ytimg.com/vi/p_cxHnAI_ZU/hqdefault.jpg",
       "title": "How 9 People Escaped North Korea (2026) [00:08:02]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/p_cxHnAI_ZU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:J7UXdr1l1lY",
-        "dateBasis": "publication",
-        "itemId": "J7UXdr1l1lY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=J7UXdr1l1lY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wadi8b/",
-            "id": "reddit-documentaries-1wadi8b",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wadi8b",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-08T03:48:03Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-08T03:48:03Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wadi8b/",
-      "date_published": "2026-09-08T03:48:03Z",
-      "external_url": "https://www.youtube.com/watch?v=J7UXdr1l1lY",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/J7UXdr1l1lY/",
-      "image": "https://i.ytimg.com/vi/J7UXdr1l1lY/hqdefault.jpg",
-      "title": "SILENCED (2014) [01:42:34]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/J7UXdr1l1lY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:prWvs-loMLc",
-        "dateBasis": "publication",
-        "itemId": "prWvs-loMLc",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=prWvs-loMLc"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wadhj5/",
-            "id": "reddit-documentaries-1wadhj5",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wadhj5",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-08T03:47:00Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-08T03:47:00Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wadhj5/",
-      "date_published": "2026-09-08T03:47:00Z",
-      "external_url": "https://www.youtube.com/watch?v=prWvs-loMLc",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/prWvs-loMLc/",
-      "image": "https://i.ytimg.com/vi/prWvs-loMLc/hqdefault.jpg",
-      "title": "The Insane Work Ethic of MF DOOM (2026) [00:16:49]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/prWvs-loMLc/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:wqFWteTKt0w",
-        "dateBasis": "publication",
-        "itemId": "wqFWteTKt0w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=wqFWteTKt0w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wa2wdl/",
-            "id": "reddit-documentaries-1wa2wdl",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wa2wdl",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T20:06:17Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-07T20:06:17Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wa2wdl/",
-      "date_published": "2026-09-07T20:06:17Z",
-      "external_url": "https://www.youtube.com/watch?v=wqFWteTKt0w",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wqFWteTKt0w/",
-      "image": "https://i.ytimg.com/vi/wqFWteTKt0w/hqdefault.jpg",
-      "title": "Bully (2011) [1:38:45]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wqFWteTKt0w/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:alQlV9xf52U",
-        "dateBasis": "publication",
-        "itemId": "alQlV9xf52U",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=alQlV9xf52U"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w9w042/",
-            "id": "reddit-documentaries-1w9w042",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w9w042",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T15:55:32Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-07T15:55:32Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1w9w042/",
-      "date_published": "2026-09-07T15:55:32Z",
-      "external_url": "https://www.youtube.com/watch?v=alQlV9xf52U",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/alQlV9xf52U/",
-      "image": "https://i.ytimg.com/vi/alQlV9xf52U/hqdefault.jpg",
-      "title": "Raj’in (“We Shall Return”) [Trailer] For decades, B’Tselem has documented violence, demolitions, displacement and the dispossession of Palestinians from their land in the West Bank.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/alQlV9xf52U/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:dweOwgYIxeg",
-        "dateBasis": "publication",
-        "itemId": "dweOwgYIxeg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=dweOwgYIxeg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w9uj0m/",
-            "id": "reddit-documentaries-1w9uj0m",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w9uj0m",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T15:00:42Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-07T15:00:42Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1w9uj0m/",
-      "date_published": "2026-09-07T15:00:42Z",
-      "external_url": "https://www.youtube.com/watch?v=dweOwgYIxeg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/dweOwgYIxeg/",
-      "image": "https://i.ytimg.com/vi/dweOwgYIxeg/hqdefault.jpg",
-      "title": "The History of Iran (2026) [33:05]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/dweOwgYIxeg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:RR3ZSnZOxCA",
-        "dateBasis": "publication",
-        "itemId": "RR3ZSnZOxCA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=RR3ZSnZOxCA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w9s95g/",
-            "id": "reddit-documentaries-1w9s95g",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w9s95g",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T13:30:28Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-07T13:30:28Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1w9s95g/",
-      "date_published": "2026-09-07T13:30:28Z",
-      "external_url": "https://www.youtube.com/watch?v=RR3ZSnZOxCA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/RR3ZSnZOxCA/",
-      "image": "https://i.ytimg.com/vi/RR3ZSnZOxCA/hqdefault.jpg",
-      "title": "The Servant Girl Annihilator (1885) — America's first documented serial killer, still unsolved, and predates Jack the Ripper by three years [00:12:11]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/RR3ZSnZOxCA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:BTyI95EjasY",
-        "dateBasis": "publication",
-        "itemId": "BTyI95EjasY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=BTyI95EjasY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w9qig6/",
-            "id": "reddit-documentaries-1w9qig6",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w9qig6",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T12:14:13Z"
-            }
-          },
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1w9qgfd/",
-            "id": "reddit-documentaries-1w9qgfd",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1w9qgfd",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T12:11:38Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-07T12:14:13Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1w9qig6/\nhttps://www.reddit.com/r/documentaries/comments/1w9qgfd/",
-      "date_published": "2026-09-07T12:14:13Z",
-      "external_url": "https://www.youtube.com/watch?v=BTyI95EjasY",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/BTyI95EjasY/",
-      "image": "https://i.ytimg.com/vi/BTyI95EjasY/hqdefault.jpg",
-      "title": "9/11 In Real Time (2022) - an assemblage of real news coverage, documentaries, and amateur video compiled and edited together to follow the morning of September 11, 2001 in real time as it unfolded. [03.14.34]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/BTyI95EjasY/"
     }
   ],
   "title": "Documentaries",

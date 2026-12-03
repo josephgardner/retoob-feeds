@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-artisanvideos",
     "publicationEpoch": "reddit-public-20261106-artisanvideos",
-    "revision": 20,
+    "revision": 21,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,86 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "reddit:t3bkrt4pva5i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-t3bkrt4pva5i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/t3bkrt4pva5i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1ybod58/",
+            "id": "reddit-artisanvideos-1ybod58",
+            "kind": "community",
+            "publisher": {
+              "name": "r/artisanvideos",
+              "url": "https://www.reddit.com/r/artisanvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
+            "upstreamItemId": "1ybod58",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T07:56:27Z"
+            }
+          }
+        ],
+        "revision": 21,
+        "sortAt": "2026-12-03T07:56:27Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1ybod58/",
+      "date_published": "2026-12-03T07:56:27Z",
+      "external_url": "https://v.redd.it/t3bkrt4pva5i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-t3bkrt4pva5i1/",
+      "title": "A Look at How I Make a Handmade Alligator Leather Wallet [00:05:07]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-t3bkrt4pva5i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:1ewvg6dpua5i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-1ewvg6dpua5i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/1ewvg6dpua5i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1ybo8x0/",
+            "id": "reddit-artisanvideos-1ybo8x0",
+            "kind": "community",
+            "publisher": {
+              "name": "r/artisanvideos",
+              "url": "https://www.reddit.com/r/artisanvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
+            "upstreamItemId": "1ybo8x0",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T07:48:36Z"
+            }
+          }
+        ],
+        "revision": 21,
+        "sortAt": "2026-12-03T07:48:36Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1ybo8x0/",
+      "date_published": "2026-12-03T07:48:36Z",
+      "external_url": "https://v.redd.it/1ewvg6dpua5i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-1ewvg6dpua5i1/",
+      "title": "Making a Handmade Alligator Leather Wallet",
+      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/reddit-1ewvg6dpua5i1/"
+    },
     {
       "_retoob": {
         "contentKey": "reddit:x7qp869i5u4i1",
@@ -21693,88 +21773,6 @@
       "image": "https://i.ytimg.com/vi/_gFP4vvZjMY/hqdefault.jpg",
       "title": "Irish Wisdom: Timeless Proverbs & Sayings You’ll Love!?",
       "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/_gFP4vvZjMY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:jncGwV0F2zs",
-        "dateBasis": "publication",
-        "itemId": "jncGwV0F2zs",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=jncGwV0F2zs"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1h3bqd6/",
-            "id": "reddit-artisanvideos-1h3bqd6",
-            "kind": "community",
-            "publisher": {
-              "name": "r/artisanvideos",
-              "url": "https://www.reddit.com/r/artisanvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
-            "upstreamItemId": "1h3bqd6",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2024-11-30T12:38:57Z"
-            }
-          }
-        ],
-        "revision": 6,
-        "sortAt": "2024-11-30T12:38:57Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1h3bqd6/",
-      "date_published": "2024-11-30T12:38:57Z",
-      "external_url": "https://www.youtube.com/watch?v=jncGwV0F2zs",
-      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/jncGwV0F2zs/",
-      "image": "https://i.ytimg.com/vi/jncGwV0F2zs/hqdefault.jpg",
-      "title": "He's Got the FASTEST Cutting Skills I've Ever Seen! [3:04]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/jncGwV0F2zs/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:BYPQ1FueW6g",
-        "dateBasis": "publication",
-        "itemId": "BYPQ1FueW6g",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=BYPQ1FueW6g"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1h1vha8/",
-            "id": "reddit-artisanvideos-1h1vha8",
-            "kind": "community",
-            "publisher": {
-              "name": "r/artisanvideos",
-              "url": "https://www.reddit.com/r/artisanvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
-            "upstreamItemId": "1h1vha8",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2024-11-28T13:02:33Z"
-            }
-          }
-        ],
-        "revision": 6,
-        "sortAt": "2024-11-28T13:02:33Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1h1vha8/",
-      "date_published": "2024-11-28T13:02:33Z",
-      "external_url": "https://www.youtube.com/watch?v=BYPQ1FueW6g",
-      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/BYPQ1FueW6g/",
-      "image": "https://i.ytimg.com/vi/BYPQ1FueW6g/hqdefault.jpg",
-      "title": "Timeless Wisdom from Fyodor Dostoyevsky - Quotes That Will Change Your Life",
-      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/BYPQ1FueW6g/"
     }
   ],
   "title": "Craft & making",

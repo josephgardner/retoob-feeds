@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 39,
+    "revision": 40,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,145 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:CK2qhMEW9Zg",
+        "dateBasis": "publication",
+        "itemId": "CK2qhMEW9Zg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=CK2qhMEW9Zg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yb8x8k/",
+            "id": "reddit-youtubehaiku-1yb8x8k",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yb8x8k",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T19:59:27Z"
+            }
+          }
+        ],
+        "revision": 40,
+        "sortAt": "2026-12-02T19:59:27Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yb8x8k/",
+      "date_published": "2026-12-02T19:59:27Z",
+      "external_url": "https://www.youtube.com/watch?v=CK2qhMEW9Zg",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/CK2qhMEW9Zg/",
+      "image": "https://i.ytimg.com/vi/CK2qhMEW9Zg/hqdefault.jpg",
+      "title": "[Haiku] bogosort",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/CK2qhMEW9Zg/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:eGuIuvS08GM",
+        "dateBasis": "publication",
+        "itemId": "eGuIuvS08GM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=eGuIuvS08GM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yb5ufr/",
+            "id": "reddit-youtubehaiku-1yb5ufr",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yb5ufr",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T18:05:55Z"
+            }
+          }
+        ],
+        "revision": 40,
+        "sortAt": "2026-12-02T18:05:55Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yb5ufr/",
+      "date_published": "2026-12-02T18:05:55Z",
+      "external_url": "https://www.youtube.com/watch?v=eGuIuvS08GM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/eGuIuvS08GM/",
+      "image": "https://i.ytimg.com/vi/eGuIuvS08GM/hqdefault.jpg",
+      "title": "[meme] Upstairs Neighbor Be Like",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/eGuIuvS08GM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:XS5hRSRX31g",
+        "dateBasis": "publication",
+        "itemId": "XS5hRSRX31g",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=XS5hRSRX31g"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yaxjsc/",
+            "id": "reddit-youtubehaiku-1yaxjsc",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yaxjsc",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T12:39:40Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1tszqn2/",
+            "id": "reddit-youtubehaiku-1tszqn2",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1tszqn2",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-05-31T16:18:27Z"
+            }
+          }
+        ],
+        "revision": 40,
+        "sortAt": "2026-12-02T12:39:40Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yaxjsc/\nhttps://www.reddit.com/r/youtubehaiku/comments/1tszqn2/",
+      "date_published": "2026-12-02T12:39:40Z",
+      "external_url": "https://www.youtube.com/watch?v=XS5hRSRX31g",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/XS5hRSRX31g/",
+      "image": "https://i.ytimg.com/vi/XS5hRSRX31g/hqdefault.jpg",
+      "title": "[haiku] Grow a Beer Tree",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/XS5hRSRX31g/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:Y-gNtYfePOc",
@@ -15778,47 +15917,6 @@
     },
     {
       "_retoob": {
-        "contentKey": "youtube:XS5hRSRX31g",
-        "dateBasis": "publication",
-        "itemId": "XS5hRSRX31g",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=XS5hRSRX31g"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1tszqn2/",
-            "id": "reddit-youtubehaiku-1tszqn2",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1tszqn2",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-05-31T16:18:27Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-05-31T16:18:27Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1tszqn2/",
-      "date_published": "2026-05-31T16:18:27Z",
-      "external_url": "https://www.youtube.com/watch?v=XS5hRSRX31g",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/XS5hRSRX31g/",
-      "image": "https://i.ytimg.com/vi/XS5hRSRX31g/hqdefault.jpg",
-      "title": "[haiku] Plant a Beer",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/XS5hRSRX31g/"
-    },
-    {
-      "_retoob": {
         "contentKey": "youtube:aAmLKdZ03FU",
         "dateBasis": "publication",
         "itemId": "aAmLKdZ03FU",
@@ -21053,88 +21151,6 @@
       "image": "https://i.ytimg.com/vi/6gJv8lfnDAk/hqdefault.jpg",
       "title": "[haiku] Heatwave fried my friend :(",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/6gJv8lfnDAk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:UQ6QUXmykt8",
-        "dateBasis": "publication",
-        "itemId": "UQ6QUXmykt8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=UQ6QUXmykt8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1rzif58/",
-            "id": "reddit-youtubehaiku-1rzif58",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1rzif58",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-21T04:38:59Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-21T04:38:59Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1rzif58/",
-      "date_published": "2026-03-21T04:38:59Z",
-      "external_url": "https://www.youtube.com/watch?v=UQ6QUXmykt8",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/UQ6QUXmykt8/",
-      "image": "https://i.ytimg.com/vi/UQ6QUXmykt8/hqdefault.jpg",
-      "title": "[Poetry] Lord of the Rings with Better Voice Acting",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/UQ6QUXmykt8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:YtQAzG-j1RQ",
-        "dateBasis": "publication",
-        "itemId": "YtQAzG-j1RQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=YtQAzG-j1RQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1rz8718/",
-            "id": "reddit-youtubehaiku-1rz8718",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1rz8718",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-20T21:01:28Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-20T21:01:28Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1rz8718/",
-      "date_published": "2026-03-20T21:01:28Z",
-      "external_url": "https://www.youtube.com/watch?v=YtQAzG-j1RQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/YtQAzG-j1RQ/",
-      "image": "https://i.ytimg.com/vi/YtQAzG-j1RQ/hqdefault.jpg",
-      "title": "[Haiku] Billions must",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/YtQAzG-j1RQ/"
     }
   ],
   "title": "Quick clips",
