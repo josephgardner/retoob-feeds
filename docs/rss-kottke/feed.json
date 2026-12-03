@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 72,
+    "itemCount": 74,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 21,
+    "revision": 22,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:maS8LHbWm4A",
+        "dateBasis": "publication",
+        "itemId": "maS8LHbWm4A",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=maS8LHbWm4A"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age",
+            "id": "rss-b6c6450f8fc408bb50c4b9c0b3842769",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-02:50092",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T20:01:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-02T20:01:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/historian-answers-questions-about-the-gilded-age. Not a verified endorsement.",
+      "date_published": "2026-12-02T20:01:00Z",
+      "external_url": "https://www.youtube.com/watch?v=maS8LHbWm4A",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/maS8LHbWm4A/",
+      "image": "https://i.ytimg.com/vi/maS8LHbWm4A/hqdefault.jpg",
+      "title": "Historian Answers Questions About The Gilded Age",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/maS8LHbWm4A/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:QW_jlUn4gA8",
+        "dateBasis": "publication",
+        "itemId": "QW_jlUn4gA8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=QW_jlUn4gA8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/going-small",
+            "id": "rss-72db2e54ab406ef7e9cb55589dbb5718",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-02:50091",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-02T16:33:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-02T16:33:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/going-small. Not a verified endorsement.",
+      "date_published": "2026-12-02T16:33:00Z",
+      "external_url": "https://www.youtube.com/watch?v=QW_jlUn4gA8",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/QW_jlUn4gA8/",
+      "image": "https://i.ytimg.com/vi/QW_jlUn4gA8/hqdefault.jpg",
+      "title": "Going Small",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/QW_jlUn4gA8/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:kss72f5jxGk",
