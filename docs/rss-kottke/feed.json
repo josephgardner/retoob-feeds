@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 74,
+    "itemCount": 76,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 22,
+    "revision": 23,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:_Jm620Z6wyo",
+        "dateBasis": "publication",
+        "itemId": "_Jm620Z6wyo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=_Jm620Z6wyo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation",
+            "id": "rss-14c3e7d77386feb3a6016d88f1f3603b",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-03:50106",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-04T00:46:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-04T00:46:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/ai-and-the-necessary-pain-of-creation. Not a verified endorsement.",
+      "date_published": "2026-12-04T00:46:00Z",
+      "external_url": "https://www.youtube.com/watch?v=_Jm620Z6wyo",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/_Jm620Z6wyo/",
+      "image": "https://i.ytimg.com/vi/_Jm620Z6wyo/hqdefault.jpg",
+      "title": "AI and the Necessary Pain of Creation",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/_Jm620Z6wyo/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:4PUIxEWmsvI",
+        "dateBasis": "publication",
+        "itemId": "4PUIxEWmsvI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=4PUIxEWmsvI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/paper-trail",
+            "id": "rss-82abea1a3d6fe2d5e8473c7a3d96ab49",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-03:50102",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-03T20:21:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-03T20:21:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/paper-trail. Not a verified endorsement.",
+      "date_published": "2026-12-03T20:21:00Z",
+      "external_url": "https://www.youtube.com/watch?v=4PUIxEWmsvI",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/4PUIxEWmsvI/",
+      "image": "https://i.ytimg.com/vi/4PUIxEWmsvI/hqdefault.jpg",
+      "title": "Paper Trail",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/4PUIxEWmsvI/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:maS8LHbWm4A",
