@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 76,
+    "itemCount": 78,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 23,
+    "revision": 24,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:s3Cd71jUjnw",
+        "dateBasis": "publication",
+        "itemId": "s3Cd71jUjnw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=s3Cd71jUjnw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050080-surprised-colin-farrell-w",
+            "id": "rss-9ad1f783d380c9cbcbf57dbc6fa40d74",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-04:50080",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-04T18:55:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-04T18:55:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050080-surprised-colin-farrell-w. Not a verified endorsement.",
+      "date_published": "2026-12-04T18:55:00Z",
+      "external_url": "https://www.youtube.com/watch?v=s3Cd71jUjnw",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/s3Cd71jUjnw/",
+      "image": "https://i.ytimg.com/vi/s3Cd71jUjnw/hqdefault.jpg",
+      "title": "The lads from the Jolly podcast surprised Colin Farrell...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/s3Cd71jUjnw/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:_Jm620Z6wyo",
@@ -2867,6 +2909,48 @@
       "image": "https://i.ytimg.com/vi/3n115MgLFz0/hqdefault.jpg",
       "title": "What’s the largest tweetable number? You’ve got 280...",
       "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/3n115MgLFz0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:X2wLP0izeJE",
+        "dateBasis": "publication",
+        "itemId": "X2wLP0izeJE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=X2wLP0izeJE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/12/the-gap-between-having-good-taste-and-doing-good-work",
+            "id": "rss-7b635c1f544dd43aa140465633aa2bc3",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-12-24:38119",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-12-24T15:28:48Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-12-24T15:28:48Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/12/the-gap-between-having-good-taste-and-doing-good-work. Not a verified endorsement.",
+      "date_published": "2020-12-24T15:28:48Z",
+      "external_url": "https://www.youtube.com/watch?v=X2wLP0izeJE",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/X2wLP0izeJE/",
+      "image": "https://i.ytimg.com/vi/X2wLP0izeJE/hqdefault.jpg",
+      "title": "The Gap Between Having Good Taste and Doing Good Work",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/X2wLP0izeJE/"
     },
     {
       "_retoob": {
