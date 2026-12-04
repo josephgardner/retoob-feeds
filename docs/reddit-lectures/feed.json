@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-lectures",
     "publicationEpoch": "reddit-public-20261106-lectures",
-    "revision": 9,
+    "revision": 10,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-lectures/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-lectures/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:NGDIS2OA4Tc",
+        "dateBasis": "publication",
+        "itemId": "NGDIS2OA4Tc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=NGDIS2OA4Tc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/lectures/comments/1ycdgf1/",
+            "id": "reddit-lectures-1ycdgf1",
+            "kind": "community",
+            "publisher": {
+              "name": "r/lectures",
+              "url": "https://www.reddit.com/r/lectures/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/lectures/",
+            "upstreamItemId": "1ycdgf1",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-04T03:09:17Z"
+            }
+          }
+        ],
+        "revision": 10,
+        "sortAt": "2026-12-04T03:09:17Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/lectures/comments/1ycdgf1/",
+      "date_published": "2026-12-04T03:09:17Z",
+      "external_url": "https://www.youtube.com/watch?v=NGDIS2OA4Tc",
+      "id": "https://algoplay.com/retoob-feeds/reddit-lectures/items/NGDIS2OA4Tc/",
+      "image": "https://i.ytimg.com/vi/NGDIS2OA4Tc/hqdefault.jpg",
+      "title": "Jensen Huang situation explained",
+      "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/NGDIS2OA4Tc/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:tWddLkaEPGs",
@@ -20865,47 +20906,6 @@
       "image": "https://i.ytimg.com/vi/2SoC5Y3qrtQ/hqdefault.jpg",
       "title": "การผลิตโทรศัพท์สมาร์ทที่ทันสมัย เทคโนโลยีจีนบ้าไปแล้ว",
       "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/2SoC5Y3qrtQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:lT4vxQ3AwBQ",
-        "dateBasis": "publication",
-        "itemId": "lT4vxQ3AwBQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=lT4vxQ3AwBQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/lectures/comments/prpk4k/",
-            "id": "reddit-lectures-prpk4k",
-            "kind": "community",
-            "publisher": {
-              "name": "r/lectures",
-              "url": "https://www.reddit.com/r/lectures/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/lectures/",
-            "upstreamItemId": "prpk4k",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2021-09-20T07:03:05Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2021-09-20T07:03:05Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/lectures/comments/prpk4k/",
-      "date_published": "2021-09-20T07:03:05Z",
-      "external_url": "https://www.youtube.com/watch?v=lT4vxQ3AwBQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-lectures/items/lT4vxQ3AwBQ/",
-      "image": "https://i.ytimg.com/vi/lT4vxQ3AwBQ/hqdefault.jpg",
-      "title": "Survival instinct, Wild alone... find food and complete the house in the...",
-      "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/lT4vxQ3AwBQ/"
     }
   ],
   "title": "Talks & lectures",
