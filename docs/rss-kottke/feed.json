@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 78,
+    "itemCount": 79,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 24,
+    "revision": 25,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:EWsjGj4MPuA",
+        "dateBasis": "publication",
+        "itemId": "EWsjGj4MPuA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=EWsjGj4MPuA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/rescuing-an-art-restoration-fail",
+            "id": "rss-84c94f271a10901a78913b1767506d01",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-04:50109",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-04T21:29:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-04T21:29:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/rescuing-an-art-restoration-fail. Not a verified endorsement.",
+      "date_published": "2026-12-04T21:29:00Z",
+      "external_url": "https://www.youtube.com/watch?v=EWsjGj4MPuA",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/EWsjGj4MPuA/",
+      "image": "https://i.ytimg.com/vi/EWsjGj4MPuA/hqdefault.jpg",
+      "title": "Rescuing an Art Restoration Fail",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/EWsjGj4MPuA/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:s3Cd71jUjnw",
