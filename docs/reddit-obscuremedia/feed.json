@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 55,
+    "revision": 56,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,145 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:5YoFm6PySgY",
+        "dateBasis": "publication",
+        "itemId": "5YoFm6PySgY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=5YoFm6PySgY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1yd7988/",
+            "id": "reddit-obscuremedia-1yd7988",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1yd7988",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T03:13:43Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-05T03:13:43Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1yd7988/",
+      "date_published": "2026-12-05T03:13:43Z",
+      "external_url": "https://www.youtube.com/watch?v=5YoFm6PySgY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/5YoFm6PySgY/",
+      "image": "https://i.ytimg.com/vi/5YoFm6PySgY/hqdefault.jpg",
+      "title": "The Power of Marvel (2005) reel",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/5YoFm6PySgY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:WNbiDIGOJcE",
+        "dateBasis": "publication",
+        "itemId": "WNbiDIGOJcE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=WNbiDIGOJcE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1yd5ck3/",
+            "id": "reddit-obscuremedia-1yd5ck3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1yd5ck3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T01:35:43Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-05T01:35:43Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1yd5ck3/",
+      "date_published": "2026-12-05T01:35:43Z",
+      "external_url": "https://www.youtube.com/watch?v=WNbiDIGOJcE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/WNbiDIGOJcE/",
+      "image": "https://i.ytimg.com/vi/WNbiDIGOJcE/hqdefault.jpg",
+      "title": "Raggs Kids Club Band: Pawsuuup! Tour Video (2001) - Opening [Sterling Entertainment Group]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/WNbiDIGOJcE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:DVqukTktzns",
+        "dateBasis": "publication",
+        "itemId": "DVqukTktzns",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=DVqukTktzns"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1yd3rrw/",
+            "id": "reddit-obscuremedia-1yd3rrw",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1yd3rrw",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T00:17:34Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1yd3q6c/",
+            "id": "reddit-obscuremedia-1yd3q6c",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1yd3q6c",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T00:15:29Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-05T00:17:34Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1yd3rrw/\nhttps://www.reddit.com/r/obscuremedia/comments/1yd3q6c/",
+      "date_published": "2026-12-05T00:17:34Z",
+      "external_url": "https://www.youtube.com/watch?v=DVqukTktzns",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/DVqukTktzns/",
+      "image": "https://i.ytimg.com/vi/DVqukTktzns/hqdefault.jpg",
+      "title": "Video's from Antarctica - Nicholas Johnson VHS Documentary - McMurdo Station (2000)s",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/DVqukTktzns/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:gaif8l_IU_w",
@@ -20980,129 +21119,6 @@
       "image": "https://i.ytimg.com/vi/yT_Ajx8XLVA/hqdefault.jpg",
       "title": "The Melody Boys Sing Sacred Selections (1970)s",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/yT_Ajx8XLVA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:DZl6AT-gHfk",
-        "dateBasis": "publication",
-        "itemId": "DZl6AT-gHfk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=DZl6AT-gHfk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wa8byd/",
-            "id": "reddit-obscuremedia-1wa8byd",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wa8byd",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T23:46:30Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-07T23:46:30Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wa8byd/",
-      "date_published": "2026-09-07T23:46:30Z",
-      "external_url": "https://www.youtube.com/watch?v=DZl6AT-gHfk",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/DZl6AT-gHfk/",
-      "image": "https://i.ytimg.com/vi/DZl6AT-gHfk/hqdefault.jpg",
-      "title": "Kielecki Mayonnaise Advertisement (1997)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/DZl6AT-gHfk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:8h6yTPGReT0",
-        "dateBasis": "publication",
-        "itemId": "8h6yTPGReT0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=8h6yTPGReT0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wa40al/",
-            "id": "reddit-obscuremedia-1wa40al",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wa40al",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T20:48:10Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-07T20:48:10Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wa40al/",
-      "date_published": "2026-09-07T20:48:10Z",
-      "external_url": "https://www.youtube.com/watch?v=8h6yTPGReT0",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/8h6yTPGReT0/",
-      "image": "https://i.ytimg.com/vi/8h6yTPGReT0/hqdefault.jpg",
-      "title": "Puer Natus est Nobis (1925) - Rare Sistine Vatican Choir Recording",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/8h6yTPGReT0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:88QMW7Bg9pk",
-        "dateBasis": "publication",
-        "itemId": "88QMW7Bg9pk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=88QMW7Bg9pk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wa16cb/",
-            "id": "reddit-obscuremedia-1wa16cb",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wa16cb",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-07T19:03:15Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-07T19:03:15Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wa16cb/",
-      "date_published": "2026-09-07T19:03:15Z",
-      "external_url": "https://www.youtube.com/watch?v=88QMW7Bg9pk",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/88QMW7Bg9pk/",
-      "image": "https://i.ytimg.com/vi/88QMW7Bg9pk/hqdefault.jpg",
-      "title": "Sound Bacteria Mix #10 (2007) Ever heard of Japanese Reggae? Now you have.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/88QMW7Bg9pk/"
     }
   ],
   "title": "Obscure finds",

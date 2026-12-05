@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-deepintoyoutube",
     "publicationEpoch": "reddit-public-20261106-deepintoyoutube",
-    "revision": 53,
+    "revision": 54,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:dMZuCzpmnaY",
+        "dateBasis": "publication",
+        "itemId": "dMZuCzpmnaY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=dMZuCzpmnaY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/deepintoyoutube/comments/1yd3rtz/",
+            "id": "reddit-deepintoyoutube-1yd3rtz",
+            "kind": "community",
+            "publisher": {
+              "name": "r/deepintoyoutube",
+              "url": "https://www.reddit.com/r/deepintoyoutube/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/deepintoyoutube/",
+            "upstreamItemId": "1yd3rtz",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T00:17:39Z"
+            }
+          }
+        ],
+        "revision": 54,
+        "sortAt": "2026-12-05T00:17:39Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/deepintoyoutube/comments/1yd3rtz/",
+      "date_published": "2026-12-05T00:17:39Z",
+      "external_url": "https://www.youtube.com/watch?v=dMZuCzpmnaY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/dMZuCzpmnaY/",
+      "image": "https://i.ytimg.com/vi/dMZuCzpmnaY/hqdefault.jpg",
+      "title": "im the first viewer now (found it on owler)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/dMZuCzpmnaY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:emPoS0RfF6Y",
+        "dateBasis": "publication",
+        "itemId": "emPoS0RfF6Y",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=emPoS0RfF6Y"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/deepintoyoutube/comments/1yd0uyi/",
+            "id": "reddit-deepintoyoutube-1yd0uyi",
+            "kind": "community",
+            "publisher": {
+              "name": "r/deepintoyoutube",
+              "url": "https://www.reddit.com/r/deepintoyoutube/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/deepintoyoutube/",
+            "upstreamItemId": "1yd0uyi",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-04T22:07:43Z"
+            }
+          }
+        ],
+        "revision": 54,
+        "sortAt": "2026-12-04T22:07:43Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/deepintoyoutube/comments/1yd0uyi/",
+      "date_published": "2026-12-04T22:07:43Z",
+      "external_url": "https://www.youtube.com/watch?v=emPoS0RfF6Y",
+      "id": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/emPoS0RfF6Y/",
+      "image": "https://i.ytimg.com/vi/emPoS0RfF6Y/hqdefault.jpg",
+      "title": "Craziest thumbnail I've seen in a minute 😭",
+      "url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/emPoS0RfF6Y/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:zQK0ykFF5-g",
@@ -20653,88 +20735,6 @@
       "image": "https://i.ytimg.com/vi/Rn2SqBCJMRk/hqdefault.jpg",
       "title": "You Know Everyone's wrong",
       "url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/Rn2SqBCJMRk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:38sHxN6t0yE",
-        "dateBasis": "publication",
-        "itemId": "38sHxN6t0yE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=38sHxN6t0yE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/deepintoyoutube/comments/1x3vbz4/",
-            "id": "reddit-deepintoyoutube-1x3vbz4",
-            "kind": "community",
-            "publisher": {
-              "name": "r/deepintoyoutube",
-              "url": "https://www.reddit.com/r/deepintoyoutube/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/deepintoyoutube/",
-            "upstreamItemId": "1x3vbz4",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-12T07:18:59Z"
-            }
-          }
-        ],
-        "revision": 2,
-        "sortAt": "2026-10-12T07:18:59Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/deepintoyoutube/comments/1x3vbz4/",
-      "date_published": "2026-10-12T07:18:59Z",
-      "external_url": "https://www.youtube.com/watch?v=38sHxN6t0yE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/38sHxN6t0yE/",
-      "image": "https://i.ytimg.com/vi/38sHxN6t0yE/hqdefault.jpg",
-      "title": "Felix's Coming Out Video (15 years old)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/38sHxN6t0yE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:IhTlio7_5ug",
-        "dateBasis": "publication",
-        "itemId": "IhTlio7_5ug",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=IhTlio7_5ug"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/deepintoyoutube/comments/1x3mzfc/",
-            "id": "reddit-deepintoyoutube-1x3mzfc",
-            "kind": "community",
-            "publisher": {
-              "name": "r/deepintoyoutube",
-              "url": "https://www.reddit.com/r/deepintoyoutube/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/deepintoyoutube/",
-            "upstreamItemId": "1x3mzfc",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-10-11T23:43:52Z"
-            }
-          }
-        ],
-        "revision": 2,
-        "sortAt": "2026-10-11T23:43:52Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/deepintoyoutube/comments/1x3mzfc/",
-      "date_published": "2026-10-11T23:43:52Z",
-      "external_url": "https://www.youtube.com/watch?v=IhTlio7_5ug",
-      "id": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/IhTlio7_5ug/",
-      "image": "https://i.ytimg.com/vi/IhTlio7_5ug/hqdefault.jpg",
-      "title": "A guy recreating the Mike Teavee scene from the 2005 Willy Wonka movie",
-      "url": "https://algoplay.com/retoob-feeds/reddit-deepintoyoutube/items/IhTlio7_5ug/"
     }
   ],
   "title": "Deep cuts",

@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 42,
+    "revision": 43,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,63 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:k81z7bXCpYM",
+        "dateBasis": "publication",
+        "itemId": "k81z7bXCpYM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=k81z7bXCpYM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yd6l2e/",
+            "id": "reddit-youtubehaiku-1yd6l2e",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yd6l2e",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T02:39:11Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yd6i8p/",
+            "id": "reddit-youtubehaiku-1yd6i8p",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yd6i8p",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T02:34:57Z"
+            }
+          }
+        ],
+        "revision": 43,
+        "sortAt": "2026-12-05T02:39:11Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yd6l2e/\nhttps://www.reddit.com/r/youtubehaiku/comments/1yd6i8p/",
+      "date_published": "2026-12-05T02:39:11Z",
+      "external_url": "https://www.youtube.com/watch?v=k81z7bXCpYM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/k81z7bXCpYM/",
+      "image": "https://i.ytimg.com/vi/k81z7bXCpYM/hqdefault.jpg",
+      "title": "[haiku] Theodore questions two fish about a catnip incident",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/k81z7bXCpYM/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:qpe2nwoN2Hk",
@@ -21078,47 +21135,6 @@
       "image": "https://i.ytimg.com/vi/hfZAS1rKXgw/hqdefault.jpg",
       "title": "The Rosalina Bruh Cycle [meme]",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/hfZAS1rKXgw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:fV3nflAQ99w",
-        "dateBasis": "publication",
-        "itemId": "fV3nflAQ99w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=fV3nflAQ99w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1s3f0r1/",
-            "id": "reddit-youtubehaiku-1s3f0r1",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1s3f0r1",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-25T16:07:12Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-25T16:07:12Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1s3f0r1/",
-      "date_published": "2026-03-25T16:07:12Z",
-      "external_url": "https://www.youtube.com/watch?v=fV3nflAQ99w",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/fV3nflAQ99w/",
-      "image": "https://i.ytimg.com/vi/fV3nflAQ99w/hqdefault.jpg",
-      "title": "[Poetry] Snapback to Reality",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/fV3nflAQ99w/"
     }
   ],
   "title": "Quick clips",
