@@ -3,7 +3,7 @@
     "itemCount": 3,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 55,
+    "revision": 56,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:XeaqXzUWTdQ",
+        "dateBasis": "publication",
+        "itemId": "XeaqXzUWTdQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=XeaqXzUWTdQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50774138",
+            "id": "hn-50774138",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50774138",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T14:53:11Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-05T14:53:11Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50774138. Not a verified endorsement.",
+      "date_published": "2026-12-05T14:53:11Z",
+      "external_url": "https://www.youtube.com/watch?v=XeaqXzUWTdQ",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/XeaqXzUWTdQ/",
+      "image": "https://i.ytimg.com/vi/XeaqXzUWTdQ/hqdefault.jpg",
+      "title": "Brilliant Pebbles: Shooting a Ballistic Missile with a Hypervelocity Bullet [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/XeaqXzUWTdQ/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:ZDnmq7Y6Juk",
@@ -95,48 +137,6 @@
       "image": "https://i.ytimg.com/vi/-1AajkwngqM/hqdefault.jpg",
       "title": "Stanford Lecture: Dr. Don Knuth – Claude and the Art of Computer Programming",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/-1AajkwngqM/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:d-jQsrSTNhY",
-        "dateBasis": "publication",
-        "itemId": "d-jQsrSTNhY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=d-jQsrSTNhY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50747021",
-            "id": "hn-50747021",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50747021",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-03T15:16:47Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-03T15:16:47Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50747021. Not a verified endorsement.",
-      "date_published": "2026-12-03T15:16:47Z",
-      "external_url": "https://www.youtube.com/watch?v=d-jQsrSTNhY",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/d-jQsrSTNhY/",
-      "image": "https://i.ytimg.com/vi/d-jQsrSTNhY/hqdefault.jpg",
-      "title": "Jensen Huang hearing LIVE: Nvidia CEO testifies before the Senate [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/d-jQsrSTNhY/"
     }
   ],
   "title": "Top on HN",
