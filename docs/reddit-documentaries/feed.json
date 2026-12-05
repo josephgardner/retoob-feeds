@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 52,
+    "revision": 53,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,129 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:E3W0q1YZlao",
+        "dateBasis": "publication",
+        "itemId": "E3W0q1YZlao",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=E3W0q1YZlao"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ydmhpo/",
+            "id": "reddit-documentaries-1ydmhpo",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ydmhpo",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T16:57:47Z"
+            }
+          }
+        ],
+        "revision": 53,
+        "sortAt": "2026-12-05T16:57:47Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ydmhpo/",
+      "date_published": "2026-12-05T16:57:47Z",
+      "external_url": "https://www.youtube.com/watch?v=E3W0q1YZlao",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/E3W0q1YZlao/",
+      "image": "https://i.ytimg.com/vi/E3W0q1YZlao/hqdefault.jpg",
+      "title": "𝐂𝐎𝐋𝐃 𝐅𝐈𝐋𝐄𝐒",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/E3W0q1YZlao/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:vIrPErqIoZg",
+        "dateBasis": "publication",
+        "itemId": "vIrPErqIoZg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=vIrPErqIoZg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ydhxp5/",
+            "id": "reddit-documentaries-1ydhxp5",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ydhxp5",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T13:35:41Z"
+            }
+          }
+        ],
+        "revision": 53,
+        "sortAt": "2026-12-05T13:35:41Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ydhxp5/",
+      "date_published": "2026-12-05T13:35:41Z",
+      "external_url": "https://www.youtube.com/watch?v=vIrPErqIoZg",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vIrPErqIoZg/",
+      "image": "https://i.ytimg.com/vi/vIrPErqIoZg/hqdefault.jpg",
+      "title": "Brink's Lost $2.7 Million in Minutes. Then One Man Talked",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vIrPErqIoZg/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:xkDMgtvLNKo",
+        "dateBasis": "publication",
+        "itemId": "xkDMgtvLNKo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=xkDMgtvLNKo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yddojg/",
+            "id": "reddit-documentaries-1yddojg",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yddojg",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T09:21:20Z"
+            }
+          }
+        ],
+        "revision": 53,
+        "sortAt": "2026-12-05T09:21:20Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yddojg/",
+      "date_published": "2026-12-05T09:21:20Z",
+      "external_url": "https://www.youtube.com/watch?v=xkDMgtvLNKo",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/xkDMgtvLNKo/",
+      "image": "https://i.ytimg.com/vi/xkDMgtvLNKo/hqdefault.jpg",
+      "title": "Warren Buffett’s Entire Life, Animated(1930-2026)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/xkDMgtvLNKo/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:vwwPNKMD8WE",
@@ -21716,145 +21839,6 @@
       "image": "https://i.ytimg.com/vi/Wg7NoL6vGj0/hqdefault.jpg",
       "title": "The Rise and Fall of Benjamin Netanyahu (2026) [42:38]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/Wg7NoL6vGj0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:rEh_smRPNpU",
-        "dateBasis": "publication",
-        "itemId": "rEh_smRPNpU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=rEh_smRPNpU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wda0yq/",
-            "id": "reddit-documentaries-1wda0yq",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wda0yq",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-11T08:14:38Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-11T08:14:38Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wda0yq/",
-      "date_published": "2026-09-11T08:14:38Z",
-      "external_url": "https://www.youtube.com/watch?v=rEh_smRPNpU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/rEh_smRPNpU/",
-      "image": "https://i.ytimg.com/vi/rEh_smRPNpU/hqdefault.jpg",
-      "title": "The Killer Who Beat Eliot Ness: Cleveland's Unsolved Torso Murders (2026) - The manhunt that ended the career of the man who took down Al Capone [00:11:58]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/rEh_smRPNpU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:rfJ0RmnPMKQ",
-        "dateBasis": "publication",
-        "itemId": "rfJ0RmnPMKQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=rfJ0RmnPMKQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wd4ef1/",
-            "id": "reddit-documentaries-1wd4ef1",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wd4ef1",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-11T03:11:00Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-11T03:11:00Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wd4ef1/",
-      "date_published": "2026-09-11T03:11:00Z",
-      "external_url": "https://www.youtube.com/watch?v=rfJ0RmnPMKQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/rfJ0RmnPMKQ/",
-      "image": "https://i.ytimg.com/vi/rfJ0RmnPMKQ/hqdefault.jpg",
-      "title": "Everest (1998) [0:45:46] | Narrated by Liam Neeson | The famed Imax documentary that documented the infamous 1996 disaster during production",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/rfJ0RmnPMKQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:wo6z3UK_I_4",
-        "dateBasis": "publication",
-        "itemId": "wo6z3UK_I_4",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=wo6z3UK_I_4"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wcwc0z/",
-            "id": "reddit-documentaries-1wcwc0z",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wcwc0z",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-10T21:24:03Z"
-            }
-          },
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wcwax5/",
-            "id": "reddit-documentaries-1wcwax5",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wcwax5",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-10T21:22:51Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-10T21:24:03Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wcwc0z/\nhttps://www.reddit.com/r/documentaries/comments/1wcwax5/",
-      "date_published": "2026-09-10T21:24:03Z",
-      "external_url": "https://www.youtube.com/watch?v=wo6z3UK_I_4",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wo6z3UK_I_4/",
-      "image": "https://i.ytimg.com/vi/wo6z3UK_I_4/hqdefault.jpg",
-      "title": "Steve Irwin's Favourite Creatures of Season 4 | The Crocodile Hunter | Animal Planet (2000) [1:04:48]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wo6z3UK_I_4/"
     }
   ],
   "title": "Documentaries",

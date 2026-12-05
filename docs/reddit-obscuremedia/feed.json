@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 56,
+    "revision": 57,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,129 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:eb6rPeQldkw",
+        "dateBasis": "publication",
+        "itemId": "eb6rPeQldkw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=eb6rPeQldkw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ydr9q4/",
+            "id": "reddit-obscuremedia-1ydr9q4",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ydr9q4",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T20:22:19Z"
+            }
+          }
+        ],
+        "revision": 57,
+        "sortAt": "2026-12-05T20:22:19Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ydr9q4/",
+      "date_published": "2026-12-05T20:22:19Z",
+      "external_url": "https://www.youtube.com/watch?v=eb6rPeQldkw",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/eb6rPeQldkw/",
+      "image": "https://i.ytimg.com/vi/eb6rPeQldkw/hqdefault.jpg",
+      "title": "Rockin' Road Trip (1985)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/eb6rPeQldkw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:q7M8-vGyyAY",
+        "dateBasis": "publication",
+        "itemId": "q7M8-vGyyAY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=q7M8-vGyyAY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ydoex9/",
+            "id": "reddit-obscuremedia-1ydoex9",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ydoex9",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T18:19:39Z"
+            }
+          }
+        ],
+        "revision": 57,
+        "sortAt": "2026-12-05T18:19:39Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ydoex9/",
+      "date_published": "2026-12-05T18:19:39Z",
+      "external_url": "https://www.youtube.com/watch?v=q7M8-vGyyAY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/q7M8-vGyyAY/",
+      "image": "https://i.ytimg.com/vi/q7M8-vGyyAY/hqdefault.jpg",
+      "title": "Mississippi Belle - Riverman / Somewhere My Love (1985)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/q7M8-vGyyAY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:VMRTMx0NEPk",
+        "dateBasis": "publication",
+        "itemId": "VMRTMx0NEPk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=VMRTMx0NEPk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ydnk5g/",
+            "id": "reddit-obscuremedia-1ydnk5g",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ydnk5g",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T17:42:37Z"
+            }
+          }
+        ],
+        "revision": 57,
+        "sortAt": "2026-12-05T17:42:37Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ydnk5g/",
+      "date_published": "2026-12-05T17:42:37Z",
+      "external_url": "https://www.youtube.com/watch?v=VMRTMx0NEPk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/VMRTMx0NEPk/",
+      "image": "https://i.ytimg.com/vi/VMRTMx0NEPk/hqdefault.jpg",
+      "title": "Mississippi Belle - Riverman / Somewhere My Love (1985)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/VMRTMx0NEPk/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:5YoFm6PySgY",
@@ -20996,129 +21119,6 @@
       "image": "https://i.ytimg.com/vi/XoNJzoLXAZ8/hqdefault.jpg",
       "title": "Investiture of the gods (1990)",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/XoNJzoLXAZ8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:PJ1V6Ikib_M",
-        "dateBasis": "publication",
-        "itemId": "PJ1V6Ikib_M",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=PJ1V6Ikib_M"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wb8syy/",
-            "id": "reddit-obscuremedia-1wb8syy",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wb8syy",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-09T02:24:17Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-09T02:24:17Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wb8syy/",
-      "date_published": "2026-09-09T02:24:17Z",
-      "external_url": "https://www.youtube.com/watch?v=PJ1V6Ikib_M",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/PJ1V6Ikib_M/",
-      "image": "https://i.ytimg.com/vi/PJ1V6Ikib_M/hqdefault.jpg",
-      "title": "Made a music video for a J.J. Cale Cover set to old ephemera",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/PJ1V6Ikib_M/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:_33uJGsLEm8",
-        "dateBasis": "publication",
-        "itemId": "_33uJGsLEm8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=_33uJGsLEm8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wazfaw/",
-            "id": "reddit-obscuremedia-1wazfaw",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wazfaw",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-08T20:03:36Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-08T20:03:36Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wazfaw/",
-      "date_published": "2026-09-08T20:03:36Z",
-      "external_url": "https://www.youtube.com/watch?v=_33uJGsLEm8",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/_33uJGsLEm8/",
-      "image": "https://i.ytimg.com/vi/_33uJGsLEm8/hqdefault.jpg",
-      "title": "Learning to Live with an Elephant (1968) — This is an early animated short by Terry Gilliam in his now well-known animation style that was shown on the TV show Do Not Adjust Your Set.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/_33uJGsLEm8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:yT_Ajx8XLVA",
-        "dateBasis": "publication",
-        "itemId": "yT_Ajx8XLVA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=yT_Ajx8XLVA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wapgff/",
-            "id": "reddit-obscuremedia-1wapgff",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wapgff",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-08T14:09:07Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-08T14:09:07Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wapgff/",
-      "date_published": "2026-09-08T14:09:07Z",
-      "external_url": "https://www.youtube.com/watch?v=yT_Ajx8XLVA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/yT_Ajx8XLVA/",
-      "image": "https://i.ytimg.com/vi/yT_Ajx8XLVA/hqdefault.jpg",
-      "title": "The Melody Boys Sing Sacred Selections (1970)s",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/yT_Ajx8XLVA/"
     }
   ],
   "title": "Obscure finds",
