@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 3,
+    "itemCount": 5,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 56,
+    "revision": 57,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,132 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:9GuQpwsdQU0",
+        "dateBasis": "publication",
+        "itemId": "9GuQpwsdQU0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=9GuQpwsdQU0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50780604",
+            "id": "hn-50780604",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50780604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T03:24:37Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-06T03:24:37Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50780604. Not a verified endorsement.",
+      "date_published": "2026-12-06T03:24:37Z",
+      "external_url": "https://www.youtube.com/watch?v=9GuQpwsdQU0",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/9GuQpwsdQU0/",
+      "image": "https://i.ytimg.com/vi/9GuQpwsdQU0/hqdefault.jpg",
+      "title": "China announces new humanoid robot soldier as arms race with U.S. expands [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/9GuQpwsdQU0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:FgAE-TbwCDY",
+        "dateBasis": "publication",
+        "itemId": "FgAE-TbwCDY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=FgAE-TbwCDY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50776131",
+            "id": "hn-50776131",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50776131",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T18:10:02Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-05T18:10:02Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50776131. Not a verified endorsement.",
+      "date_published": "2026-12-05T18:10:02Z",
+      "external_url": "https://www.youtube.com/watch?v=FgAE-TbwCDY",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/FgAE-TbwCDY/",
+      "image": "https://i.ytimg.com/vi/FgAE-TbwCDY/hqdefault.jpg",
+      "title": "The NSA just exposed the whole AI shitshow [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/FgAE-TbwCDY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Z0Ubfm9CkUo",
+        "dateBasis": "publication",
+        "itemId": "Z0Ubfm9CkUo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Z0Ubfm9CkUo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50775582",
+            "id": "hn-50775582",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50775582",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T17:15:13Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-05T17:15:13Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50775582. Not a verified endorsement.",
+      "date_published": "2026-12-05T17:15:13Z",
+      "external_url": "https://www.youtube.com/watch?v=Z0Ubfm9CkUo",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/Z0Ubfm9CkUo/",
+      "image": "https://i.ytimg.com/vi/Z0Ubfm9CkUo/hqdefault.jpg",
+      "title": "Jensen Huang is just the start [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/Z0Ubfm9CkUo/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:XeaqXzUWTdQ",
@@ -53,48 +179,6 @@
       "image": "https://i.ytimg.com/vi/XeaqXzUWTdQ/hqdefault.jpg",
       "title": "Brilliant Pebbles: Shooting a Ballistic Missile with a Hypervelocity Bullet [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/XeaqXzUWTdQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:ZDnmq7Y6Juk",
-        "dateBasis": "publication",
-        "itemId": "ZDnmq7Y6Juk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=ZDnmq7Y6Juk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50765558",
-            "id": "hn-50765558",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50765558",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T19:22:34Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-04T19:22:34Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50765558. Not a verified endorsement.",
-      "date_published": "2026-12-04T19:22:34Z",
-      "external_url": "https://www.youtube.com/watch?v=ZDnmq7Y6Juk",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/ZDnmq7Y6Juk/",
-      "image": "https://i.ytimg.com/vi/ZDnmq7Y6Juk/hqdefault.jpg",
-      "title": "An LLM running directly on an Amiga 1200 [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/ZDnmq7Y6Juk/"
     },
     {
       "_retoob": {
