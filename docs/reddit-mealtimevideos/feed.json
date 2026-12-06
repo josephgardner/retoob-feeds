@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-mealtimevideos",
     "publicationEpoch": "reddit-public-20261106-mealtimevideos",
-    "revision": 34,
+    "revision": 35,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:nf9k0YVH-Mk",
+        "dateBasis": "publication",
+        "itemId": "nf9k0YVH-Mk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=nf9k0YVH-Mk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/mealtimevideos/comments/1ydskc3/",
+            "id": "reddit-mealtimevideos-1ydskc3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/mealtimevideos",
+              "url": "https://www.reddit.com/r/mealtimevideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/mealtimevideos/",
+            "upstreamItemId": "1ydskc3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-05T21:21:30Z"
+            }
+          }
+        ],
+        "revision": 35,
+        "sortAt": "2026-12-05T21:21:30Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/mealtimevideos/comments/1ydskc3/",
+      "date_published": "2026-12-05T21:21:30Z",
+      "external_url": "https://www.youtube.com/watch?v=nf9k0YVH-Mk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/items/nf9k0YVH-Mk/",
+      "image": "https://i.ytimg.com/vi/nf9k0YVH-Mk/hqdefault.jpg",
+      "title": "Map Men: The Tiny Sea No One Can Conquer [15:05]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/items/nf9k0YVH-Mk/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:EqfmQISBzpY",
@@ -21014,47 +21055,6 @@
       "image": "https://i.ytimg.com/vi/pvSZTmbmbQw/hqdefault.jpg",
       "title": "I Tried To Put A Camera Inside A Tornado - HIGH RISK Chris [26:39]",
       "url": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/items/pvSZTmbmbQw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:8Wx_lDqbM-Y",
-        "dateBasis": "publication",
-        "itemId": "8Wx_lDqbM-Y",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=8Wx_lDqbM-Y"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/mealtimevideos/comments/1wquif1/",
-            "id": "reddit-mealtimevideos-1wquif1",
-            "kind": "community",
-            "publisher": {
-              "name": "r/mealtimevideos",
-              "url": "https://www.reddit.com/r/mealtimevideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/mealtimevideos/",
-            "upstreamItemId": "1wquif1",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-26T16:16:24Z"
-            }
-          }
-        ],
-        "revision": 9,
-        "sortAt": "2026-09-26T16:16:24Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/mealtimevideos/comments/1wquif1/",
-      "date_published": "2026-09-26T16:16:24Z",
-      "external_url": "https://www.youtube.com/watch?v=8Wx_lDqbM-Y",
-      "id": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/items/8Wx_lDqbM-Y/",
-      "image": "https://i.ytimg.com/vi/8Wx_lDqbM-Y/hqdefault.jpg",
-      "title": "The rest of the world does names differently. [20:30]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-mealtimevideos/items/8Wx_lDqbM-Y/"
     }
   ],
   "title": "Mealtime videos",

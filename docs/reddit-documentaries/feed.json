@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 53,
+    "revision": 54,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,129 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:vkqk_P-SmSs",
+        "dateBasis": "publication",
+        "itemId": "vkqk_P-SmSs",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=vkqk_P-SmSs"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ye35m1/",
+            "id": "reddit-documentaries-1ye35m1",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ye35m1",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T06:25:55Z"
+            }
+          }
+        ],
+        "revision": 54,
+        "sortAt": "2026-12-06T06:25:55Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ye35m1/",
+      "date_published": "2026-12-06T06:25:55Z",
+      "external_url": "https://www.youtube.com/watch?v=vkqk_P-SmSs",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vkqk_P-SmSs/",
+      "image": "https://i.ytimg.com/vi/vkqk_P-SmSs/hqdefault.jpg",
+      "title": "\"Why Did MTV Stop Making Celebrity Deathmatch\"? (2026) [11:16]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vkqk_P-SmSs/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:jC03eMVqvUY",
+        "dateBasis": "publication",
+        "itemId": "jC03eMVqvUY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=jC03eMVqvUY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ye0q78/",
+            "id": "reddit-documentaries-1ye0q78",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ye0q78",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T04:09:43Z"
+            }
+          }
+        ],
+        "revision": 54,
+        "sortAt": "2026-12-06T04:09:43Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ye0q78/",
+      "date_published": "2026-12-06T04:09:43Z",
+      "external_url": "https://www.youtube.com/watch?v=jC03eMVqvUY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/jC03eMVqvUY/",
+      "image": "https://i.ytimg.com/vi/jC03eMVqvUY/hqdefault.jpg",
+      "title": "Morocco: Casablanca, Rabat, Marrakech and Fes (2026) - A tour of four major Moroccan cities [00:23:50]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/jC03eMVqvUY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:EPOP6Ky3cTM",
+        "dateBasis": "publication",
+        "itemId": "EPOP6Ky3cTM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=EPOP6Ky3cTM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ydyjx1/",
+            "id": "reddit-documentaries-1ydyjx1",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ydyjx1",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T02:13:29Z"
+            }
+          }
+        ],
+        "revision": 54,
+        "sortAt": "2026-12-06T02:13:29Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ydyjx1/",
+      "date_published": "2026-12-06T02:13:29Z",
+      "external_url": "https://www.youtube.com/watch?v=EPOP6Ky3cTM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/EPOP6Ky3cTM/",
+      "image": "https://i.ytimg.com/vi/EPOP6Ky3cTM/hqdefault.jpg",
+      "title": "We interviewed a food historian to find out who actually invented the taco (2026)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/EPOP6Ky3cTM/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:E3W0q1YZlao",
@@ -21716,129 +21839,6 @@
       "image": "https://i.ytimg.com/vi/wJjDhTQyKuo/hqdefault.jpg",
       "title": "Human Cloning Documentary (2026) A documentary about human cloning (45:00)",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wJjDhTQyKuo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:O3gIqeIPU_o",
-        "dateBasis": "publication",
-        "itemId": "O3gIqeIPU_o",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=O3gIqeIPU_o"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wdws7s/",
-            "id": "reddit-documentaries-1wdws7s",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wdws7s",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-11T23:51:33Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-11T23:51:33Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wdws7s/",
-      "date_published": "2026-09-11T23:51:33Z",
-      "external_url": "https://www.youtube.com/watch?v=O3gIqeIPU_o",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/O3gIqeIPU_o/",
-      "image": "https://i.ytimg.com/vi/O3gIqeIPU_o/hqdefault.jpg",
-      "title": "The War On Hemp: The Marijuana Monopoly (2026) [01:57:58] America’s history of cannabis prohibition, and prohibition examined in the modern era.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/O3gIqeIPU_o/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:GdtCrCsKlw0",
-        "dateBasis": "publication",
-        "itemId": "GdtCrCsKlw0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=GdtCrCsKlw0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wdn7pa/",
-            "id": "reddit-documentaries-1wdn7pa",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wdn7pa",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-11T17:44:06Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-11T17:44:06Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wdn7pa/",
-      "date_published": "2026-09-11T17:44:06Z",
-      "external_url": "https://www.youtube.com/watch?v=GdtCrCsKlw0",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/GdtCrCsKlw0/",
-      "image": "https://i.ytimg.com/vi/GdtCrCsKlw0/hqdefault.jpg",
-      "title": "The Great Book Robbery (2012) | Palestinian books, libraries and cultural memory after the Nakba [00:57:00]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/GdtCrCsKlw0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Wg7NoL6vGj0",
-        "dateBasis": "publication",
-        "itemId": "Wg7NoL6vGj0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Wg7NoL6vGj0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wdkbkx/",
-            "id": "reddit-documentaries-1wdkbkx",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wdkbkx",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-11T16:00:12Z"
-            }
-          }
-        ],
-        "revision": 8,
-        "sortAt": "2026-09-11T16:00:12Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wdkbkx/",
-      "date_published": "2026-09-11T16:00:12Z",
-      "external_url": "https://www.youtube.com/watch?v=Wg7NoL6vGj0",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/Wg7NoL6vGj0/",
-      "image": "https://i.ytimg.com/vi/Wg7NoL6vGj0/hqdefault.jpg",
-      "title": "The Rise and Fall of Benjamin Netanyahu (2026) [42:38]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/Wg7NoL6vGj0/"
     }
   ],
   "title": "Documentaries",
