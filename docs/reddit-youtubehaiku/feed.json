@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 44,
+    "revision": 45,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:7KgC0S1eKr0",
+        "dateBasis": "publication",
+        "itemId": "7KgC0S1eKr0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=7KgC0S1eKr0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yedap8/",
+            "id": "reddit-youtubehaiku-1yedap8",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yedap8",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T15:55:52Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-12-06T15:55:52Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yedap8/",
+      "date_published": "2026-12-06T15:55:52Z",
+      "external_url": "https://www.youtube.com/watch?v=7KgC0S1eKr0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/7KgC0S1eKr0/",
+      "image": "https://i.ytimg.com/vi/7KgC0S1eKr0/hqdefault.jpg",
+      "title": "[Haiku] Lata Duck",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/7KgC0S1eKr0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:C1z2-zU_Yb4",
+        "dateBasis": "publication",
+        "itemId": "C1z2-zU_Yb4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=C1z2-zU_Yb4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1ye61g8/",
+            "id": "reddit-youtubehaiku-1ye61g8",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1ye61g8",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T09:24:58Z"
+            }
+          }
+        ],
+        "revision": 45,
+        "sortAt": "2026-12-06T09:24:58Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1ye61g8/",
+      "date_published": "2026-12-06T09:24:58Z",
+      "external_url": "https://www.youtube.com/watch?v=C1z2-zU_Yb4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/C1z2-zU_Yb4/",
+      "image": "https://i.ytimg.com/vi/C1z2-zU_Yb4/hqdefault.jpg",
+      "title": "[Haiku] Sprout",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/C1z2-zU_Yb4/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:XJWAyEPzm5Y",
@@ -21053,88 +21135,6 @@
       "image": "https://i.ytimg.com/vi/0LU1RdfTnFk/hqdefault.jpg",
       "title": "This hit me in the feels [meme]",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0LU1RdfTnFk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:QH_avPqsGFA",
-        "dateBasis": "publication",
-        "itemId": "QH_avPqsGFA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=QH_avPqsGFA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1s4qf23/",
-            "id": "reddit-youtubehaiku-1s4qf23",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1s4qf23",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-27T01:30:23Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-27T01:30:23Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1s4qf23/",
-      "date_published": "2026-03-27T01:30:23Z",
-      "external_url": "https://www.youtube.com/watch?v=QH_avPqsGFA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/QH_avPqsGFA/",
-      "image": "https://i.ytimg.com/vi/QH_avPqsGFA/hqdefault.jpg",
-      "title": "When you play Super Mario Galaxy at 3:00 AM [Meme]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/QH_avPqsGFA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Lfnmtr_adAM",
-        "dateBasis": "publication",
-        "itemId": "Lfnmtr_adAM",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Lfnmtr_adAM"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1s4mcge/",
-            "id": "reddit-youtubehaiku-1s4mcge",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1s4mcge",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-26T22:40:35Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-26T22:40:35Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1s4mcge/",
-      "date_published": "2026-03-26T22:40:35Z",
-      "external_url": "https://www.youtube.com/watch?v=Lfnmtr_adAM",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Lfnmtr_adAM/",
-      "image": "https://i.ytimg.com/vi/Lfnmtr_adAM/hqdefault.jpg",
-      "title": "[Poetry] The Z Fighters.mp4",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Lfnmtr_adAM/"
     }
   ],
   "title": "Quick clips",
