@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 45,
+    "revision": 46,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:0ej99uGcABk",
+        "dateBasis": "publication",
+        "itemId": "0ej99uGcABk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=0ej99uGcABk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yemcqc/",
+            "id": "reddit-youtubehaiku-1yemcqc",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yemcqc",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T22:16:47Z"
+            }
+          }
+        ],
+        "revision": 46,
+        "sortAt": "2026-12-06T22:16:47Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yemcqc/",
+      "date_published": "2026-12-06T22:16:47Z",
+      "external_url": "https://www.youtube.com/watch?v=0ej99uGcABk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0ej99uGcABk/",
+      "image": "https://i.ytimg.com/vi/0ej99uGcABk/hqdefault.jpg",
+      "title": "[poetry] On the Set of Robin Hood",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0ej99uGcABk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:BnyCjKnQTDM",
+        "dateBasis": "publication",
+        "itemId": "BnyCjKnQTDM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=BnyCjKnQTDM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yekozp/",
+            "id": "reddit-youtubehaiku-1yekozp",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yekozp",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T21:04:32Z"
+            }
+          }
+        ],
+        "revision": 46,
+        "sortAt": "2026-12-06T21:04:32Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yekozp/",
+      "date_published": "2026-12-06T21:04:32Z",
+      "external_url": "https://www.youtube.com/watch?v=BnyCjKnQTDM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/BnyCjKnQTDM/",
+      "image": "https://i.ytimg.com/vi/BnyCjKnQTDM/hqdefault.jpg",
+      "title": "[poetry] Elizabeth Holmes comes to your open mic",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/BnyCjKnQTDM/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:7KgC0S1eKr0",
@@ -21053,88 +21135,6 @@
       "image": "https://i.ytimg.com/vi/VP_Tsljuklo/hqdefault.jpg",
       "title": "W.Alien & The shrink: Alien blood [poetry]",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/VP_Tsljuklo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Dfzk00YWrRw",
-        "dateBasis": "publication",
-        "itemId": "Dfzk00YWrRw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Dfzk00YWrRw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1s55tbz/",
-            "id": "reddit-youtubehaiku-1s55tbz",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1s55tbz",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-27T14:33:31Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-27T14:33:31Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1s55tbz/",
-      "date_published": "2026-03-27T14:33:31Z",
-      "external_url": "https://www.youtube.com/watch?v=Dfzk00YWrRw",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Dfzk00YWrRw/",
-      "image": "https://i.ytimg.com/vi/Dfzk00YWrRw/hqdefault.jpg",
-      "title": "[POETRY] LET me solo HER",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Dfzk00YWrRw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:0LU1RdfTnFk",
-        "dateBasis": "publication",
-        "itemId": "0LU1RdfTnFk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=0LU1RdfTnFk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1s4s539/",
-            "id": "reddit-youtubehaiku-1s4s539",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1s4s539",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-03-27T02:47:30Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-03-27T02:47:30Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1s4s539/",
-      "date_published": "2026-03-27T02:47:30Z",
-      "external_url": "https://www.youtube.com/watch?v=0LU1RdfTnFk",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0LU1RdfTnFk/",
-      "image": "https://i.ytimg.com/vi/0LU1RdfTnFk/hqdefault.jpg",
-      "title": "This hit me in the feels [meme]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/0LU1RdfTnFk/"
     }
   ],
   "title": "Quick clips",

@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 55,
+    "revision": 56,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,259 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:aYIQDjlV03A",
+        "dateBasis": "publication",
+        "itemId": "aYIQDjlV03A",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=aYIQDjlV03A"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yevhtl/",
+            "id": "reddit-documentaries-1yevhtl",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yevhtl",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T05:52:34Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-07T05:52:34Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yevhtl/",
+      "date_published": "2026-12-07T05:52:34Z",
+      "external_url": "https://www.youtube.com/watch?v=aYIQDjlV03A",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/aYIQDjlV03A/",
+      "image": "https://i.ytimg.com/vi/aYIQDjlV03A/hqdefault.jpg",
+      "title": "A English Settlers Killed 15 - 16 people",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/aYIQDjlV03A/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:IqxiMi2g7TA",
+        "dateBasis": "publication",
+        "itemId": "IqxiMi2g7TA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=IqxiMi2g7TA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yeusff/",
+            "id": "reddit-documentaries-1yeusff",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yeusff",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T05:13:18Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yeuqv2/",
+            "id": "reddit-documentaries-1yeuqv2",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yeuqv2",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T05:10:47Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yeumhc/",
+            "id": "reddit-documentaries-1yeumhc",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yeumhc",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T05:03:50Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-07T05:13:18Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yeusff/\nhttps://www.reddit.com/r/documentaries/comments/1yeuqv2/\nhttps://www.reddit.com/r/documentaries/comments/1yeumhc/",
+      "date_published": "2026-12-07T05:13:18Z",
+      "external_url": "https://www.youtube.com/watch?v=IqxiMi2g7TA",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/IqxiMi2g7TA/",
+      "image": "https://i.ytimg.com/vi/IqxiMi2g7TA/hqdefault.jpg",
+      "title": "Afghanistan through the decades (2026) [00:08:28]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/IqxiMi2g7TA/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:oZI606MhuR0",
+        "dateBasis": "publication",
+        "itemId": "oZI606MhuR0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=oZI606MhuR0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yet65t/",
+            "id": "reddit-documentaries-1yet65t",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yet65t",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T03:46:46Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-07T03:46:46Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yet65t/",
+      "date_published": "2026-12-07T03:46:46Z",
+      "external_url": "https://www.youtube.com/watch?v=oZI606MhuR0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/oZI606MhuR0/",
+      "image": "https://i.ytimg.com/vi/oZI606MhuR0/hqdefault.jpg",
+      "title": "Papua New Guinea's Hidden War on Women (2026) [36:21}",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/oZI606MhuR0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:I9KiJIW59dI",
+        "dateBasis": "publication",
+        "itemId": "I9KiJIW59dI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=I9KiJIW59dI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yep54t/",
+            "id": "reddit-documentaries-1yep54t",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yep54t",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T00:24:40Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yd0pjk/",
+            "id": "reddit-documentaries-1yd0pjk",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yd0pjk",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-04T22:01:14Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-07T00:24:40Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yep54t/\nhttps://www.reddit.com/r/documentaries/comments/1yd0pjk/",
+      "date_published": "2026-12-07T00:24:40Z",
+      "external_url": "https://www.youtube.com/watch?v=I9KiJIW59dI",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/I9KiJIW59dI/",
+      "image": "https://i.ytimg.com/vi/I9KiJIW59dI/hqdefault.jpg",
+      "title": "Tehuantepec (2025) [005:14]  A short spoken-word historical film with original brass score on the Isthmus of Tehuantepec",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/I9KiJIW59dI/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:prqtXMSdeUw",
+        "dateBasis": "publication",
+        "itemId": "prqtXMSdeUw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=prqtXMSdeUw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yeo1s3/",
+            "id": "reddit-documentaries-1yeo1s3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yeo1s3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-06T23:35:06Z"
+            }
+          }
+        ],
+        "revision": 56,
+        "sortAt": "2026-12-06T23:35:06Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yeo1s3/",
+      "date_published": "2026-12-06T23:35:06Z",
+      "external_url": "https://www.youtube.com/watch?v=prqtXMSdeUw",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/prqtXMSdeUw/",
+      "image": "https://i.ytimg.com/vi/prqtXMSdeUw/hqdefault.jpg",
+      "title": "The Settlers (2016) – Inside the Israeli Settlement Movement in the Occupied West Bank [01:50:44]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/prqtXMSdeUw/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:OElR1MaEel4",
@@ -706,47 +959,6 @@
       "image": "https://i.ytimg.com/vi/VnueBs7lsHw/hqdefault.jpg",
       "title": "The Dead Man Who Fooled Hitler | Operation Mincemeat (2026) [00:18:52]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/VnueBs7lsHw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:I9KiJIW59dI",
-        "dateBasis": "publication",
-        "itemId": "I9KiJIW59dI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=I9KiJIW59dI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yd0pjk/",
-            "id": "reddit-documentaries-1yd0pjk",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1yd0pjk",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T22:01:14Z"
-            }
-          }
-        ],
-        "revision": 52,
-        "sortAt": "2026-12-04T22:01:14Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yd0pjk/",
-      "date_published": "2026-12-04T22:01:14Z",
-      "external_url": "https://www.youtube.com/watch?v=I9KiJIW59dI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/I9KiJIW59dI/",
-      "image": "https://i.ytimg.com/vi/I9KiJIW59dI/hqdefault.jpg",
-      "title": "DC Hall - Tehuantepec [Spoken Word / Brass  Orchestration- 2025",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/I9KiJIW59dI/"
     },
     {
       "_retoob": {
@@ -21755,170 +21967,6 @@
       "image": "https://i.ytimg.com/vi/sn23R1vEAbs/hqdefault.jpg",
       "title": "Maldives is disappearing (2026) [00:03:44]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/sn23R1vEAbs/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:ubWHOCkgCrw",
-        "dateBasis": "publication",
-        "itemId": "ubWHOCkgCrw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=ubWHOCkgCrw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wfekvi/",
-            "id": "reddit-documentaries-1wfekvi",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wfekvi",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-13T17:53:26Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2026-09-13T17:53:26Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wfekvi/",
-      "date_published": "2026-09-13T17:53:26Z",
-      "external_url": "https://www.youtube.com/watch?v=ubWHOCkgCrw",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/ubWHOCkgCrw/",
-      "image": "https://i.ytimg.com/vi/ubWHOCkgCrw/hqdefault.jpg",
-      "title": "Blind Kayakers in Whitewater! (2026)[18:50] This short film follows a team of (US Military) veterans who introduce Visually Impared veterans to whitewater kayaking",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/ubWHOCkgCrw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:wn9pQb4ukBo",
-        "dateBasis": "publication",
-        "itemId": "wn9pQb4ukBo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=wn9pQb4ukBo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wfa550/",
-            "id": "reddit-documentaries-1wfa550",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wfa550",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-13T15:05:36Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2026-09-13T15:05:36Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wfa550/",
-      "date_published": "2026-09-13T15:05:36Z",
-      "external_url": "https://www.youtube.com/watch?v=wn9pQb4ukBo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wn9pQb4ukBo/",
-      "image": "https://i.ytimg.com/vi/wn9pQb4ukBo/hqdefault.jpg",
-      "title": "How Comedy Drowned in a Radioactive Cesspool of Corruption (2026) [01:23:29]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wn9pQb4ukBo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:TuBlitBl-HE",
-        "dateBasis": "publication",
-        "itemId": "TuBlitBl-HE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=TuBlitBl-HE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wf7imd/",
-            "id": "reddit-documentaries-1wf7imd",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wf7imd",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-13T13:20:19Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2026-09-13T13:20:19Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wf7imd/",
-      "date_published": "2026-09-13T13:20:19Z",
-      "external_url": "https://www.youtube.com/watch?v=TuBlitBl-HE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/TuBlitBl-HE/",
-      "image": "https://i.ytimg.com/vi/TuBlitBl-HE/hqdefault.jpg",
-      "title": "The Living Sea (1995) [0:39:45] | Narrated by Meryl Streep | See the ocean and humanity's connection to it, set to music by Sting",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/TuBlitBl-HE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:zAr9oGSXgak",
-        "dateBasis": "publication",
-        "itemId": "zAr9oGSXgak",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=zAr9oGSXgak"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wewqui/",
-            "id": "reddit-documentaries-1wewqui",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wewqui",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-13T03:35:30Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2026-09-13T03:35:30Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wewqui/",
-      "date_published": "2026-09-13T03:35:30Z",
-      "external_url": "https://www.youtube.com/watch?v=zAr9oGSXgak",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/zAr9oGSXgak/",
-      "image": "https://i.ytimg.com/vi/zAr9oGSXgak/hqdefault.jpg",
-      "title": "Screams Before Silence (2024) [56:56]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/zAr9oGSXgak/"
     }
   ],
   "title": "Documentaries",

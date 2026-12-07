@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 59,
+    "revision": 60,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:71kxIAMH-18",
+        "dateBasis": "publication",
+        "itemId": "71kxIAMH-18",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=71kxIAMH-18"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1yeqo5b/",
+            "id": "reddit-obscuremedia-1yeqo5b",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1yeqo5b",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T01:40:01Z"
+            }
+          }
+        ],
+        "revision": 60,
+        "sortAt": "2026-12-07T01:40:01Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1yeqo5b/",
+      "date_published": "2026-12-07T01:40:01Z",
+      "external_url": "https://www.youtube.com/watch?v=71kxIAMH-18",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/71kxIAMH-18/",
+      "image": "https://i.ytimg.com/vi/71kxIAMH-18/hqdefault.jpg",
+      "title": "Boyz II Men - Muzak (2006)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/71kxIAMH-18/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:baKAUFFCzd0",
@@ -21062,47 +21103,6 @@
       "image": "https://i.ytimg.com/vi/FUuyW4w53ss/hqdefault.jpg",
       "title": "The Sleeping Princess (1990) — a stop-motion take on Sleeping Beauty",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/FUuyW4w53ss/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:wdHlm8oKEpE",
-        "dateBasis": "publication",
-        "itemId": "wdHlm8oKEpE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=wdHlm8oKEpE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wcp0yv/",
-            "id": "reddit-obscuremedia-1wcp0yv",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wcp0yv",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-10T17:02:39Z"
-            }
-          }
-        ],
-        "revision": 4,
-        "sortAt": "2026-09-10T17:02:39Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wcp0yv/",
-      "date_published": "2026-09-10T17:02:39Z",
-      "external_url": "https://www.youtube.com/watch?v=wdHlm8oKEpE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/wdHlm8oKEpE/",
-      "image": "https://i.ytimg.com/vi/wdHlm8oKEpE/hqdefault.jpg",
-      "title": "Don DeLillo: The Word, The Image, The Gun (1991) A BBC One documentary created in the publication of Libra and Mao II",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/wdHlm8oKEpE/"
     }
   ],
   "title": "Obscure finds",
