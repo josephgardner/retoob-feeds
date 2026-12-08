@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 79,
+    "itemCount": 87,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 25,
+    "revision": 26,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:uYv-MicAJn8",
+        "dateBasis": "publication",
+        "itemId": "uYv-MicAJn8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=uYv-MicAJn8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse",
+            "id": "rss-20fbc30e3216f2c3c045ae57dd600006",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-07:50111",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T16:55:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-07T16:55:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/trailer-for-spider-man-beyond-the-spider-verse. Not a verified endorsement.",
+      "date_published": "2026-12-07T16:55:00Z",
+      "external_url": "https://www.youtube.com/watch?v=uYv-MicAJn8",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/uYv-MicAJn8/",
+      "image": "https://i.ytimg.com/vi/uYv-MicAJn8/hqdefault.jpg",
+      "title": "Trailer for Spider-Man: Beyond the Spider-Verse",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/uYv-MicAJn8/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:EWsjGj4MPuA",
@@ -2993,6 +3035,300 @@
       "image": "https://i.ytimg.com/vi/X2wLP0izeJE/hqdefault.jpg",
       "title": "The Gap Between Having Good Taste and Doing Good Work",
       "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/X2wLP0izeJE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:q_k8fVNzbGU",
+        "dateBasis": "publication",
+        "itemId": "q_k8fVNzbGU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=q_k8fVNzbGU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-78d05ccda8a18d8f7cc32662c0b8858d",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=q_k8fVNzbGU",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/q_k8fVNzbGU/",
+      "image": "https://i.ytimg.com/vi/q_k8fVNzbGU/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/q_k8fVNzbGU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:krfcq5pF8u8",
+        "dateBasis": "publication",
+        "itemId": "krfcq5pF8u8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=krfcq5pF8u8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-d518d5f91e495b82dbc51fd8c600d29e",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=krfcq5pF8u8",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/krfcq5pF8u8/",
+      "image": "https://i.ytimg.com/vi/krfcq5pF8u8/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/krfcq5pF8u8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:fQM6t1oSQkE",
+        "dateBasis": "publication",
+        "itemId": "fQM6t1oSQkE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=fQM6t1oSQkE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-b831c75036c6ca745caf18d766e720a6",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=fQM6t1oSQkE",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/fQM6t1oSQkE/",
+      "image": "https://i.ytimg.com/vi/fQM6t1oSQkE/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/fQM6t1oSQkE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:YCSo2hZRcXk",
+        "dateBasis": "publication",
+        "itemId": "YCSo2hZRcXk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=YCSo2hZRcXk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-8126585d7c1d8154101b0d0a16a809c2",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=YCSo2hZRcXk",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/YCSo2hZRcXk/",
+      "image": "https://i.ytimg.com/vi/YCSo2hZRcXk/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/YCSo2hZRcXk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Mqrhn8khGLM",
+        "dateBasis": "publication",
+        "itemId": "Mqrhn8khGLM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Mqrhn8khGLM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-2772c604a5885b2dedbe862e55dd822c",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=Mqrhn8khGLM",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/Mqrhn8khGLM/",
+      "image": "https://i.ytimg.com/vi/Mqrhn8khGLM/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/Mqrhn8khGLM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Lrm2pD0qofM",
+        "dateBasis": "publication",
+        "itemId": "Lrm2pD0qofM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Lrm2pD0qofM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-ff9848e2d8241bbe495b8640229c7d87",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=Lrm2pD0qofM",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/Lrm2pD0qofM/",
+      "image": "https://i.ytimg.com/vi/Lrm2pD0qofM/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/Lrm2pD0qofM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:GfO-3Oir-qM",
+        "dateBasis": "publication",
+        "itemId": "GfO-3Oir-qM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=GfO-3Oir-qM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free",
+            "id": "rss-922ebb797f9f45962aa125ce38be6c9a",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2020-04-19:36604",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2020-04-19T17:47:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2020-04-19T17:47:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/20/04/netflix-posts-dozens-of-their-educational-programs-on-youtube-for-free. Not a verified endorsement.",
+      "date_published": "2020-04-19T17:47:01Z",
+      "external_url": "https://www.youtube.com/watch?v=GfO-3Oir-qM",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/GfO-3Oir-qM/",
+      "image": "https://i.ytimg.com/vi/GfO-3Oir-qM/hqdefault.jpg",
+      "title": "Netflix Posts Dozens of Their Educational Programs on YouTube for Free",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/GfO-3Oir-qM/"
     },
     {
       "_retoob": {
