@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 498,
+    "itemCount": 500,
     "listId": "reddit-beamazed",
     "publicationEpoch": "reddit-public-20261106-beamazed",
-    "revision": 35,
+    "revision": 36,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,987 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-beamazed/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-beamazed/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "reddit:tesya4gpx86i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-tesya4gpx86i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/tesya4gpx86i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yflpjl/",
+            "id": "reddit-beamazed-1yflpjl",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yflpjl",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-08T02:26:40Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-08T02:26:40Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yflpjl/",
+      "date_published": "2026-12-08T02:26:40Z",
+      "external_url": "https://v.redd.it/tesya4gpx86i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-tesya4gpx86i1/",
+      "image": "https://external-preview.redd.it/a21iejVpZHB4ODZpMcL2IVPIjgPMQl48X0K3NxVtbfC25OytsUFG0pA242oL.jpeg?width=140&height=79&format=jpg&auto=webp&s=5cca68205767337138901a2f99bc391242de68b4",
+      "title": "Territorial fight between two royal Bengal tigers . The roars are amazingly powerful .",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-tesya4gpx86i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:3g2k4wvoo86i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-3g2k4wvoo86i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/3g2k4wvoo86i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfkmer/",
+            "id": "reddit-beamazed-1yfkmer",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfkmer",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-08T01:34:20Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-08T01:34:20Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfkmer/",
+      "date_published": "2026-12-08T01:34:20Z",
+      "external_url": "https://v.redd.it/3g2k4wvoo86i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-3g2k4wvoo86i1/",
+      "image": "https://external-preview.redd.it/ZWNoeTNydW9vODZpMcxrx7ro6cKH1G5VPuyF8uyyx5Xu4LvKbv69SiRuEfHc.jpeg?width=140&height=80&format=jpg&auto=webp&s=0eec16d73ee69c321ca9f2adfbac6eba7deeb9bc",
+      "title": "Makes freediving look easy",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-3g2k4wvoo86i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:5K0XNHRnJb0",
+        "dateBasis": "publication",
+        "itemId": "5K0XNHRnJb0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=5K0XNHRnJb0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfk3yn/",
+            "id": "reddit-beamazed-1yfk3yn",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfk3yn",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-08T01:09:06Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-08T01:09:06Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfk3yn/",
+      "date_published": "2026-12-08T01:09:06Z",
+      "external_url": "https://www.youtube.com/watch?v=5K0XNHRnJb0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/5K0XNHRnJb0/",
+      "image": "https://i.ytimg.com/vi/5K0XNHRnJb0/hqdefault.jpg",
+      "title": "I pointed Claude at 1% of the sky and found 9 new stars.",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/5K0XNHRnJb0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:d99gv3ou486i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-d99gv3ou486i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/d99gv3ou486i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfi90h/",
+            "id": "reddit-beamazed-1yfi90h",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfi90h",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T23:43:22Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T23:43:22Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfi90h/",
+      "date_published": "2026-12-07T23:43:22Z",
+      "external_url": "https://v.redd.it/d99gv3ou486i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-d99gv3ou486i1/",
+      "image": "https://external-preview.redd.it/bXJrYTZtb3U0ODZpMRYTmuF7-p6eUHsfbJN-7zvGOD-fGtTkyqLJZqkg6GnI.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=10832fe63684694cc5cf32d94727ee8a61321164",
+      "title": "swapping bikes mid-backflip",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-d99gv3ou486i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:8qz2xlj6286i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-8qz2xlj6286i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/8qz2xlj6286i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfhxqu/",
+            "id": "reddit-beamazed-1yfhxqu",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfhxqu",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T23:29:03Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T23:29:03Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfhxqu/",
+      "date_published": "2026-12-07T23:29:03Z",
+      "external_url": "https://v.redd.it/8qz2xlj6286i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-8qz2xlj6286i1/",
+      "image": "https://external-preview.redd.it/ODl3NmwwazYyODZpMac3lpdQBZOLjIk0Fw7TuqcyziksXaN_u31Ho6BaWtfk.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=286442c5c1cf9d7c9113784b35e159755ff80724",
+      "title": "Get it!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-8qz2xlj6286i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:iea2s4dn186i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-iea2s4dn186i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/iea2s4dn186i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfhv3w/",
+            "id": "reddit-beamazed-1yfhv3w",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfhv3w",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T23:25:36Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T23:25:36Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfhv3w/",
+      "date_published": "2026-12-07T23:25:36Z",
+      "external_url": "https://v.redd.it/iea2s4dn186i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-iea2s4dn186i1/",
+      "image": "https://external-preview.redd.it/c3BldjBnZG4xODZpMYDXmATlKMMqzIvfZn60PEbmFMMKrqn9Pm56kvJfFMCc.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=663f4517be70ba9a9706ff6e2a2c231e082eb822",
+      "title": "ITYSL - Tim Robinson - GREATESET HITS",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-iea2s4dn186i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:ue08e4hdu76i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-ue08e4hdu76i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/ue08e4hdu76i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfgxpp/",
+            "id": "reddit-beamazed-1yfgxpp",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfgxpp",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T22:44:23Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T22:44:23Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfgxpp/",
+      "date_published": "2026-12-07T22:44:23Z",
+      "external_url": "https://v.redd.it/ue08e4hdu76i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ue08e4hdu76i1/",
+      "image": "https://external-preview.redd.it/cnZnYzV2Y2R1NzZpMZqtsiVtnxpBi8gDfHcPnvP5gSaLhutopYWH8NEJFYSv.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=12fb3f027a33e61592c3f9e312051d4d4d15d5cd",
+      "title": "O Herói",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ue08e4hdu76i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:g94dhlj1p66i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-g94dhlj1p66i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/g94dhlj1p66i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfb9pw/",
+            "id": "reddit-beamazed-1yfb9pw",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfb9pw",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T18:52:46Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T18:52:46Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfb9pw/",
+      "date_published": "2026-12-07T18:52:46Z",
+      "external_url": "https://v.redd.it/g94dhlj1p66i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-g94dhlj1p66i1/",
+      "image": "https://external-preview.redd.it/djZzYmczazFwNjZpMTmgYaTFw1KmDSUTwNDLTh2TBxCI43-F1rNWowEHKEp9.png?width=140&height=78&format=jpg&auto=webp&s=0de633fae3418522e4c21100d2c7a62960b7b4a9",
+      "title": "Luna's transformation is fantastic! 🦦 She arrived from Whalsay in January and was initially hesitant to enter the water. With plenty of patience from her caregivers, she's now enjoying her pool and confidently catching her own fish. It's amazing what time and encouragement can do!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-g94dhlj1p66i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:ds5yn915n66i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-ds5yn915n66i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/ds5yn915n66i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yfb089/",
+            "id": "reddit-beamazed-1yfb089",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yfb089",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T18:42:11Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T18:42:11Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yfb089/",
+      "date_published": "2026-12-07T18:42:11Z",
+      "external_url": "https://v.redd.it/ds5yn915n66i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ds5yn915n66i1/",
+      "image": "https://external-preview.redd.it/a2tic3FscTRuNjZpMb_lc-8frG7_tOlAiXw6BUr2ssWkj2UHKEoNJFxMRK_s.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=81b607a5bdcd81d4f994051f112546d287fd86a4",
+      "title": "Intelligent animal: removing soil before eating the grass",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ds5yn915n66i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:tkcw6u9ic66i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-tkcw6u9ic66i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/tkcw6u9ic66i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf9gnv/",
+            "id": "reddit-beamazed-1yf9gnv",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf9gnv",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T17:43:02Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T17:43:02Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf9gnv/",
+      "date_published": "2026-12-07T17:43:02Z",
+      "external_url": "https://v.redd.it/tkcw6u9ic66i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-tkcw6u9ic66i1/",
+      "image": "https://external-preview.redd.it/ODdpbmNkN2ljNjZpMQP9iesYx-d53t8413gy1yUhGaxGd2vjjN_o7kvA6YYC.jpeg?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=2d041ec5da4b6ad8ba2e1c4c8f1d64f576d4a9c9",
+      "title": "Handstand on snow",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-tkcw6u9ic66i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:fhz23ysdl95i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-fhz23ysdl95i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/fhz23ysdl95i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf918d/",
+            "id": "reddit-beamazed-1yf918d",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf918d",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T17:26:25Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T17:26:25Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf918d/",
+      "date_published": "2026-12-07T17:26:25Z",
+      "external_url": "https://v.redd.it/fhz23ysdl95i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-fhz23ysdl95i1/",
+      "image": "https://external-preview.redd.it/mIDpiTyQ18oYiBmCOxQiNIzUZaCqvTU7hZg0Hj7Oo9g.png?width=140&height=73&auto=webp&s=fd5e2e5570e4e6da7de083c035fed14299b7da8f",
+      "title": "Why? 😭La tribu Hadzabe de Tanzanie essaie pour la première fois le soda Fanta",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-fhz23ysdl95i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:fpjtz6a1066i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-fpjtz6a1066i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/fpjtz6a1066i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf7nzj/",
+            "id": "reddit-beamazed-1yf7nzj",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf7nzj",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T16:34:00Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T16:34:00Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf7nzj/",
+      "date_published": "2026-12-07T16:34:00Z",
+      "external_url": "https://v.redd.it/fpjtz6a1066i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-fpjtz6a1066i1/",
+      "title": "Most polite serial killer ever.",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-fpjtz6a1066i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:7fyfcrhuy56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-7fyfcrhuy56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/7fyfcrhuy56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf7gk3/",
+            "id": "reddit-beamazed-1yf7gk3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf7gk3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T16:25:54Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T16:25:54Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf7gk3/",
+      "date_published": "2026-12-07T16:25:54Z",
+      "external_url": "https://v.redd.it/7fyfcrhuy56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-7fyfcrhuy56i1/",
+      "image": "https://external-preview.redd.it/cmN5YjI5YXV5NTZpMZagIjLQXaPT76DNEYmvip4AJoYzshS8sod1Mtc6HHkT.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=21a520fe212264ba7a076229354ce042d0bae177",
+      "title": "Fun fact - A tiger’s roar isn't an invitation to fight but actually a non-aggressive warning used to avoid conflict, and it can be heard up to 3km (2 miles)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-7fyfcrhuy56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:1hwc4ctbu56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-1hwc4ctbu56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/1hwc4ctbu56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf6tf0/",
+            "id": "reddit-beamazed-1yf6tf0",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf6tf0",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T16:00:56Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T16:00:56Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf6tf0/",
+      "date_published": "2026-12-07T16:00:56Z",
+      "external_url": "https://v.redd.it/1hwc4ctbu56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-1hwc4ctbu56i1/",
+      "image": "https://external-preview.redd.it/dWRzaXU3cWJ1NTZpMfuihZh4Qg_vCp-OdIpwPHu3ofU38BE0j_LkfmZiscdr.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=04dfeedc615649076336adc0e13fbed05513527e",
+      "title": "French school lunch - Moules-Frites",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-1hwc4ctbu56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:2zwaje5si56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-2zwaje5si56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/2zwaje5si56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf571s/",
+            "id": "reddit-beamazed-1yf571s",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf571s",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T14:55:57Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T14:55:57Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf571s/",
+      "date_published": "2026-12-07T14:55:57Z",
+      "external_url": "https://v.redd.it/2zwaje5si56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-2zwaje5si56i1/",
+      "image": "https://external-preview.redd.it/cDZ6bjBvNXNpNTZpMeDeXI_YZHOdrBy1HasvnFB1foN6GXrcs-pRyATMWhDB.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=5dc67a5f293bb6978ffc4823790f7c75a0251c11",
+      "title": "Here comes the only fully carnivorous primate, the tarsier (@natgeosociety)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-2zwaje5si56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:i7hmhnhwd56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-i7hmhnhwd56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/i7hmhnhwd56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf4ywb/",
+            "id": "reddit-beamazed-1yf4ywb",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf4ywb",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T14:45:59Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T14:45:59Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf4ywb/",
+      "date_published": "2026-12-07T14:45:59Z",
+      "external_url": "https://v.redd.it/i7hmhnhwd56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-i7hmhnhwd56i1/",
+      "image": "https://external-preview.redd.it/agIhX-bBL65S2eFj2_al3cHj43cXcQKlfSacUO0UndI.png?width=140&height=73&auto=webp&s=69ef4d7417fc064661c5a64ea9ac86069177b6a6",
+      "title": "Shut up, brain! It's #5d5d63!!!!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-i7hmhnhwd56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:m6asrp4pe56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-m6asrp4pe56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/m6asrp4pe56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf4o7q/",
+            "id": "reddit-beamazed-1yf4o7q",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf4o7q",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T14:33:29Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T14:33:29Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf4o7q/",
+      "date_published": "2026-12-07T14:33:29Z",
+      "external_url": "https://v.redd.it/m6asrp4pe56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-m6asrp4pe56i1/",
+      "title": "The Asch experiment shows how easily people conform to a group, even when it's clearly wrong",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-m6asrp4pe56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:7juvc7o8c56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-7juvc7o8c56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/7juvc7o8c56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf4bq4/",
+            "id": "reddit-beamazed-1yf4bq4",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf4bq4",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T14:19:12Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T14:19:12Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf4bq4/",
+      "date_published": "2026-12-07T14:19:12Z",
+      "external_url": "https://v.redd.it/7juvc7o8c56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-7juvc7o8c56i1/",
+      "image": "https://external-preview.redd.it/YWRqbzYxZThjNTZpMeM4maL-E5_a5vXOP8Agmj0oP8PHT7b0b5qlhYHo_z3T.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=afd205a948c62d4e1661f5d37bd8b228f70aebbb",
+      "title": "Princess Diana and Mr Bean",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-7juvc7o8c56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:zctyd6t0b56i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-zctyd6t0b56i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/zctyd6t0b56i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf45sz/",
+            "id": "reddit-beamazed-1yf45sz",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf45sz",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T14:12:24Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T14:12:24Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf45sz/",
+      "date_published": "2026-12-07T14:12:24Z",
+      "external_url": "https://v.redd.it/zctyd6t0b56i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-zctyd6t0b56i1/",
+      "image": "https://external-preview.redd.it/N3Bucm8zYTBiNTZpMTo1QeYPT51LW96dR2gfOKzm0OViiT5sg1I4DDFTmugp.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=c0cfbb11775befaa310c242dffdd24c331470039",
+      "title": "Insane trickshot..",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-zctyd6t0b56i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:hgtsnb60456i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-hgtsnb60456i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/hgtsnb60456i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf3a63/",
+            "id": "reddit-beamazed-1yf3a63",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf3a63",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T13:33:05Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T13:33:05Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf3a63/",
+      "date_published": "2026-12-07T13:33:05Z",
+      "external_url": "https://v.redd.it/hgtsnb60456i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-hgtsnb60456i1/",
+      "image": "https://external-preview.redd.it/NjNheWNtMTA0NTZpMcRB1PqekLFxLBRVkDlFRM-CuQQHYJm3_NArVs_qHWk2.png?width=140&height=78&format=jpg&auto=webp&s=51ef555c35c754ad68654b6c5790de924658494d",
+      "title": "Girl helps baby elephant stuck on the side of the road. 🐘❤️",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-hgtsnb60456i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:pou9i56nw46i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-pou9i56nw46i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/pou9i56nw46i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf2f3d/",
+            "id": "reddit-beamazed-1yf2f3d",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf2f3d",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T12:52:11Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T12:52:11Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf2f3d/",
+      "date_published": "2026-12-07T12:52:11Z",
+      "external_url": "https://v.redd.it/pou9i56nw46i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-pou9i56nw46i1/",
+      "image": "https://external-preview.redd.it/YzFsYnJpeW13NDZpMYV1COLdottoyhds6cgi71bJFi71yQrETqfVgIGdh809.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=eb08f54b6c9f7f5c46c716961d11f893eb60734f",
+      "title": "Rangoli: Traditional floor art made completely freehand using colored powder",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-pou9i56nw46i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:43f03e1lt46i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-43f03e1lt46i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/43f03e1lt46i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf23an/",
+            "id": "reddit-beamazed-1yf23an",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf23an",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T12:35:03Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T12:35:03Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf23an/",
+      "date_published": "2026-12-07T12:35:03Z",
+      "external_url": "https://v.redd.it/43f03e1lt46i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-43f03e1lt46i1/",
+      "image": "https://external-preview.redd.it/eTFrbHJhMmx0NDZpMWN6fiyoRT1BaAxqYxnY7ZKI8RI3Tx5KHbCLQeN_GeA9.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=5b0f8510a58b7b7afc21028c0de04054fbbcb6d7",
+      "title": "Michael Jackson Meets Artistic Swimming",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-43f03e1lt46i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:2fyoalpgt46i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-2fyoalpgt46i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/2fyoalpgt46i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf22rh/",
+            "id": "reddit-beamazed-1yf22rh",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf22rh",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T12:34:15Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T12:34:15Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf22rh/",
+      "date_published": "2026-12-07T12:34:15Z",
+      "external_url": "https://v.redd.it/2fyoalpgt46i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-2fyoalpgt46i1/",
+      "title": "The most amazing 3 way ever",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-2fyoalpgt46i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:904nr49hm46i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-904nr49hm46i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/904nr49hm46i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1yf1cev/",
+            "id": "reddit-beamazed-1yf1cev",
+            "kind": "community",
+            "publisher": {
+              "name": "r/beamazed",
+              "url": "https://www.reddit.com/r/beamazed/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/beamazed/",
+            "upstreamItemId": "1yf1cev",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T11:54:51Z"
+            }
+          }
+        ],
+        "revision": 36,
+        "sortAt": "2026-12-07T11:54:51Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1yf1cev/",
+      "date_published": "2026-12-07T11:54:51Z",
+      "external_url": "https://v.redd.it/904nr49hm46i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-904nr49hm46i1/",
+      "image": "https://external-preview.redd.it/OHV2YTV4M2htNDZpMS--RjENTa4g9xSbWxz3ltUCdt78xUPW7BMM-Q3RBNjA.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=7a4af6866f5e136ddb1a99834ba888769ee548ee",
+      "title": "Watching a camel 🐫 jogging through the forest",
+      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-904nr49hm46i1/"
+    },
     {
       "_retoob": {
         "contentKey": "reddit:r3ua48fr836i1",
@@ -19500,902 +20481,6 @@
       "image": "https://external-preview.redd.it/djJuZ2JpdW94NTNpMQ12o7NR1hCIKx3CPPPd9q4wgKjCvhqaOCypA4TOil2Q.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=67f87f3eadc0783877a507662d687adfd022261f",
       "title": "These officers patiently escort a sloth across the road❤️",
       "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-jvjz8t5px53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:le2sr39qx53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-le2sr39qx53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/le2sr39qx53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2oxgp/",
-            "id": "reddit-beamazed-1y2oxgp",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2oxgp",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T13:07:14Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T13:07:14Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2oxgp/",
-      "date_published": "2026-11-22T13:07:14Z",
-      "external_url": "https://v.redd.it/le2sr39qx53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-le2sr39qx53i1/",
-      "image": "https://external-preview.redd.it/bmwwN2gyMXF4NTNpMfXXXeo1i5FlIdMwygsNg1qHuPcnBKr-lRdKFz5bU6b_.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=010e203aa859f38e36d1e92de7a1dbb2137ad293",
-      "title": "Ever Seen a 200,000,000 Year Old Eye ball System?",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-le2sr39qx53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:j0vp46orw53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-j0vp46orw53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/j0vp46orw53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2otyz/",
-            "id": "reddit-beamazed-1y2otyz",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2otyz",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T13:01:51Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T13:01:51Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2otyz/",
-      "date_published": "2026-11-22T13:01:51Z",
-      "external_url": "https://v.redd.it/j0vp46orw53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-j0vp46orw53i1/",
-      "image": "https://external-preview.redd.it/bmhnbXN1cHJ3NTNpMb9IZ3T0A5f3B31yJmbrFXdOhpXo5j6EUvGSgVFHRGoo.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=b32f1ffe0d128be90f83b8ba3d7d6cdbd8d53c1b",
-      "title": "Sky is the Limit",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-j0vp46orw53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:k2dhu5qgv53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-k2dhu5qgv53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/k2dhu5qgv53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2oony/",
-            "id": "reddit-beamazed-1y2oony",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2oony",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T12:54:32Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T12:54:32Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2oony/",
-      "date_published": "2026-11-22T12:54:32Z",
-      "external_url": "https://v.redd.it/k2dhu5qgv53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-k2dhu5qgv53i1/",
-      "image": "https://external-preview.redd.it/anVscHA0Zmd2NTNpMSraWRxUZisen1kTdY5cKmSEhDmkthZbJeCssK1gTRQj.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=b9fec284e201a89822517f59ae41ecc25319e52d",
-      "title": "Muay Thai coach open a coconut with his elbow.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-k2dhu5qgv53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:yy7vbafxu53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-yy7vbafxu53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/yy7vbafxu53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2omoo/",
-            "id": "reddit-beamazed-1y2omoo",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2omoo",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T12:51:32Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T12:51:32Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2omoo/",
-      "date_published": "2026-11-22T12:51:32Z",
-      "external_url": "https://v.redd.it/yy7vbafxu53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-yy7vbafxu53i1/",
-      "image": "https://external-preview.redd.it/bWdkbjQ2Y3h1NTNpMa6BmKymDB1_N33jVGDuZ6sSp1Mt8VUrBhIzKBjtpIc5.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=d5d7bf3293b258b88bc99d321e08e2a765916816",
-      "title": "Seal rescued. That was definitely its own way of saying, “Thank you. You may pet my tushy.” 🦭",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-yy7vbafxu53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:cppg3j69s53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-cppg3j69s53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/cppg3j69s53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2od9i/",
-            "id": "reddit-beamazed-1y2od9i",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2od9i",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T12:36:37Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T12:36:37Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2od9i/",
-      "date_published": "2026-11-22T12:36:37Z",
-      "external_url": "https://v.redd.it/cppg3j69s53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-cppg3j69s53i1/",
-      "image": "https://external-preview.redd.it/emJ3aW5neDhzNTNpMc8KWM1_zhIF-4JZSH6n8qVLAlH_33Mx1irjfLmO4dHD.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=eb2567ccf345c4c9eb07deadd040a62dc2c25d46",
-      "title": "Playing Doom on a Stirling engine powered computer.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-cppg3j69s53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:zvk4wsm5i53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-zvk4wsm5i53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/zvk4wsm5i53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2nekb/",
-            "id": "reddit-beamazed-1y2nekb",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2nekb",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T11:40:00Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T11:40:00Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2nekb/",
-      "date_published": "2026-11-22T11:40:00Z",
-      "external_url": "https://v.redd.it/zvk4wsm5i53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-zvk4wsm5i53i1/",
-      "image": "https://external-preview.redd.it/eGQ4NXhhajVpNTNpMc67eO20vst4H2ETSL0Oo5kNWEp7DZ9qT8PKZgJlRwXQ.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=f0f1c1f1b7022123ea0cb9001c933894378eb5c1",
-      "title": "They have a truly wonderful life and excellent living conditions.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-zvk4wsm5i53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:fusvfvfoh53i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-fusvfvfoh53i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/fusvfvfoh53i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2nd1h/",
-            "id": "reddit-beamazed-1y2nd1h",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2nd1h",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T11:37:15Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T11:37:15Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2nd1h/",
-      "date_published": "2026-11-22T11:37:15Z",
-      "external_url": "https://v.redd.it/fusvfvfoh53i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-fusvfvfoh53i1/",
-      "image": "https://external-preview.redd.it/cTR5enBtZW9oNTNpMRIcL7G2CODj92cRDUXmOU6o9zK3kZtuTblJujitAGlv.jpeg?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=6901eb37077bdef4c614c6f59f1d8a788c1e7465",
-      "title": "A dog pressing buttons to communicate answers to its owner.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-fusvfvfoh53i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:lerfcbc6o43i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-lerfcbc6o43i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/lerfcbc6o43i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2ksro/",
-            "id": "reddit-beamazed-1y2ksro",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2ksro",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T08:52:41Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T08:52:41Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2ksro/",
-      "date_published": "2026-11-22T08:52:41Z",
-      "external_url": "https://v.redd.it/lerfcbc6o43i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-lerfcbc6o43i1/",
-      "title": "An insane loop bridge in North-East India",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-lerfcbc6o43i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:n0bndu07m43i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-n0bndu07m43i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/n0bndu07m43i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2koy6/",
-            "id": "reddit-beamazed-1y2koy6",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2koy6",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T08:45:32Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T08:45:32Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2koy6/",
-      "date_published": "2026-11-22T08:45:32Z",
-      "external_url": "https://v.redd.it/n0bndu07m43i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-n0bndu07m43i1/",
-      "image": "https://external-preview.redd.it/M2FneXJ6MjBtNDNpMdVnhUIrr92ySV4D1nw_GTn58t5AFP918PY8kwr5KkdQ.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=f0e8431af3069e46f5ad2f4071ade74358313460",
-      "title": "Two whales colliding head on with each other.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-n0bndu07m43i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:tkbhyv8ya43i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-tkbhyv8ya43i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/tkbhyv8ya43i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2jmlb/",
-            "id": "reddit-beamazed-1y2jmlb",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2jmlb",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T07:37:53Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T07:37:53Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2jmlb/",
-      "date_published": "2026-11-22T07:37:53Z",
-      "external_url": "https://v.redd.it/tkbhyv8ya43i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-tkbhyv8ya43i1/",
-      "image": "https://external-preview.redd.it/cWx4eHBhNXlhNDNpMTMdqcIiVfd1xBLvepl7KWpn-MhYqaAcQRL43rDxQv0w.png?width=140&height=78&format=jpg&auto=webp&s=9ee2487f58754611b2170efd4bb03b8346b1bc27",
-      "title": "The calm after the storm",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-tkbhyv8ya43i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:1n02kvrm743i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-1n02kvrm743i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/1n02kvrm743i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2jbu7/",
-            "id": "reddit-beamazed-1y2jbu7",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2jbu7",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T07:19:09Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T07:19:09Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2jbu7/",
-      "date_published": "2026-11-22T07:19:09Z",
-      "external_url": "https://v.redd.it/1n02kvrm743i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-1n02kvrm743i1/",
-      "image": "https://external-preview.redd.it/cm9scHphb203NDNpMayRqNdryzICx9XKW7mW3UaYq73Ay8Ct8-Rv3gxmKMJn.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=63e9aab821edd1e98ef6dc3f2079d70e92dbd14c",
-      "title": "This is the sweetest little nap",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-1n02kvrm743i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:xvddihyv643i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-xvddihyv643i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/xvddihyv643i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2j9ae/",
-            "id": "reddit-beamazed-1y2j9ae",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2j9ae",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T07:14:58Z"
-            }
-          }
-        ],
-        "revision": 13,
-        "sortAt": "2026-11-22T07:14:58Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2j9ae/",
-      "date_published": "2026-11-22T07:14:58Z",
-      "external_url": "https://v.redd.it/xvddihyv643i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-xvddihyv643i1/",
-      "image": "https://external-preview.redd.it/czRobzd3dnY2NDNpMbvOhjCZLt0lwuwzFxdNbOKiUdvVbkzB3FD3D-AZPc4z.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=a87bef2501efa152ae0d3a01189c1aebf2ffe0fb",
-      "title": "This is the sweetest little nap",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-xvddihyv643i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:lj6b6j6fz33i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-lj6b6j6fz33i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/lj6b6j6fz33i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2ikrd/",
-            "id": "reddit-beamazed-1y2ikrd",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2ikrd",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T06:33:11Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T06:33:11Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2ikrd/",
-      "date_published": "2026-11-22T06:33:11Z",
-      "external_url": "https://v.redd.it/lj6b6j6fz33i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-lj6b6j6fz33i1/",
-      "image": "https://external-preview.redd.it/N2l0dGI0emV6MzNpMZ5xRLFi87uaSJAiSY0JXraEKdHvNDieuIgo9NZ_XUAe.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=5330936316619ae19c14ff1dff12a185e5eb7d40",
-      "title": "Lion tears apart car tyre with bare claws and teeth💀🙏",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-lj6b6j6fz33i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:ppt2a7l0x33i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-ppt2a7l0x33i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/ppt2a7l0x33i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2igo9/",
-            "id": "reddit-beamazed-1y2igo9",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2igo9",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T06:26:10Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T06:26:10Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2igo9/",
-      "date_published": "2026-11-22T06:26:10Z",
-      "external_url": "https://v.redd.it/ppt2a7l0x33i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ppt2a7l0x33i1/",
-      "image": "https://external-preview.redd.it/MHhvMG1hZDB4MzNpMTHDH1KwCfJEwFDVAToY4IVhF_vycS2YzWeTNV7H2KwF.jpeg?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=7cf46805a7f3cfdacf34f6255c9f6595414a5a70",
-      "title": "River flowing at an insane speed",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ppt2a7l0x33i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:ryg4hk5re33i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-ryg4hk5re33i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/ryg4hk5re33i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2gk07/",
-            "id": "reddit-beamazed-1y2gk07",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2gk07",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T04:37:20Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T04:37:20Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2gk07/",
-      "date_published": "2026-11-22T04:37:20Z",
-      "external_url": "https://v.redd.it/ryg4hk5re33i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ryg4hk5re33i1/",
-      "image": "https://external-preview.redd.it/MXlmbmM1eXFlMzNpMaRjZbwszj_GS7HDYf3cOctqV5VBJ-a3CE70MIprJ6Xo.png?width=140&height=78&format=jpg&auto=webp&s=cbe865654377647e6a615ad465648c96b186b1b5",
-      "title": "This is the Svalbard Global Seed Vault, often mistakenly called the \"Doomsday Vault.\"",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ryg4hk5re33i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:s0kujvssa33i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-s0kujvssa33i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/s0kujvssa33i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2g5i7/",
-            "id": "reddit-beamazed-1y2g5i7",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2g5i7",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T04:15:07Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T04:15:07Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2g5i7/",
-      "date_published": "2026-11-22T04:15:07Z",
-      "external_url": "https://v.redd.it/s0kujvssa33i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-s0kujvssa33i1/",
-      "image": "https://external-preview.redd.it/aHkwanF1cXNhMzNpMWTcyDvRg73Mqypk50-0aa9MrHsEQv9GC1kWRhhoju0y.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=a058580dadeaa121d51f2265bb6a587e24285ce4",
-      "title": "The amount of time and precision this would take!",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-s0kujvssa33i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:ul0y0glep23i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-ul0y0glep23i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/ul0y0glep23i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2fpox/",
-            "id": "reddit-beamazed-1y2fpox",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2fpox",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T03:51:04Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T03:51:04Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2fpox/",
-      "date_published": "2026-11-22T03:51:04Z",
-      "external_url": "https://v.redd.it/ul0y0glep23i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ul0y0glep23i1/",
-      "title": "How scotch tape can be used for X-rays",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-ul0y0glep23i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:6h2lk5e0u23i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-6h2lk5e0u23i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/6h2lk5e0u23i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2eeg6/",
-            "id": "reddit-beamazed-1y2eeg6",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2eeg6",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T02:41:03Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T02:41:03Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2eeg6/",
-      "date_published": "2026-11-22T02:41:03Z",
-      "external_url": "https://v.redd.it/6h2lk5e0u23i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-6h2lk5e0u23i1/",
-      "title": "Two sperm whales headbutt each other",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-6h2lk5e0u23i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:v4ypsa5jr23i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-v4ypsa5jr23i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/v4ypsa5jr23i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2e78r/",
-            "id": "reddit-beamazed-1y2e78r",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2e78r",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T02:30:36Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T02:30:36Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2e78r/",
-      "date_published": "2026-11-22T02:30:36Z",
-      "external_url": "https://v.redd.it/v4ypsa5jr23i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-v4ypsa5jr23i1/",
-      "image": "https://external-preview.redd.it/Z2p4dHFlNWpyMjNpMTH5YDk72nYSHPBkg0ppAKk1hVRuN7SIJo7BJ3U17j2l.png?width=140&height=78&format=jpg&auto=webp&s=cdb9c4e7d6010987c0afb1246dcb6c2ef3e6fd70",
-      "title": "Considered one of the best male quartet performances of all time from Swedish group Ringmasters - Notre Dame Medley [2017]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-v4ypsa5jr23i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:bume4ut6a23i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-bume4ut6a23i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/bume4ut6a23i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2djz9/",
-            "id": "reddit-beamazed-1y2djz9",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2djz9",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T01:57:24Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T01:57:24Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2djz9/",
-      "date_published": "2026-11-22T01:57:24Z",
-      "external_url": "https://v.redd.it/bume4ut6a23i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-bume4ut6a23i1/",
-      "title": "Farmer expected breakfast and found a single mom instead",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-bume4ut6a23i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:cprhbvgw1y2i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-cprhbvgw1y2i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/cprhbvgw1y2i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2dbzp/",
-            "id": "reddit-beamazed-1y2dbzp",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2dbzp",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T01:45:37Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T01:45:37Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2dbzp/",
-      "date_published": "2026-11-22T01:45:37Z",
-      "external_url": "https://v.redd.it/cprhbvgw1y2i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-cprhbvgw1y2i1/",
-      "title": "Dudes being dudes",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-cprhbvgw1y2i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:doda3hxu123i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-doda3hxu123i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/doda3hxu123i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/beamazed/comments/1y2cg1t/",
-            "id": "reddit-beamazed-1y2cg1t",
-            "kind": "community",
-            "publisher": {
-              "name": "r/beamazed",
-              "url": "https://www.reddit.com/r/beamazed/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/beamazed/",
-            "upstreamItemId": "1y2cg1t",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-22T01:00:23Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-22T01:00:23Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/beamazed/comments/1y2cg1t/",
-      "date_published": "2026-11-22T01:00:23Z",
-      "external_url": "https://v.redd.it/doda3hxu123i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-doda3hxu123i1/",
-      "title": "A HORDE of elk crossing the road",
-      "url": "https://algoplay.com/retoob-feeds/reddit-beamazed/items/reddit-doda3hxu123i1/"
     }
   ],
   "title": "Be amazed",
