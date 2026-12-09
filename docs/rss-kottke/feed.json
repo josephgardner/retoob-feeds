@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 87,
+    "itemCount": 89,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 26,
+    "revision": 27,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:HBCrihCHedM",
+        "dateBasis": "publication",
+        "itemId": "HBCrihCHedM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=HBCrihCHedM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/craig-simons-is-james-acaster",
+            "id": "rss-3353abaffb81f4f0c578941671c107b0",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-08:50122",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T00:48:25Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T00:48:25Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/craig-simons-is-james-acaster. Not a verified endorsement.",
+      "date_published": "2026-12-09T00:48:25Z",
+      "external_url": "https://www.youtube.com/watch?v=HBCrihCHedM",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/HBCrihCHedM/",
+      "image": "https://i.ytimg.com/vi/HBCrihCHedM/hqdefault.jpg",
+      "title": "Craig Simons Is James Acaster",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/HBCrihCHedM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:0zky4p5HBYE",
+        "dateBasis": "publication",
+        "itemId": "0zky4p5HBYE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=0zky4p5HBYE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/craig-simons-is-james-acaster",
+            "id": "rss-92c8f2944dfb8c814d6ed3e434d61093",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-08:50122",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T00:48:25Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T00:48:25Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/craig-simons-is-james-acaster. Not a verified endorsement.",
+      "date_published": "2026-12-09T00:48:25Z",
+      "external_url": "https://www.youtube.com/watch?v=0zky4p5HBYE",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/0zky4p5HBYE/",
+      "image": "https://i.ytimg.com/vi/0zky4p5HBYE/hqdefault.jpg",
+      "title": "Craig Simons Is James Acaster",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/0zky4p5HBYE/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:uYv-MicAJn8",
