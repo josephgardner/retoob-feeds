@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 47,
+    "revision": 48,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:CugaW5MPJug",
+        "dateBasis": "publication",
+        "itemId": "CugaW5MPJug",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=CugaW5MPJug"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1ygzmuh/",
+            "id": "reddit-youtubehaiku-1ygzmuh",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1ygzmuh",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T20:09:28Z"
+            }
+          }
+        ],
+        "revision": 48,
+        "sortAt": "2026-12-09T20:09:28Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1ygzmuh/",
+      "date_published": "2026-12-09T20:09:28Z",
+      "external_url": "https://www.youtube.com/watch?v=CugaW5MPJug",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/CugaW5MPJug/",
+      "image": "https://i.ytimg.com/vi/CugaW5MPJug/hqdefault.jpg",
+      "title": "[poetry] I am Sofa king wee todd did!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/CugaW5MPJug/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:EZRQoWfnYzY",
@@ -21094,47 +21135,6 @@
       "image": "https://i.ytimg.com/vi/Np0Hgoty_RM/hqdefault.jpg",
       "title": "[POETRY] Bloodborne parry mechanics",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Np0Hgoty_RM/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:3JnbcpjqK7M",
-        "dateBasis": "publication",
-        "itemId": "3JnbcpjqK7M",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=3JnbcpjqK7M"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1sbc62p/",
-            "id": "reddit-youtubehaiku-1sbc62p",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1sbc62p",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-04-03T12:25:55Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-04-03T12:25:55Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1sbc62p/",
-      "date_published": "2026-04-03T12:25:55Z",
-      "external_url": "https://www.youtube.com/watch?v=3JnbcpjqK7M",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/3JnbcpjqK7M/",
-      "image": "https://i.ytimg.com/vi/3JnbcpjqK7M/hqdefault.jpg",
-      "title": "[Poetry] It's Easter",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/3JnbcpjqK7M/"
     }
   ],
   "title": "Quick clips",
