@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 92,
+    "itemCount": 94,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 28,
+    "revision": 29,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:VEU9d_mmZRw",
+        "dateBasis": "publication",
+        "itemId": "VEU9d_mmZRw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=VEU9d_mmZRw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/the-odysseys-visual-effects",
+            "id": "rss-e6adbc49a600236648382b4771782297",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-10:50139",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-10T17:55:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-10T17:55:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/the-odysseys-visual-effects. Not a verified endorsement.",
+      "date_published": "2026-12-10T17:55:00Z",
+      "external_url": "https://www.youtube.com/watch?v=VEU9d_mmZRw",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/VEU9d_mmZRw/",
+      "image": "https://i.ytimg.com/vi/VEU9d_mmZRw/hqdefault.jpg",
+      "title": "The Odyssey’s Visual Effects",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/VEU9d_mmZRw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:vYV02ObXmlA",
+        "dateBasis": "publication",
+        "itemId": "vYV02ObXmlA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=vYV02ObXmlA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050065-pulled-samples",
+            "id": "rss-2a819b867d33ed8ee1afe9aa9739ae96",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-10:50065",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-10T15:40:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-10T15:40:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050065-pulled-samples. Not a verified endorsement.",
+      "date_published": "2026-12-10T15:40:00Z",
+      "external_url": "https://www.youtube.com/watch?v=vYV02ObXmlA",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/vYV02ObXmlA/",
+      "image": "https://i.ytimg.com/vi/vYV02ObXmlA/hqdefault.jpg",
+      "title": "For their track Idioteque on Kid A, Radiohead pulled...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/vYV02ObXmlA/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:kucLcpuwcY4",
