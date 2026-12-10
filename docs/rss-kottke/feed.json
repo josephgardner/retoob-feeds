@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 89,
+    "itemCount": 92,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 27,
+    "revision": 28,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,132 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:kucLcpuwcY4",
+        "dateBasis": "publication",
+        "itemId": "kucLcpuwcY4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=kucLcpuwcY4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050132-tiny-desk-concert-by-eryk",
+            "id": "rss-267864e7268f101895bcf2f945a3a8c3",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-09:50132",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T21:03:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T21:03:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050132-tiny-desk-concert-by-eryk. Not a verified endorsement.",
+      "date_published": "2026-12-09T21:03:00Z",
+      "external_url": "https://www.youtube.com/watch?v=kucLcpuwcY4",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/kucLcpuwcY4/",
+      "image": "https://i.ytimg.com/vi/kucLcpuwcY4/hqdefault.jpg",
+      "title": "Tiny Desk Concert by Erykah Badu & The Alchemist....",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/kucLcpuwcY4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:KYTr1BAa9bU",
+        "dateBasis": "publication",
+        "itemId": "KYTr1BAa9bU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=KYTr1BAa9bU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050133-they-have-a-short-video-w",
+            "id": "rss-6d0ca79ef207c21b703433bbf396e07f",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-09:50133",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T20:18:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T20:18:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050133-they-have-a-short-video-w. Not a verified endorsement.",
+      "date_published": "2026-12-09T20:18:00Z",
+      "external_url": "https://www.youtube.com/watch?v=KYTr1BAa9bU",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/KYTr1BAa9bU/",
+      "image": "https://i.ytimg.com/vi/KYTr1BAa9bU/hqdefault.jpg",
+      "title": "Back in 2017, Vanity Fair interviewed a 15-year-old...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/KYTr1BAa9bU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:DZTgLBZ9Zuc",
+        "dateBasis": "publication",
+        "itemId": "DZTgLBZ9Zuc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=DZTgLBZ9Zuc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050131-on-the-guardians-website",
+            "id": "rss-9d69aa38d90f680eff2d86dcdd949d1f",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-09:50131",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T18:31:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T18:31:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050131-on-the-guardians-website. Not a verified endorsement.",
+      "date_published": "2026-12-09T18:31:00Z",
+      "external_url": "https://www.youtube.com/watch?v=DZTgLBZ9Zuc",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/DZTgLBZ9Zuc/",
+      "image": "https://i.ytimg.com/vi/DZTgLBZ9Zuc/hqdefault.jpg",
+      "title": "“NAZA is an award-winning documentary…that details the...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/DZTgLBZ9Zuc/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:HBCrihCHedM",
