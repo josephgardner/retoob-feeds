@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 1,
+    "itemCount": 3,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 62,
+    "revision": 63,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:ykEF7XkoZUY",
+        "dateBasis": "publication",
+        "itemId": "ykEF7XkoZUY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50829150",
+            "id": "hn-50829150",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50829150",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T21:28:45Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T21:28:45Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50829150. Not a verified endorsement.",
+      "date_published": "2026-12-09T21:28:45Z",
+      "external_url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/ykEF7XkoZUY/",
+      "image": "https://i.ytimg.com/vi/ykEF7XkoZUY/hqdefault.jpg",
+      "title": "Spaceballs: The New One – Teaser Trailer [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/ykEF7XkoZUY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Iqva7fBrpzo",
+        "dateBasis": "publication",
+        "itemId": "Iqva7fBrpzo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Iqva7fBrpzo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50825393",
+            "id": "hn-50825393",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50825393",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-09T17:10:58Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-09T17:10:58Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50825393. Not a verified endorsement.",
+      "date_published": "2026-12-09T17:10:58Z",
+      "external_url": "https://www.youtube.com/watch?v=Iqva7fBrpzo",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/Iqva7fBrpzo/",
+      "image": "https://i.ytimg.com/vi/Iqva7fBrpzo/hqdefault.jpg",
+      "title": "AI and Society: The Future of Math [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/Iqva7fBrpzo/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:-1AajkwngqM",
