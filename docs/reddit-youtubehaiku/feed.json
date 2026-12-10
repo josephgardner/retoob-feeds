@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-youtubehaiku",
     "publicationEpoch": "reddit-public-20261106-youtubehaiku",
-    "revision": 48,
+    "revision": 49,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,120 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:B2-rLzndSxs",
+        "dateBasis": "publication",
+        "itemId": "B2-rLzndSxs",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=B2-rLzndSxs"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yhvbtw/",
+            "id": "reddit-youtubehaiku-1yhvbtw",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yhvbtw",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-10T22:23:19Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yhsxca/",
+            "id": "reddit-youtubehaiku-1yhsxca",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yhsxca",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-10T20:36:53Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-10T22:23:19Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yhvbtw/\nhttps://www.reddit.com/r/youtubehaiku/comments/1yhsxca/",
+      "date_published": "2026-12-10T22:23:19Z",
+      "external_url": "https://www.youtube.com/watch?v=B2-rLzndSxs",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/B2-rLzndSxs/",
+      "image": "https://i.ytimg.com/vi/B2-rLzndSxs/hqdefault.jpg",
+      "title": "[Poetry] guys look a boom sound effect",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/B2-rLzndSxs/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:awB_L9yRAfE",
+        "dateBasis": "publication",
+        "itemId": "awB_L9yRAfE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=awB_L9yRAfE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yhb0xe/",
+            "id": "reddit-youtubehaiku-1yhb0xe",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yhb0xe",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-10T05:30:24Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1yhamai/",
+            "id": "reddit-youtubehaiku-1yhamai",
+            "kind": "community",
+            "publisher": {
+              "name": "r/youtubehaiku",
+              "url": "https://www.reddit.com/r/youtubehaiku/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
+            "upstreamItemId": "1yhamai",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-10T05:06:44Z"
+            }
+          }
+        ],
+        "revision": 49,
+        "sortAt": "2026-12-10T05:30:24Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1yhb0xe/\nhttps://www.reddit.com/r/youtubehaiku/comments/1yhamai/",
+      "date_published": "2026-12-10T05:30:24Z",
+      "external_url": "https://www.youtube.com/watch?v=awB_L9yRAfE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/awB_L9yRAfE/",
+      "image": "https://i.ytimg.com/vi/awB_L9yRAfE/hqdefault.jpg",
+      "title": "[Haiku] The ribbon comes back if you wait",
+      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/awB_L9yRAfE/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:CugaW5MPJug",
@@ -21053,88 +21167,6 @@
       "image": "https://i.ytimg.com/vi/bWQXsUsBrMQ/hqdefault.jpg",
       "title": "[Poetry] \"\"Demonic Speed\"\"",
       "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/bWQXsUsBrMQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:t95K3X4Etpo",
-        "dateBasis": "publication",
-        "itemId": "t95K3X4Etpo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=t95K3X4Etpo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1sc1u6g/",
-            "id": "reddit-youtubehaiku-1sc1u6g",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1sc1u6g",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-04-04T06:28:32Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-04-04T06:28:32Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1sc1u6g/",
-      "date_published": "2026-04-04T06:28:32Z",
-      "external_url": "https://www.youtube.com/watch?v=t95K3X4Etpo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/t95K3X4Etpo/",
-      "image": "https://i.ytimg.com/vi/t95K3X4Etpo/hqdefault.jpg",
-      "title": "[poetry] Chocolate pudding making Stu at 4am",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/t95K3X4Etpo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Np0Hgoty_RM",
-        "dateBasis": "publication",
-        "itemId": "Np0Hgoty_RM",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Np0Hgoty_RM"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/youtubehaiku/comments/1sbd8h4/",
-            "id": "reddit-youtubehaiku-1sbd8h4",
-            "kind": "community",
-            "publisher": {
-              "name": "r/youtubehaiku",
-              "url": "https://www.reddit.com/r/youtubehaiku/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/youtubehaiku/",
-            "upstreamItemId": "1sbd8h4",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-04-03T13:12:03Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-04-03T13:12:03Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/youtubehaiku/comments/1sbd8h4/",
-      "date_published": "2026-04-03T13:12:03Z",
-      "external_url": "https://www.youtube.com/watch?v=Np0Hgoty_RM",
-      "id": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Np0Hgoty_RM/",
-      "image": "https://i.ytimg.com/vi/Np0Hgoty_RM/hqdefault.jpg",
-      "title": "[POETRY] Bloodborne parry mechanics",
-      "url": "https://algoplay.com/retoob-feeds/reddit-youtubehaiku/items/Np0Hgoty_RM/"
     }
   ],
   "title": "Quick clips",
