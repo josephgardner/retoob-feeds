@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 94,
+    "itemCount": 95,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 29,
+    "revision": 30,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:ykEF7XkoZUY",
+        "dateBasis": "publication",
+        "itemId": "ykEF7XkoZUY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=ykEF7XkoZUY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one",
+            "id": "rss-7a9eb14844a4acc8c161cf9fdf975b1d",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-10:50142",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-11T01:59:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-11T01:59:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/teaser-trailer-for-spaceballs-the-new-one. Not a verified endorsement.",
+      "date_published": "2026-12-11T01:59:00Z",
+      "external_url": "https://www.youtube.com/watch?v=ykEF7XkoZUY",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/ykEF7XkoZUY/",
+      "image": "https://i.ytimg.com/vi/ykEF7XkoZUY/hqdefault.jpg",
+      "title": "Teaser Trailer for Spaceballs: The New One",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/ykEF7XkoZUY/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:VEU9d_mmZRw",
