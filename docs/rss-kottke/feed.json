@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 95,
+    "itemCount": 97,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 30,
+    "revision": 31,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:vyh7b7NKHrQ",
+        "dateBasis": "publication",
+        "itemId": "vyh7b7NKHrQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=vyh7b7NKHrQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff",
+            "id": "rss-0f5824b35d66f171c3b3658438c9dd1a",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-11:50153",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-11T22:30:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-11T22:30:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/short-talk-on-the-sensation-of-aeroplane-takeoff. Not a verified endorsement.",
+      "date_published": "2026-12-11T22:30:00Z",
+      "external_url": "https://www.youtube.com/watch?v=vyh7b7NKHrQ",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/vyh7b7NKHrQ/",
+      "image": "https://i.ytimg.com/vi/vyh7b7NKHrQ/hqdefault.jpg",
+      "title": "Short Talk on the Sensation of Aeroplane Takeoff",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/vyh7b7NKHrQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:jH0_d4i72WQ",
+        "dateBasis": "publication",
+        "itemId": "jH0_d4i72WQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=jH0_d4i72WQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/teaser-trailer-for-neuromancer",
+            "id": "rss-a935c40b81e8ee3109ac065b4310d716",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-11:50143",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-11T18:21:53Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-11T18:21:53Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/teaser-trailer-for-neuromancer. Not a verified endorsement.",
+      "date_published": "2026-12-11T18:21:53Z",
+      "external_url": "https://www.youtube.com/watch?v=jH0_d4i72WQ",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/jH0_d4i72WQ/",
+      "image": "https://i.ytimg.com/vi/jH0_d4i72WQ/hqdefault.jpg",
+      "title": "Teaser Trailer for Neuromancer",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/jH0_d4i72WQ/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:ykEF7XkoZUY",
