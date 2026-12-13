@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-lectures",
     "publicationEpoch": "reddit-public-20261106-lectures",
-    "revision": 10,
+    "revision": 11,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-lectures/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-lectures/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:BZ7CKIXbkb4",
+        "dateBasis": "publication",
+        "itemId": "BZ7CKIXbkb4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=BZ7CKIXbkb4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/lectures/comments/1yjukdm/",
+            "id": "reddit-lectures-1yjukdm",
+            "kind": "community",
+            "publisher": {
+              "name": "r/lectures",
+              "url": "https://www.reddit.com/r/lectures/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/lectures/",
+            "upstreamItemId": "1yjukdm",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-13T13:07:38Z"
+            }
+          }
+        ],
+        "revision": 11,
+        "sortAt": "2026-12-13T13:07:38Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/lectures/comments/1yjukdm/",
+      "date_published": "2026-12-13T13:07:38Z",
+      "external_url": "https://www.youtube.com/watch?v=BZ7CKIXbkb4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-lectures/items/BZ7CKIXbkb4/",
+      "image": "https://i.ytimg.com/vi/BZ7CKIXbkb4/hqdefault.jpg",
+      "title": "I Tested 10 of the Strongest Arguments Against ADHD - John R. Saunders [48:46]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/BZ7CKIXbkb4/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:NGDIS2OA4Tc",
@@ -20865,47 +20906,6 @@
       "image": "https://i.ytimg.com/vi/eMQmhwBikw0/hqdefault.jpg",
       "title": "Deadliest Roads | Brazil: Stronger Together | Free Documentary",
       "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/eMQmhwBikw0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:2SoC5Y3qrtQ",
-        "dateBasis": "publication",
-        "itemId": "2SoC5Y3qrtQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=2SoC5Y3qrtQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/lectures/comments/prplif/",
-            "id": "reddit-lectures-prplif",
-            "kind": "community",
-            "publisher": {
-              "name": "r/lectures",
-              "url": "https://www.reddit.com/r/lectures/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/lectures/",
-            "upstreamItemId": "prplif",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2021-09-20T07:06:07Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2021-09-20T07:06:07Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/lectures/comments/prplif/",
-      "date_published": "2021-09-20T07:06:07Z",
-      "external_url": "https://www.youtube.com/watch?v=2SoC5Y3qrtQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-lectures/items/2SoC5Y3qrtQ/",
-      "image": "https://i.ytimg.com/vi/2SoC5Y3qrtQ/hqdefault.jpg",
-      "title": "การผลิตโทรศัพท์สมาร์ทที่ทันสมัย เทคโนโลยีจีนบ้าไปแล้ว",
-      "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/2SoC5Y3qrtQ/"
     }
   ],
   "title": "Talks & lectures",
