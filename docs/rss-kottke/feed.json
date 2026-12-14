@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 97,
+    "itemCount": 98,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 31,
+    "revision": 32,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:FO7n-DOtRaQ",
+        "dateBasis": "publication",
+        "itemId": "FO7n-DOtRaQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=FO7n-DOtRaQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/teaser-trailer-for-season-two-of-a-knight-of-the-seven-kingdoms",
+            "id": "rss-4012d6932490634c43f890a04053b432",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-14:50156",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-14T14:20:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-14T14:20:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/teaser-trailer-for-season-two-of-a-knight-of-the-seven-kingdoms. Not a verified endorsement.",
+      "date_published": "2026-12-14T14:20:00Z",
+      "external_url": "https://www.youtube.com/watch?v=FO7n-DOtRaQ",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/FO7n-DOtRaQ/",
+      "image": "https://i.ytimg.com/vi/FO7n-DOtRaQ/hqdefault.jpg",
+      "title": "Teaser Trailer for Season Two of A Knight of the Seven Kingdoms",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/FO7n-DOtRaQ/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:vyh7b7NKHrQ",
