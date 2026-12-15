@@ -1,38 +1,48 @@
 {
-  "checkedAt": "2026-12-14T14:52:02Z",
+  "checkedAt": "2026-12-15T14:24:33Z",
   "configuredCommunities": 12,
   "provider": "https://arctic-shift.photon-reddit.com",
-  "providerPauseUntil": null,
+  "providerPauseUntil": 1797351873,
   "publicationEnabled": true,
-  "requestsThisRun": 21,
+  "requestsThisRun": 6,
   "scheduledIntervalHours": 6,
   "sources": [
     {
       "attemptedThisRun": true,
       "backfillComplete": false,
-      "error": null,
-      "errorContext": null,
+      "error": "http_422",
+      "errorContext": {
+        "endpoint": "/api/posts/search",
+        "httpStatus": 422,
+        "message": "Timeout. Maybe slow down a bit",
+        "requestedRecords": 50
+      },
       "initialized": true,
       "lastSuccessAt": 1797259922,
-      "newestRetainedSubmissionAt": 1797259667,
-      "nextDueAt": 1797263522,
+      "newestRetainedSubmissionAt": 1797344411,
+      "nextDueAt": 1797351873,
       "requestsThisRun": 3,
-      "retainedMedia": 493,
-      "retainedPosts": 527,
+      "retainedMedia": 497,
+      "retainedPosts": 529,
       "subreddit": "videos",
-      "supportedMedia": 493,
+      "supportedMedia": 497,
       "unavailableMedia": 0
     },
     {
       "attemptedThisRun": true,
       "backfillComplete": false,
-      "error": null,
-      "errorContext": null,
+      "error": "http_422",
+      "errorContext": {
+        "endpoint": "/api/posts/search",
+        "httpStatus": 422,
+        "message": "Timeout. Maybe slow down a bit",
+        "requestedRecords": 50
+      },
       "initialized": true,
       "lastSuccessAt": 1797259922,
       "newestRetainedSubmissionAt": 1797257568,
-      "nextDueAt": 1797263522,
-      "requestsThisRun": 3,
+      "nextDueAt": 1797351873,
+      "requestsThisRun": 1,
       "retainedMedia": 500,
       "retainedPosts": 590,
       "subreddit": "documentaries",
@@ -40,7 +50,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -53,7 +63,7 @@
       "lastSuccessAt": 1797003840,
       "newestRetainedSubmissionAt": 1796752860,
       "nextDueAt": 1797317522,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 582,
       "subreddit": "artisanvideos",
@@ -61,7 +71,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": null,
       "errorContext": null,
@@ -69,7 +79,7 @@
       "lastSuccessAt": 1797259922,
       "newestRetainedSubmissionAt": 1797167258,
       "nextDueAt": 1797267122,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 525,
       "subreddit": "lectures",
@@ -77,7 +87,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -90,7 +100,7 @@
       "lastSuccessAt": 1797199929,
       "newestRetainedSubmissionAt": 1797192770,
       "nextDueAt": 1797267122,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 516,
       "subreddit": "deepintoyoutube",
@@ -100,12 +110,17 @@
     {
       "attemptedThisRun": true,
       "backfillComplete": false,
-      "error": null,
-      "errorContext": null,
+      "error": "http_429",
+      "errorContext": {
+        "endpoint": "/api/posts/ids",
+        "httpStatus": 429,
+        "message": "Too many requests",
+        "requestedRecords": 100
+      },
       "initialized": true,
       "lastSuccessAt": 1797259922,
-      "newestRetainedSubmissionAt": 1797228930,
-      "nextDueAt": 1797263522,
+      "newestRetainedSubmissionAt": 1797300339,
+      "nextDueAt": 1797351873,
       "requestsThisRun": 2,
       "retainedMedia": 500,
       "retainedPosts": 539,
@@ -114,7 +129,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -127,7 +142,7 @@
       "lastSuccessAt": 1797003840,
       "newestRetainedSubmissionAt": 1797258762,
       "nextDueAt": 1797317522,
-      "requestsThisRun": 2,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 522,
       "subreddit": "musicvideos",
@@ -135,7 +150,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -148,7 +163,7 @@
       "lastSuccessAt": 1797199929,
       "newestRetainedSubmissionAt": 1797191231,
       "nextDueAt": 1797267122,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 541,
       "subreddit": "youtubehaiku",
@@ -156,7 +171,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -169,7 +184,7 @@
       "lastSuccessAt": 1797137577,
       "newestRetainedSubmissionAt": 1797258074,
       "nextDueAt": 1797274322,
-      "requestsThisRun": 2,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 501,
       "subreddit": "nextfuckinglevel",
@@ -177,7 +192,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -190,7 +205,7 @@
       "lastSuccessAt": 1797003840,
       "newestRetainedSubmissionAt": 1797001425,
       "nextDueAt": 1797317522,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 493,
       "retainedPosts": 497,
       "subreddit": "beamazed",
@@ -198,7 +213,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -211,7 +226,7 @@
       "lastSuccessAt": 1797199929,
       "newestRetainedSubmissionAt": 1797259350,
       "nextDueAt": 1797267122,
-      "requestsThisRun": 3,
+      "requestsThisRun": 0,
       "retainedMedia": 494,
       "retainedPosts": 494,
       "subreddit": "damnthatsinteresting",
@@ -219,7 +234,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_422",
       "errorContext": {
@@ -232,7 +247,7 @@
       "lastSuccessAt": 1797137577,
       "newestRetainedSubmissionAt": 1797129325,
       "nextDueAt": 1797274322,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 530,
       "subreddit": "mealtimevideos",
@@ -240,6 +255,7 @@
       "unavailableMedia": 0
     }
   ],
-  "successfulSourcesThisRun": 4,
-  "lastSuccessfulRefreshAt": "2026-12-14T14:52:54Z"
+  "successfulSourcesThisRun": 0,
+  "lastSuccessfulRefreshAt": "2026-12-14T14:52:54Z",
+  "lastAttemptAt": "2026-12-15T14:24:48Z"
 }
