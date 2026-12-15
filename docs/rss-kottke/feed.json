@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 98,
+    "itemCount": 100,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 32,
+    "revision": 33,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:xzusELQ8lJU",
+        "dateBasis": "publication",
+        "itemId": "xzusELQ8lJU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=xzusELQ8lJU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050164-teaser-trailer-for-the-lo",
+            "id": "rss-8f6dabb52d5bdda70ed573e5c3cd6818",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-14:50164",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-14T23:53:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-14T23:53:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050164-teaser-trailer-for-the-lo. Not a verified endorsement.",
+      "date_published": "2026-12-14T23:53:00Z",
+      "external_url": "https://www.youtube.com/watch?v=xzusELQ8lJU",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/xzusELQ8lJU/",
+      "image": "https://i.ytimg.com/vi/xzusELQ8lJU/hqdefault.jpg",
+      "title": "Teaser trailer for The Lord of the Rings: The Hunt for...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/xzusELQ8lJU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:6HgD3v1ASP4",
+        "dateBasis": "publication",
+        "itemId": "6HgD3v1ASP4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=6HgD3v1ASP4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050096-the-incredible-mystery-be",
+            "id": "rss-58c5f03d6d9865876621daeae768cfb9",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-14:50096",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-14T19:31:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-14T19:31:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050096-the-incredible-mystery-be. Not a verified endorsement.",
+      "date_published": "2026-12-14T19:31:00Z",
+      "external_url": "https://www.youtube.com/watch?v=6HgD3v1ASP4",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/6HgD3v1ASP4/",
+      "image": "https://i.ytimg.com/vi/6HgD3v1ASP4/hqdefault.jpg",
+      "title": "The Incredible Mystery Behind The “House Number Font”....",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/6HgD3v1ASP4/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:FO7n-DOtRaQ",
