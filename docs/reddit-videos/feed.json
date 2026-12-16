@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-videos",
     "publicationEpoch": "reddit-public-20261106-videos",
-    "revision": 57,
+    "revision": 58,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,1186 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:-yiSbu44SsU",
+        "dateBasis": "publication",
+        "itemId": "-yiSbu44SsU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=-yiSbu44SsU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymkeqj/",
+            "id": "reddit-videos-1ymkeqj",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymkeqj",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T20:56:26Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T20:56:26Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymkeqj/",
+      "date_published": "2026-12-16T20:56:26Z",
+      "external_url": "https://www.youtube.com/watch?v=-yiSbu44SsU",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/-yiSbu44SsU/",
+      "image": "https://i.ytimg.com/vi/-yiSbu44SsU/hqdefault.jpg",
+      "title": "YouTube Rewind 2026: Welcome to Vice City!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/-yiSbu44SsU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:rVnDxTDNSb4",
+        "dateBasis": "publication",
+        "itemId": "rVnDxTDNSb4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=rVnDxTDNSb4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymj7wj/",
+            "id": "reddit-videos-1ymj7wj",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymj7wj",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T20:05:41Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T20:05:41Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymj7wj/",
+      "date_published": "2026-12-16T20:05:41Z",
+      "external_url": "https://www.youtube.com/watch?v=rVnDxTDNSb4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/rVnDxTDNSb4/",
+      "image": "https://i.ytimg.com/vi/rVnDxTDNSb4/hqdefault.jpg",
+      "title": "Calls to close prison after nurse's murder",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/rVnDxTDNSb4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Zq1pF111SP4",
+        "dateBasis": "publication",
+        "itemId": "Zq1pF111SP4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Zq1pF111SP4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymir4k/",
+            "id": "reddit-videos-1ymir4k",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymir4k",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:47:12Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymi0p2/",
+            "id": "reddit-videos-1ymi0p2",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymi0p2",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:17:22Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T19:47:12Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymir4k/\nhttps://www.reddit.com/r/videos/comments/1ymi0p2/",
+      "date_published": "2026-12-16T19:47:12Z",
+      "external_url": "https://www.youtube.com/watch?v=Zq1pF111SP4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/Zq1pF111SP4/",
+      "image": "https://i.ytimg.com/vi/Zq1pF111SP4/hqdefault.jpg",
+      "title": "That thang got a hemi? America's Massive Truck Addiction",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/Zq1pF111SP4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:hCBW40q2ecE",
+        "dateBasis": "publication",
+        "itemId": "hCBW40q2ecE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=hCBW40q2ecE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymifrp/",
+            "id": "reddit-videos-1ymifrp",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymifrp",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:34:39Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T19:34:39Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymifrp/",
+      "date_published": "2026-12-16T19:34:39Z",
+      "external_url": "https://www.youtube.com/watch?v=hCBW40q2ecE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/hCBW40q2ecE/",
+      "image": "https://i.ytimg.com/vi/hCBW40q2ecE/hqdefault.jpg",
+      "title": "Redd Foxx’ Christmas Wishes to Bigots, feat. Cher",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/hCBW40q2ecE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:nwNaStW1xNc",
+        "dateBasis": "publication",
+        "itemId": "nwNaStW1xNc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=nwNaStW1xNc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymhyzm/",
+            "id": "reddit-videos-1ymhyzm",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymhyzm",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:15:26Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T19:15:26Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymhyzm/",
+      "date_published": "2026-12-16T19:15:26Z",
+      "external_url": "https://www.youtube.com/watch?v=nwNaStW1xNc",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/nwNaStW1xNc/",
+      "image": "https://i.ytimg.com/vi/nwNaStW1xNc/hqdefault.jpg",
+      "title": "lucy bedroque - erase your social (official mv ft. alysa liu)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/nwNaStW1xNc/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:wiDdj6tGvmI",
+        "dateBasis": "publication",
+        "itemId": "wiDdj6tGvmI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=wiDdj6tGvmI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymhvr1/",
+            "id": "reddit-videos-1ymhvr1",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymhvr1",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:11:49Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T19:11:49Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymhvr1/",
+      "date_published": "2026-12-16T19:11:49Z",
+      "external_url": "https://www.youtube.com/watch?v=wiDdj6tGvmI",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/wiDdj6tGvmI/",
+      "image": "https://i.ytimg.com/vi/wiDdj6tGvmI/hqdefault.jpg",
+      "title": "Breaking: Supreme Court to hear E. Jean Carroll case",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/wiDdj6tGvmI/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:smvVWZjUsHQ",
+        "dateBasis": "publication",
+        "itemId": "smvVWZjUsHQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=smvVWZjUsHQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymhotx/",
+            "id": "reddit-videos-1ymhotx",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymhotx",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:04:03Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T19:04:03Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymhotx/",
+      "date_published": "2026-12-16T19:04:03Z",
+      "external_url": "https://www.youtube.com/watch?v=smvVWZjUsHQ",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/smvVWZjUsHQ/",
+      "image": "https://i.ytimg.com/vi/smvVWZjUsHQ/hqdefault.jpg",
+      "title": "rest easy little monkey",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/smvVWZjUsHQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:fHJzHcYMNhY",
+        "dateBasis": "publication",
+        "itemId": "fHJzHcYMNhY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=fHJzHcYMNhY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymhgy0/",
+            "id": "reddit-videos-1ymhgy0",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymhgy0",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T18:55:20Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T18:55:20Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymhgy0/",
+      "date_published": "2026-12-16T18:55:20Z",
+      "external_url": "https://www.youtube.com/watch?v=fHJzHcYMNhY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/fHJzHcYMNhY/",
+      "image": "https://i.ytimg.com/vi/fHJzHcYMNhY/hqdefault.jpg",
+      "title": "Not What You Think: Why the Pentagon Is Rewriting Its Nuclear Doctrine",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/fHJzHcYMNhY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:NLX6A3zvC1Y",
+        "dateBasis": "publication",
+        "itemId": "NLX6A3zvC1Y",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=NLX6A3zvC1Y"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymhg1n/",
+            "id": "reddit-videos-1ymhg1n",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymhg1n",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T18:54:22Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymdwx5/",
+            "id": "reddit-videos-1ymdwx5",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymdwx5",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T16:33:28Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T18:54:22Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymhg1n/\nhttps://www.reddit.com/r/videos/comments/1ymdwx5/",
+      "date_published": "2026-12-16T18:54:22Z",
+      "external_url": "https://www.youtube.com/watch?v=NLX6A3zvC1Y",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/NLX6A3zvC1Y/",
+      "image": "https://i.ytimg.com/vi/NLX6A3zvC1Y/hqdefault.jpg",
+      "title": "San Francisco woman's 2023 road rage incident pertinent to current case, police say",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/NLX6A3zvC1Y/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:fDV0EWuXIdk",
+        "dateBasis": "publication",
+        "itemId": "fDV0EWuXIdk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=fDV0EWuXIdk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymha4o/",
+            "id": "reddit-videos-1ymha4o",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymha4o",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T18:47:41Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T18:47:41Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymha4o/",
+      "date_published": "2026-12-16T18:47:41Z",
+      "external_url": "https://www.youtube.com/watch?v=fDV0EWuXIdk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/fDV0EWuXIdk/",
+      "image": "https://i.ytimg.com/vi/fDV0EWuXIdk/hqdefault.jpg",
+      "title": "Eric Trump loses 80% of his fortune as $1.3 billion Wall Street darling craters: Forbes",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/fDV0EWuXIdk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:EYl4FkpRzOA",
+        "dateBasis": "publication",
+        "itemId": "EYl4FkpRzOA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=EYl4FkpRzOA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymgst8/",
+            "id": "reddit-videos-1ymgst8",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymgst8",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T18:28:14Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T18:28:14Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymgst8/",
+      "date_published": "2026-12-16T18:28:14Z",
+      "external_url": "https://www.youtube.com/watch?v=EYl4FkpRzOA",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/EYl4FkpRzOA/",
+      "image": "https://i.ytimg.com/vi/EYl4FkpRzOA/hqdefault.jpg",
+      "title": "Blowout soon fellow stalker",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/EYl4FkpRzOA/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:900tkLxghGc",
+        "dateBasis": "publication",
+        "itemId": "900tkLxghGc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=900tkLxghGc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymgbwy/",
+            "id": "reddit-videos-1ymgbwy",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymgbwy",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T18:09:26Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T18:09:26Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymgbwy/",
+      "date_published": "2026-12-16T18:09:26Z",
+      "external_url": "https://www.youtube.com/watch?v=900tkLxghGc",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/900tkLxghGc/",
+      "image": "https://i.ytimg.com/vi/900tkLxghGc/hqdefault.jpg",
+      "title": "The Truth About Medicare for All",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/900tkLxghGc/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:HLpR14XKQLI",
+        "dateBasis": "publication",
+        "itemId": "HLpR14XKQLI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=HLpR14XKQLI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymfuno/",
+            "id": "reddit-videos-1ymfuno",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymfuno",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T17:50:35Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T17:50:35Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymfuno/",
+      "date_published": "2026-12-16T17:50:35Z",
+      "external_url": "https://www.youtube.com/watch?v=HLpR14XKQLI",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/HLpR14XKQLI/",
+      "image": "https://i.ytimg.com/vi/HLpR14XKQLI/hqdefault.jpg",
+      "title": "How you can call this tiramisu?",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/HLpR14XKQLI/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:oc-K6WcAZms",
+        "dateBasis": "publication",
+        "itemId": "oc-K6WcAZms",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=oc-K6WcAZms"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymfsr3/",
+            "id": "reddit-videos-1ymfsr3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymfsr3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T17:48:32Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T17:48:32Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymfsr3/",
+      "date_published": "2026-12-16T17:48:32Z",
+      "external_url": "https://www.youtube.com/watch?v=oc-K6WcAZms",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/oc-K6WcAZms/",
+      "image": "https://i.ytimg.com/vi/oc-K6WcAZms/hqdefault.jpg",
+      "title": "Your primary gifting needs a place in your week",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/oc-K6WcAZms/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Dcfc4CezDy0",
+        "dateBasis": "publication",
+        "itemId": "Dcfc4CezDy0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Dcfc4CezDy0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymeqp3/",
+            "id": "reddit-videos-1ymeqp3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymeqp3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T17:06:24Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T17:06:24Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymeqp3/",
+      "date_published": "2026-12-16T17:06:24Z",
+      "external_url": "https://www.youtube.com/watch?v=Dcfc4CezDy0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/Dcfc4CezDy0/",
+      "image": "https://i.ytimg.com/vi/Dcfc4CezDy0/hqdefault.jpg",
+      "title": "Michael Reeves' yearly video is up [Reno to Las Vegas using a lawn mower]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/Dcfc4CezDy0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Wrh8M19Z2NQ",
+        "dateBasis": "publication",
+        "itemId": "Wrh8M19Z2NQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Wrh8M19Z2NQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymejrb/",
+            "id": "reddit-videos-1ymejrb",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymejrb",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T16:59:17Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T16:59:17Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymejrb/",
+      "date_published": "2026-12-16T16:59:17Z",
+      "external_url": "https://www.youtube.com/watch?v=Wrh8M19Z2NQ",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/Wrh8M19Z2NQ/",
+      "image": "https://i.ytimg.com/vi/Wrh8M19Z2NQ/hqdefault.jpg",
+      "title": "cooking challenge#sonic",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/Wrh8M19Z2NQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:2LJ94EG2-p8",
+        "dateBasis": "publication",
+        "itemId": "2LJ94EG2-p8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=2LJ94EG2-p8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yme76d/",
+            "id": "reddit-videos-1yme76d",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1yme76d",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T16:45:07Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T16:45:07Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yme76d/",
+      "date_published": "2026-12-16T16:45:07Z",
+      "external_url": "https://www.youtube.com/watch?v=2LJ94EG2-p8",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/2LJ94EG2-p8/",
+      "image": "https://i.ytimg.com/vi/2LJ94EG2-p8/hqdefault.jpg",
+      "title": "The Most Offensive Sitcom Ever Made",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/2LJ94EG2-p8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:dNVuvv2yVT8",
+        "dateBasis": "publication",
+        "itemId": "dNVuvv2yVT8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=dNVuvv2yVT8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymdety/",
+            "id": "reddit-videos-1ymdety",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymdety",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T16:13:12Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T16:13:12Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymdety/",
+      "date_published": "2026-12-16T16:13:12Z",
+      "external_url": "https://www.youtube.com/watch?v=dNVuvv2yVT8",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/dNVuvv2yVT8/",
+      "image": "https://i.ytimg.com/vi/dNVuvv2yVT8/hqdefault.jpg",
+      "title": "If AI Companies Write Their Own Laws, It's Over - YouTube",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/dNVuvv2yVT8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:9Z9VO6xdbUE",
+        "dateBasis": "publication",
+        "itemId": "9Z9VO6xdbUE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=9Z9VO6xdbUE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymcmu9/",
+            "id": "reddit-videos-1ymcmu9",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymcmu9",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T15:41:22Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T15:41:22Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymcmu9/",
+      "date_published": "2026-12-16T15:41:22Z",
+      "external_url": "https://www.youtube.com/watch?v=9Z9VO6xdbUE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/9Z9VO6xdbUE/",
+      "image": "https://i.ytimg.com/vi/9Z9VO6xdbUE/hqdefault.jpg",
+      "title": "Trump attacks Zelensky and insists he's \"not corrupt\" in rant at Kaitlan Collins",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/9Z9VO6xdbUE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:08aQaRTu-Wg",
+        "dateBasis": "publication",
+        "itemId": "08aQaRTu-Wg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=08aQaRTu-Wg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymbx63/",
+            "id": "reddit-videos-1ymbx63",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymbx63",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T15:11:26Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T15:11:26Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymbx63/",
+      "date_published": "2026-12-16T15:11:26Z",
+      "external_url": "https://www.youtube.com/watch?v=08aQaRTu-Wg",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/08aQaRTu-Wg/",
+      "image": "https://i.ytimg.com/vi/08aQaRTu-Wg/hqdefault.jpg",
+      "title": "Animal rescue founder on why \"never work a day in your life\" is a crock",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/08aQaRTu-Wg/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:q_4fgiVqQ68",
+        "dateBasis": "publication",
+        "itemId": "q_4fgiVqQ68",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=q_4fgiVqQ68"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymbhuq/",
+            "id": "reddit-videos-1ymbhuq",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymbhuq",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T14:53:49Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T14:53:49Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymbhuq/",
+      "date_published": "2026-12-16T14:53:49Z",
+      "external_url": "https://www.youtube.com/watch?v=q_4fgiVqQ68",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/q_4fgiVqQ68/",
+      "image": "https://i.ytimg.com/vi/q_4fgiVqQ68/hqdefault.jpg",
+      "title": "All I want is a dinosaur for president",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/q_4fgiVqQ68/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:K5Lv6t0moFY",
+        "dateBasis": "publication",
+        "itemId": "K5Lv6t0moFY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=K5Lv6t0moFY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymb8wr/",
+            "id": "reddit-videos-1ymb8wr",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymb8wr",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T14:43:04Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T14:43:04Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymb8wr/",
+      "date_published": "2026-12-16T14:43:04Z",
+      "external_url": "https://www.youtube.com/watch?v=K5Lv6t0moFY",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/K5Lv6t0moFY/",
+      "image": "https://i.ytimg.com/vi/K5Lv6t0moFY/hqdefault.jpg",
+      "title": "Dateline: The Mystery of the Chopped Up Guy",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/K5Lv6t0moFY/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:UaMCahyIvF0",
+        "dateBasis": "publication",
+        "itemId": "UaMCahyIvF0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=UaMCahyIvF0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ymahkl/",
+            "id": "reddit-videos-1ymahkl",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ymahkl",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T14:09:13Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T14:09:13Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ymahkl/",
+      "date_published": "2026-12-16T14:09:13Z",
+      "external_url": "https://www.youtube.com/watch?v=UaMCahyIvF0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/UaMCahyIvF0/",
+      "image": "https://i.ytimg.com/vi/UaMCahyIvF0/hqdefault.jpg",
+      "title": "🔴⚫⚠️Arrascaeta reage a torcida do Flamengo! 🤣",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/UaMCahyIvF0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:-9EDDUfCFPI",
+        "dateBasis": "publication",
+        "itemId": "-9EDDUfCFPI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=-9EDDUfCFPI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ym9zzb/",
+            "id": "reddit-videos-1ym9zzb",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ym9zzb",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T13:47:04Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T13:47:04Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ym9zzb/",
+      "date_published": "2026-12-16T13:47:04Z",
+      "external_url": "https://www.youtube.com/watch?v=-9EDDUfCFPI",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/-9EDDUfCFPI/",
+      "image": "https://i.ytimg.com/vi/-9EDDUfCFPI/hqdefault.jpg",
+      "title": "Is Europe on the Brink of a Student Revolution?",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/-9EDDUfCFPI/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:AXUkAYE5hWg",
+        "dateBasis": "publication",
+        "itemId": "AXUkAYE5hWg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=AXUkAYE5hWg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ym8ovk/",
+            "id": "reddit-videos-1ym8ovk",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ym8ovk",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T12:42:04Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T12:42:04Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ym8ovk/",
+      "date_published": "2026-12-16T12:42:04Z",
+      "external_url": "https://www.youtube.com/watch?v=AXUkAYE5hWg",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/AXUkAYE5hWg/",
+      "image": "https://i.ytimg.com/vi/AXUkAYE5hWg/hqdefault.jpg",
+      "title": "📀 Tener la pantalla a un lado",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/AXUkAYE5hWg/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:cC81imgWCPo",
+        "dateBasis": "publication",
+        "itemId": "cC81imgWCPo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=cC81imgWCPo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ym8iv3/",
+            "id": "reddit-videos-1ym8iv3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ym8iv3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T12:32:47Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T12:32:47Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ym8iv3/",
+      "date_published": "2026-12-16T12:32:47Z",
+      "external_url": "https://www.youtube.com/watch?v=cC81imgWCPo",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/cC81imgWCPo/",
+      "image": "https://i.ytimg.com/vi/cC81imgWCPo/hqdefault.jpg",
+      "title": "'COVER-UP': Top Oversight Dem unveils plan to reignite Epstein files investigation",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/cC81imgWCPo/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:9Amqgm1Sexo",
+        "dateBasis": "publication",
+        "itemId": "9Amqgm1Sexo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=9Amqgm1Sexo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ym709w/",
+            "id": "reddit-videos-1ym709w",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ym709w",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T11:03:29Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T11:03:29Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ym709w/",
+      "date_published": "2026-12-16T11:03:29Z",
+      "external_url": "https://www.youtube.com/watch?v=9Amqgm1Sexo",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/9Amqgm1Sexo/",
+      "image": "https://i.ytimg.com/vi/9Amqgm1Sexo/hqdefault.jpg",
+      "title": "\"The moderate position now is ‘prosecute and abolish ICE’\" - Kat Abugazaleh",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/9Amqgm1Sexo/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:2FGdIPHzesg",
+        "dateBasis": "publication",
+        "itemId": "2FGdIPHzesg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=2FGdIPHzesg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ym5170/",
+            "id": "reddit-videos-1ym5170",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ym5170",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T08:53:03Z"
+            }
+          }
+        ],
+        "revision": 58,
+        "sortAt": "2026-12-16T08:53:03Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ym5170/",
+      "date_published": "2026-12-16T08:53:03Z",
+      "external_url": "https://www.youtube.com/watch?v=2FGdIPHzesg",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/2FGdIPHzesg/",
+      "image": "https://i.ytimg.com/vi/2FGdIPHzesg/hqdefault.jpg",
+      "title": "A video essay about two of the largest streamers on twitch",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/2FGdIPHzesg/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:js9Q337i6yI",
@@ -19843,1186 +21023,6 @@
       "image": "https://i.ytimg.com/vi/ELOONQ-Ykhc/hqdefault.jpg",
       "title": "A $6 Billion Bank Just Failed Over Real Estate Loans",
       "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/ELOONQ-Ykhc/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:qg422_64apg",
-        "dateBasis": "publication",
-        "itemId": "qg422_64apg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=qg422_64apg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yd26l8/",
-            "id": "reddit-videos-1yd26l8",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yd26l8",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T23:06:37Z"
-            }
-          }
-        ],
-        "revision": 46,
-        "sortAt": "2026-12-04T23:06:37Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yd26l8/",
-      "date_published": "2026-12-04T23:06:37Z",
-      "external_url": "https://www.youtube.com/watch?v=qg422_64apg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/qg422_64apg/",
-      "image": "https://i.ytimg.com/vi/qg422_64apg/hqdefault.jpg",
-      "title": "A.I. Has a Terrorism Problem",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/qg422_64apg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:5H24zjKeFVo",
-        "dateBasis": "publication",
-        "itemId": "5H24zjKeFVo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=5H24zjKeFVo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yd24fa/",
-            "id": "reddit-videos-1yd24fa",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yd24fa",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T23:03:53Z"
-            }
-          }
-        ],
-        "revision": 46,
-        "sortAt": "2026-12-04T23:03:53Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yd24fa/",
-      "date_published": "2026-12-04T23:03:53Z",
-      "external_url": "https://www.youtube.com/watch?v=5H24zjKeFVo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/5H24zjKeFVo/",
-      "image": "https://i.ytimg.com/vi/5H24zjKeFVo/hqdefault.jpg",
-      "title": "The Best League In World Football. | Alfie Potts Harmer",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/5H24zjKeFVo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:7wjNUWVD4jE",
-        "dateBasis": "publication",
-        "itemId": "7wjNUWVD4jE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=7wjNUWVD4jE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yd1vud/",
-            "id": "reddit-videos-1yd1vud",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yd1vud",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T22:53:47Z"
-            }
-          }
-        ],
-        "revision": 46,
-        "sortAt": "2026-12-04T22:53:47Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yd1vud/",
-      "date_published": "2026-12-04T22:53:47Z",
-      "external_url": "https://www.youtube.com/watch?v=7wjNUWVD4jE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/7wjNUWVD4jE/",
-      "image": "https://i.ytimg.com/vi/7wjNUWVD4jE/hqdefault.jpg",
-      "title": "5 dead at key Russian nuclear research facility",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/7wjNUWVD4jE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:8qUGsJbcZ5E",
-        "dateBasis": "publication",
-        "itemId": "8qUGsJbcZ5E",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=8qUGsJbcZ5E"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yd1vm3/",
-            "id": "reddit-videos-1yd1vm3",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yd1vm3",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T22:53:30Z"
-            }
-          }
-        ],
-        "revision": 46,
-        "sortAt": "2026-12-04T22:53:30Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yd1vm3/",
-      "date_published": "2026-12-04T22:53:30Z",
-      "external_url": "https://www.youtube.com/watch?v=8qUGsJbcZ5E",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/8qUGsJbcZ5E/",
-      "image": "https://i.ytimg.com/vi/8qUGsJbcZ5E/hqdefault.jpg",
-      "title": "Russian drones kill 8 in Kyiv as Europe fears war may spread beyond Ukraine",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/8qUGsJbcZ5E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:-rQHZQlNGPI",
-        "dateBasis": "publication",
-        "itemId": "-rQHZQlNGPI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=-rQHZQlNGPI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yd1n84/",
-            "id": "reddit-videos-1yd1n84",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yd1n84",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T22:42:52Z"
-            }
-          }
-        ],
-        "revision": 46,
-        "sortAt": "2026-12-04T22:42:52Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yd1n84/",
-      "date_published": "2026-12-04T22:42:52Z",
-      "external_url": "https://www.youtube.com/watch?v=-rQHZQlNGPI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/-rQHZQlNGPI/",
-      "image": "https://i.ytimg.com/vi/-rQHZQlNGPI/hqdefault.jpg",
-      "title": "Someone beat Mr Beast’s record counting to 100,000 by 1",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/-rQHZQlNGPI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:NoGHgo3CoaU",
-        "dateBasis": "publication",
-        "itemId": "NoGHgo3CoaU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=NoGHgo3CoaU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yczt5v/",
-            "id": "reddit-videos-1yczt5v",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yczt5v",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T21:22:45Z"
-            }
-          }
-        ],
-        "revision": 46,
-        "sortAt": "2026-12-04T21:22:45Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yczt5v/",
-      "date_published": "2026-12-04T21:22:45Z",
-      "external_url": "https://www.youtube.com/watch?v=NoGHgo3CoaU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/NoGHgo3CoaU/",
-      "image": "https://i.ytimg.com/vi/NoGHgo3CoaU/hqdefault.jpg",
-      "title": "California issues SUBPOENA to Nvidia over alleged chip diversion to China",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/NoGHgo3CoaU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Gt_IZoM9KuQ",
-        "dateBasis": "publication",
-        "itemId": "Gt_IZoM9KuQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Gt_IZoM9KuQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycydyy/",
-            "id": "reddit-videos-1ycydyy",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycydyy",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T20:23:17Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T20:23:17Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycydyy/",
-      "date_published": "2026-12-04T20:23:17Z",
-      "external_url": "https://www.youtube.com/watch?v=Gt_IZoM9KuQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/Gt_IZoM9KuQ/",
-      "image": "https://i.ytimg.com/vi/Gt_IZoM9KuQ/hqdefault.jpg",
-      "title": "Republicans In Your Bathroom",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/Gt_IZoM9KuQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:LtS8_IFBguI",
-        "dateBasis": "publication",
-        "itemId": "LtS8_IFBguI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=LtS8_IFBguI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycxvi6/",
-            "id": "reddit-videos-1ycxvi6",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycxvi6",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T20:02:17Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T20:02:17Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycxvi6/",
-      "date_published": "2026-12-04T20:02:17Z",
-      "external_url": "https://www.youtube.com/watch?v=LtS8_IFBguI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/LtS8_IFBguI/",
-      "image": "https://i.ytimg.com/vi/LtS8_IFBguI/hqdefault.jpg",
-      "title": "Why do people talk about video games?",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/LtS8_IFBguI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:fPf3HGaiI2E",
-        "dateBasis": "publication",
-        "itemId": "fPf3HGaiI2E",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=fPf3HGaiI2E"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycxv0y/",
-            "id": "reddit-videos-1ycxv0y",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycxv0y",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T20:01:44Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T20:01:44Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycxv0y/",
-      "date_published": "2026-12-04T20:01:44Z",
-      "external_url": "https://www.youtube.com/watch?v=fPf3HGaiI2E",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/fPf3HGaiI2E/",
-      "image": "https://i.ytimg.com/vi/fPf3HGaiI2E/hqdefault.jpg",
-      "title": "This is for Salacious… #funny #silly #dog",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/fPf3HGaiI2E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:RT47lsGRtSU",
-        "dateBasis": "publication",
-        "itemId": "RT47lsGRtSU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=RT47lsGRtSU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycxg5b/",
-            "id": "reddit-videos-1ycxg5b",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycxg5b",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T19:45:37Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T19:45:37Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycxg5b/",
-      "date_published": "2026-12-04T19:45:37Z",
-      "external_url": "https://www.youtube.com/watch?v=RT47lsGRtSU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/RT47lsGRtSU/",
-      "image": "https://i.ytimg.com/vi/RT47lsGRtSU/hqdefault.jpg",
-      "title": "Cat's are dicks",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/RT47lsGRtSU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:GuILUw0jxUs",
-        "dateBasis": "publication",
-        "itemId": "GuILUw0jxUs",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=GuILUw0jxUs"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycxc1l/",
-            "id": "reddit-videos-1ycxc1l",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycxc1l",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T19:40:47Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T19:40:47Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycxc1l/",
-      "date_published": "2026-12-04T19:40:47Z",
-      "external_url": "https://www.youtube.com/watch?v=GuILUw0jxUs",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/GuILUw0jxUs/",
-      "image": "https://i.ytimg.com/vi/GuILUw0jxUs/hqdefault.jpg",
-      "title": "BREAKING: Former Trump NSA advisor John Bolton sentenced to 6 MONTHS in prison",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/GuILUw0jxUs/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:FrFLQiKrBYY",
-        "dateBasis": "publication",
-        "itemId": "FrFLQiKrBYY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=FrFLQiKrBYY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycx6tx/",
-            "id": "reddit-videos-1ycx6tx",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycx6tx",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T19:34:50Z"
-            }
-          },
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycwh57/",
-            "id": "reddit-videos-1ycwh57",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycwh57",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T19:05:57Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T19:34:50Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycx6tx/\nhttps://www.reddit.com/r/videos/comments/1ycwh57/",
-      "date_published": "2026-12-04T19:34:50Z",
-      "external_url": "https://www.youtube.com/watch?v=FrFLQiKrBYY",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/FrFLQiKrBYY/",
-      "image": "https://i.ytimg.com/vi/FrFLQiKrBYY/hqdefault.jpg",
-      "title": "In 1996, Oleg Tverdovsky's mother was kidnapped in Ukraine for ransom while he played in the NHL. This documentary traces how the Russian mob targeted hockey players",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/FrFLQiKrBYY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:SiGN1tQ5oJA",
-        "dateBasis": "publication",
-        "itemId": "SiGN1tQ5oJA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=SiGN1tQ5oJA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycwtq0/",
-            "id": "reddit-videos-1ycwtq0",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycwtq0",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T19:20:09Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T19:20:09Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycwtq0/",
-      "date_published": "2026-12-04T19:20:09Z",
-      "external_url": "https://www.youtube.com/watch?v=SiGN1tQ5oJA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/SiGN1tQ5oJA/",
-      "image": "https://i.ytimg.com/vi/SiGN1tQ5oJA/hqdefault.jpg",
-      "title": "Chucky and Donnie go way back!",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/SiGN1tQ5oJA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Z0Ubfm9CkUo",
-        "dateBasis": "publication",
-        "itemId": "Z0Ubfm9CkUo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Z0Ubfm9CkUo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycvw0q/",
-            "id": "reddit-videos-1ycvw0q",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycvw0q",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T18:42:22Z"
-            }
-          },
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycptyx/",
-            "id": "reddit-videos-1ycptyx",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycptyx",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T14:41:59Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T18:42:22Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycvw0q/\nhttps://www.reddit.com/r/videos/comments/1ycptyx/",
-      "date_published": "2026-12-04T18:42:22Z",
-      "external_url": "https://www.youtube.com/watch?v=Z0Ubfm9CkUo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/Z0Ubfm9CkUo/",
-      "image": "https://i.ytimg.com/vi/Z0Ubfm9CkUo/hqdefault.jpg",
-      "title": "Jensen Huang is just the start - 5 illegal methods China used to obtain banned AI chips",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/Z0Ubfm9CkUo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:Gp9yQYHRDA0",
-        "dateBasis": "publication",
-        "itemId": "Gp9yQYHRDA0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=Gp9yQYHRDA0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycvfrb/",
-            "id": "reddit-videos-1ycvfrb",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycvfrb",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T18:24:25Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T18:24:25Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycvfrb/",
-      "date_published": "2026-12-04T18:24:25Z",
-      "external_url": "https://www.youtube.com/watch?v=Gp9yQYHRDA0",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/Gp9yQYHRDA0/",
-      "image": "https://i.ytimg.com/vi/Gp9yQYHRDA0/hqdefault.jpg",
-      "title": "President Trump on the renaming of John Wayne Airport: \"I always call it the John Wayne Airport. I've landed there many times. He was an amazing man, 50 years ago he made a statement that was not good. To take his name off is terrible. I'm looking into power of federal government over that airport.\"",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/Gp9yQYHRDA0/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:pGAd4EZQEZI",
-        "dateBasis": "publication",
-        "itemId": "pGAd4EZQEZI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=pGAd4EZQEZI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycugdr/",
-            "id": "reddit-videos-1ycugdr",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycugdr",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T17:45:29Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T17:45:29Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycugdr/",
-      "date_published": "2026-12-04T17:45:29Z",
-      "external_url": "https://www.youtube.com/watch?v=pGAd4EZQEZI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/pGAd4EZQEZI/",
-      "image": "https://i.ytimg.com/vi/pGAd4EZQEZI/hqdefault.jpg",
-      "title": "The Truth About Jensen Huang",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/pGAd4EZQEZI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:p5rWRIHIPGA",
-        "dateBasis": "publication",
-        "itemId": "p5rWRIHIPGA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=p5rWRIHIPGA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycu5fc/",
-            "id": "reddit-videos-1ycu5fc",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycu5fc",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T17:33:28Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T17:33:28Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycu5fc/",
-      "date_published": "2026-12-04T17:33:28Z",
-      "external_url": "https://www.youtube.com/watch?v=p5rWRIHIPGA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/p5rWRIHIPGA/",
-      "image": "https://i.ytimg.com/vi/p5rWRIHIPGA/hqdefault.jpg",
-      "title": "498 H-1Bs But ZERO Workers! Labor Department Inspector General Uncovers Suspected Visa Fraud",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/p5rWRIHIPGA/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:sjLK-uc_axg",
-        "dateBasis": "publication",
-        "itemId": "sjLK-uc_axg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=sjLK-uc_axg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yctrgf/",
-            "id": "reddit-videos-1yctrgf",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yctrgf",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T17:18:24Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T17:18:24Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yctrgf/",
-      "date_published": "2026-12-04T17:18:24Z",
-      "external_url": "https://www.youtube.com/watch?v=sjLK-uc_axg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/sjLK-uc_axg/",
-      "image": "https://i.ytimg.com/vi/sjLK-uc_axg/hqdefault.jpg",
-      "title": "Panic Carefully | Official Teaser Trailer",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/sjLK-uc_axg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:7Va9VEbMMLE",
-        "dateBasis": "publication",
-        "itemId": "7Va9VEbMMLE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=7Va9VEbMMLE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yctmes/",
-            "id": "reddit-videos-1yctmes",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yctmes",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T17:13:00Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T17:13:00Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yctmes/",
-      "date_published": "2026-12-04T17:13:00Z",
-      "external_url": "https://www.youtube.com/watch?v=7Va9VEbMMLE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/7Va9VEbMMLE/",
-      "image": "https://i.ytimg.com/vi/7Va9VEbMMLE/hqdefault.jpg",
-      "title": "Trump speaks about Epstein bill coming to his desk",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/7Va9VEbMMLE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:lFMJhniUW_g",
-        "dateBasis": "publication",
-        "itemId": "lFMJhniUW_g",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=lFMJhniUW_g"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yctiye/",
-            "id": "reddit-videos-1yctiye",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yctiye",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T17:09:19Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T17:09:19Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yctiye/",
-      "date_published": "2026-12-04T17:09:19Z",
-      "external_url": "https://www.youtube.com/watch?v=lFMJhniUW_g",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/lFMJhniUW_g/",
-      "image": "https://i.ytimg.com/vi/lFMJhniUW_g/hqdefault.jpg",
-      "title": "Jensen Huang had access to US nuclear secrets: Sources",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/lFMJhniUW_g/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:2ym6UljNKEE",
-        "dateBasis": "publication",
-        "itemId": "2ym6UljNKEE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=2ym6UljNKEE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycs7zg/",
-            "id": "reddit-videos-1ycs7zg",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycs7zg",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T16:17:57Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T16:17:57Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycs7zg/",
-      "date_published": "2026-12-04T16:17:57Z",
-      "external_url": "https://www.youtube.com/watch?v=2ym6UljNKEE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/2ym6UljNKEE/",
-      "image": "https://i.ytimg.com/vi/2ym6UljNKEE/hqdefault.jpg",
-      "title": "I felt horrible watching this",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/2ym6UljNKEE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:sJHYLCQsCwg",
-        "dateBasis": "publication",
-        "itemId": "sJHYLCQsCwg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=sJHYLCQsCwg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycs4i2/",
-            "id": "reddit-videos-1ycs4i2",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycs4i2",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T16:14:09Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T16:14:09Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycs4i2/",
-      "date_published": "2026-12-04T16:14:09Z",
-      "external_url": "https://www.youtube.com/watch?v=sJHYLCQsCwg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/sJHYLCQsCwg/",
-      "image": "https://i.ytimg.com/vi/sJHYLCQsCwg/hqdefault.jpg",
-      "title": "Wingsuit Flight | Long Range - Max Glide",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/sJHYLCQsCwg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:eqJ86wRFcQY",
-        "dateBasis": "publication",
-        "itemId": "eqJ86wRFcQY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=eqJ86wRFcQY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycs03u/",
-            "id": "reddit-videos-1ycs03u",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycs03u",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T16:09:20Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T16:09:20Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycs03u/",
-      "date_published": "2026-12-04T16:09:20Z",
-      "external_url": "https://www.youtube.com/watch?v=eqJ86wRFcQY",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/eqJ86wRFcQY/",
-      "image": "https://i.ytimg.com/vi/eqJ86wRFcQY/hqdefault.jpg",
-      "title": "LINO MARAVILHA NÓS GOSTAMOS DE VOCÊ",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/eqJ86wRFcQY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:jJk_wnlQljo",
-        "dateBasis": "publication",
-        "itemId": "jJk_wnlQljo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=jJk_wnlQljo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycrfkj/",
-            "id": "reddit-videos-1ycrfkj",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycrfkj",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T15:46:34Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T15:46:34Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycrfkj/",
-      "date_published": "2026-12-04T15:46:34Z",
-      "external_url": "https://www.youtube.com/watch?v=jJk_wnlQljo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/jJk_wnlQljo/",
-      "image": "https://i.ytimg.com/vi/jJk_wnlQljo/hqdefault.jpg",
-      "title": "The Afsluitdijk",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/jJk_wnlQljo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:upT0AaWog3U",
-        "dateBasis": "publication",
-        "itemId": "upT0AaWog3U",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=upT0AaWog3U"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycr5rf/",
-            "id": "reddit-videos-1ycr5rf",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycr5rf",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T15:35:40Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T15:35:40Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycr5rf/",
-      "date_published": "2026-12-04T15:35:40Z",
-      "external_url": "https://www.youtube.com/watch?v=upT0AaWog3U",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/upT0AaWog3U/",
-      "image": "https://i.ytimg.com/vi/upT0AaWog3U/hqdefault.jpg",
-      "title": "Crazy street",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/upT0AaWog3U/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:HBCrihCHedM",
-        "dateBasis": "publication",
-        "itemId": "HBCrihCHedM",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=HBCrihCHedM"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycqvq7/",
-            "id": "reddit-videos-1ycqvq7",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycqvq7",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T15:24:45Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T15:24:45Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycqvq7/",
-      "date_published": "2026-12-04T15:24:45Z",
-      "external_url": "https://www.youtube.com/watch?v=HBCrihCHedM",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/HBCrihCHedM/",
-      "image": "https://i.ytimg.com/vi/HBCrihCHedM/hqdefault.jpg",
-      "title": "Possibly the most clever 1 Hour of Stand Up ever -- \"Craig Simons is James Acaster\"   so many call backs and narrative intricacies",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/HBCrihCHedM/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:5E-yIjq2U-8",
-        "dateBasis": "publication",
-        "itemId": "5E-yIjq2U-8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=5E-yIjq2U-8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ycpaq2/",
-            "id": "reddit-videos-1ycpaq2",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1ycpaq2",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T14:19:25Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T14:19:25Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ycpaq2/",
-      "date_published": "2026-12-04T14:19:25Z",
-      "external_url": "https://www.youtube.com/watch?v=5E-yIjq2U-8",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/5E-yIjq2U-8/",
-      "image": "https://i.ytimg.com/vi/5E-yIjq2U-8/hqdefault.jpg",
-      "title": "NPR Tiny Desk Concert: Interpol",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/5E-yIjq2U-8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:2xupbb_ULxg",
-        "dateBasis": "publication",
-        "itemId": "2xupbb_ULxg",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=2xupbb_ULxg"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yco8lr/",
-            "id": "reddit-videos-1yco8lr",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yco8lr",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-04T13:32:49Z"
-            }
-          }
-        ],
-        "revision": 45,
-        "sortAt": "2026-12-04T13:32:49Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yco8lr/",
-      "date_published": "2026-12-04T13:32:49Z",
-      "external_url": "https://www.youtube.com/watch?v=2xupbb_ULxg",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/2xupbb_ULxg/",
-      "image": "https://i.ytimg.com/vi/2xupbb_ULxg/hqdefault.jpg",
-      "title": "Can We Trust an AI Proof of the Riemann Hypothesis? - Computerphile",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/2xupbb_ULxg/"
     }
   ],
   "title": "Reddit picks",

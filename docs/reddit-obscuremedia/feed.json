@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-obscuremedia",
     "publicationEpoch": "reddit-public-20261106-obscuremedia",
-    "revision": 66,
+    "revision": 67,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,555 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:JA3qUCt35W0",
+        "dateBasis": "publication",
+        "itemId": "JA3qUCt35W0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=JA3qUCt35W0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ymi8ct/",
+            "id": "reddit-obscuremedia-1ymi8ct",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ymi8ct",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:26:13Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ymi4ja/",
+            "id": "reddit-obscuremedia-1ymi4ja",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ymi4ja",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T19:21:42Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T19:26:13Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ymi8ct/\nhttps://www.reddit.com/r/obscuremedia/comments/1ymi4ja/",
+      "date_published": "2026-12-16T19:26:13Z",
+      "external_url": "https://www.youtube.com/watch?v=JA3qUCt35W0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/JA3qUCt35W0/",
+      "image": "https://i.ytimg.com/vi/JA3qUCt35W0/hqdefault.jpg",
+      "title": "Tooth and Claw: It's Christmas Time Again! - Pilot (1999) Apologies for the thumbnail, this was uploaded by the pilot's directors after being lost since its original airing.",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/JA3qUCt35W0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:TyhbHAWcKVs",
+        "dateBasis": "publication",
+        "itemId": "TyhbHAWcKVs",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=TyhbHAWcKVs"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ymh94s/",
+            "id": "reddit-obscuremedia-1ymh94s",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ymh94s",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T18:46:31Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T18:46:31Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ymh94s/",
+      "date_published": "2026-12-16T18:46:31Z",
+      "external_url": "https://www.youtube.com/watch?v=TyhbHAWcKVs",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/TyhbHAWcKVs/",
+      "image": "https://i.ytimg.com/vi/TyhbHAWcKVs/hqdefault.jpg",
+      "title": "MTV pre-launch promo tape (1981)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/TyhbHAWcKVs/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:QtTT7IdBeB8",
+        "dateBasis": "publication",
+        "itemId": "QtTT7IdBeB8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=QtTT7IdBeB8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ym9g8y/",
+            "id": "reddit-obscuremedia-1ym9g8y",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ym9g8y",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T13:20:23Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T13:20:23Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ym9g8y/",
+      "date_published": "2026-12-16T13:20:23Z",
+      "external_url": "https://www.youtube.com/watch?v=QtTT7IdBeB8",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/QtTT7IdBeB8/",
+      "image": "https://i.ytimg.com/vi/QtTT7IdBeB8/hqdefault.jpg",
+      "title": "XWF Wrestling live tour infomercial (2002) - paid programming for Jimmy Hart’s short-lived wrestling promotion",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/QtTT7IdBeB8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Kb1p09iv100",
+        "dateBasis": "publication",
+        "itemId": "Kb1p09iv100",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Kb1p09iv100"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ym0jkp/",
+            "id": "reddit-obscuremedia-1ym0jkp",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ym0jkp",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T04:21:57Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T04:21:57Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ym0jkp/",
+      "date_published": "2026-12-16T04:21:57Z",
+      "external_url": "https://www.youtube.com/watch?v=Kb1p09iv100",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/Kb1p09iv100/",
+      "image": "https://i.ytimg.com/vi/Kb1p09iv100/hqdefault.jpg",
+      "title": "Brazilian superstar Xuxa performing the English version of 'Abecedário da Xuxa' on her self-titled US kids TV show, with sign language assistance from Siren of \"American Gladiators\" (1993)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/Kb1p09iv100/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:BdlkRUlWYAM",
+        "dateBasis": "publication",
+        "itemId": "BdlkRUlWYAM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=BdlkRUlWYAM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylzwvq/",
+            "id": "reddit-obscuremedia-1ylzwvq",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylzwvq",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T03:49:09Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T03:49:09Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylzwvq/",
+      "date_published": "2026-12-16T03:49:09Z",
+      "external_url": "https://www.youtube.com/watch?v=BdlkRUlWYAM",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/BdlkRUlWYAM/",
+      "image": "https://i.ytimg.com/vi/BdlkRUlWYAM/hqdefault.jpg",
+      "title": "The Airzone Solution (1993) Low-budget near future sci-fi starring Sylvester McCoy, Peter Davison, Colin Baker, and Jon Pertwee. Sorry, no Tom Baker!",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/BdlkRUlWYAM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:mq0d4W9kLJc",
+        "dateBasis": "publication",
+        "itemId": "mq0d4W9kLJc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=mq0d4W9kLJc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylz3vl/",
+            "id": "reddit-obscuremedia-1ylz3vl",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylz3vl",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T03:07:30Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T03:07:30Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylz3vl/",
+      "date_published": "2026-12-16T03:07:30Z",
+      "external_url": "https://www.youtube.com/watch?v=mq0d4W9kLJc",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/mq0d4W9kLJc/",
+      "image": "https://i.ytimg.com/vi/mq0d4W9kLJc/hqdefault.jpg",
+      "title": "Sierra Vista Children's Center 25th Anniversary (1997)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/mq0d4W9kLJc/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:okf-jOpQYmw",
+        "dateBasis": "publication",
+        "itemId": "okf-jOpQYmw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=okf-jOpQYmw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylw4ww/",
+            "id": "reddit-obscuremedia-1ylw4ww",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylw4ww",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T00:39:01Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-16T00:39:01Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylw4ww/",
+      "date_published": "2026-12-16T00:39:01Z",
+      "external_url": "https://www.youtube.com/watch?v=okf-jOpQYmw",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/okf-jOpQYmw/",
+      "image": "https://i.ytimg.com/vi/okf-jOpQYmw/hqdefault.jpg",
+      "title": "Bacchus after shave tv commercial (1969)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/okf-jOpQYmw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:ijuSIUKzB24",
+        "dateBasis": "publication",
+        "itemId": "ijuSIUKzB24",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=ijuSIUKzB24"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylrz4x/",
+            "id": "reddit-obscuremedia-1ylrz4x",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylrz4x",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T21:32:42Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-15T21:32:42Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylrz4x/",
+      "date_published": "2026-12-15T21:32:42Z",
+      "external_url": "https://www.youtube.com/watch?v=ijuSIUKzB24",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/ijuSIUKzB24/",
+      "image": "https://i.ytimg.com/vi/ijuSIUKzB24/hqdefault.jpg",
+      "title": "Salyu (x Salyu)- 自分がいない (2013)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/ijuSIUKzB24/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:XSFCdVidQkQ",
+        "dateBasis": "publication",
+        "itemId": "XSFCdVidQkQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=XSFCdVidQkQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylrjbb/",
+            "id": "reddit-obscuremedia-1ylrjbb",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylrjbb",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T21:14:07Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-15T21:14:07Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylrjbb/",
+      "date_published": "2026-12-15T21:14:07Z",
+      "external_url": "https://www.youtube.com/watch?v=XSFCdVidQkQ",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/XSFCdVidQkQ/",
+      "image": "https://i.ytimg.com/vi/XSFCdVidQkQ/hqdefault.jpg",
+      "title": "Hank Haller at the Bavarian Festival (Delta International DI-7012-LPS) (1969)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/XSFCdVidQkQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:HSdaDLnxce0",
+        "dateBasis": "publication",
+        "itemId": "HSdaDLnxce0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=HSdaDLnxce0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylornw/",
+            "id": "reddit-obscuremedia-1ylornw",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylornw",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T19:19:04Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-15T19:19:04Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylornw/",
+      "date_published": "2026-12-15T19:19:04Z",
+      "external_url": "https://www.youtube.com/watch?v=HSdaDLnxce0",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/HSdaDLnxce0/",
+      "image": "https://i.ytimg.com/vi/HSdaDLnxce0/hqdefault.jpg",
+      "title": "Yan Ni - Attention to your Body (2000)s - Bizarre Chinese Gorillaz Knockoff",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/HSdaDLnxce0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:Rzaxs_QD5TU",
+        "dateBasis": "publication",
+        "itemId": "Rzaxs_QD5TU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=Rzaxs_QD5TU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylkw9r/",
+            "id": "reddit-obscuremedia-1ylkw9r",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylkw9r",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T16:45:44Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-15T16:45:44Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylkw9r/",
+      "date_published": "2026-12-15T16:45:44Z",
+      "external_url": "https://www.youtube.com/watch?v=Rzaxs_QD5TU",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/Rzaxs_QD5TU/",
+      "image": "https://i.ytimg.com/vi/Rzaxs_QD5TU/hqdefault.jpg",
+      "title": "The Carpenters: A Christmas Portrait (1978) Complete TV Special",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/Rzaxs_QD5TU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:3ba1OiYrIuU",
+        "dateBasis": "publication",
+        "itemId": "3ba1OiYrIuU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=3ba1OiYrIuU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylksaa/",
+            "id": "reddit-obscuremedia-1ylksaa",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylksaa",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T16:41:14Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-15T16:41:14Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylksaa/",
+      "date_published": "2026-12-15T16:41:14Z",
+      "external_url": "https://www.youtube.com/watch?v=3ba1OiYrIuU",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/3ba1OiYrIuU/",
+      "image": "https://i.ytimg.com/vi/3ba1OiYrIuU/hqdefault.jpg",
+      "title": "Sonny & Cher Comedy Hour Christmas Episode (1971) - Steve Martin, Glenn Ford, Teri Garr, Carroll Burnett",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/3ba1OiYrIuU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:4n8o2yZmdOE",
+        "dateBasis": "publication",
+        "itemId": "4n8o2yZmdOE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=4n8o2yZmdOE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1ylkqrs/",
+            "id": "reddit-obscuremedia-1ylkqrs",
+            "kind": "community",
+            "publisher": {
+              "name": "r/obscuremedia",
+              "url": "https://www.reddit.com/r/obscuremedia/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
+            "upstreamItemId": "1ylkqrs",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T16:39:34Z"
+            }
+          }
+        ],
+        "revision": 67,
+        "sortAt": "2026-12-15T16:39:34Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1ylkqrs/",
+      "date_published": "2026-12-15T16:39:34Z",
+      "external_url": "https://www.youtube.com/watch?v=4n8o2yZmdOE",
+      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/4n8o2yZmdOE/",
+      "image": "https://i.ytimg.com/vi/4n8o2yZmdOE/hqdefault.jpg",
+      "title": "Andy Williams Christmas Show (1971)",
+      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/4n8o2yZmdOE/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:CKf7bpnJ_mE",
@@ -20602,539 +21151,6 @@
       "image": "https://i.ytimg.com/vi/jXua5ZH7-Dg/hqdefault.jpg",
       "title": "Early screen test for Shari Lewis with Lambchop (1958)",
       "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/jXua5ZH7-Dg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:W6NasFxMyOE",
-        "dateBasis": "publication",
-        "itemId": "W6NasFxMyOE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=W6NasFxMyOE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wm1mce/",
-            "id": "reddit-obscuremedia-1wm1mce",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wm1mce",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-21T03:35:15Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-21T03:35:15Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wm1mce/",
-      "date_published": "2026-09-21T03:35:15Z",
-      "external_url": "https://www.youtube.com/watch?v=W6NasFxMyOE",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/W6NasFxMyOE/",
-      "image": "https://i.ytimg.com/vi/W6NasFxMyOE/hqdefault.jpg",
-      "title": "Sweet Temptation (1996) CBS World Premiere Movie Opening l Jenny Lewis, Rob Estes, Beverly D'Angelo",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/W6NasFxMyOE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:vM2GGGcxD9E",
-        "dateBasis": "publication",
-        "itemId": "vM2GGGcxD9E",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=vM2GGGcxD9E"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wm0jea/",
-            "id": "reddit-obscuremedia-1wm0jea",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wm0jea",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-21T02:42:17Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-21T02:42:17Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wm0jea/",
-      "date_published": "2026-09-21T02:42:17Z",
-      "external_url": "https://www.youtube.com/watch?v=vM2GGGcxD9E",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/vM2GGGcxD9E/",
-      "image": "https://i.ytimg.com/vi/vM2GGGcxD9E/hqdefault.jpg",
-      "title": "Mike Love and Terry Melcher - Kokomo (1993, Caribbean Tourism Advertisement)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/vM2GGGcxD9E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:-gtLLD-ZbpI",
-        "dateBasis": "publication",
-        "itemId": "-gtLLD-ZbpI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=-gtLLD-ZbpI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wly1b4/",
-            "id": "reddit-obscuremedia-1wly1b4",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wly1b4",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-21T00:44:05Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-21T00:44:05Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wly1b4/",
-      "date_published": "2026-09-21T00:44:05Z",
-      "external_url": "https://www.youtube.com/watch?v=-gtLLD-ZbpI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/-gtLLD-ZbpI/",
-      "image": "https://i.ytimg.com/vi/-gtLLD-ZbpI/hqdefault.jpg",
-      "title": "You Can't Do That On Television S1 E1 (Jan 2, 1982)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/-gtLLD-ZbpI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:d9N1EX_4slw",
-        "dateBasis": "publication",
-        "itemId": "d9N1EX_4slw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=d9N1EX_4slw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wlvpfi/",
-            "id": "reddit-obscuremedia-1wlvpfi",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wlvpfi",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T23:01:12Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T23:01:12Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wlvpfi/",
-      "date_published": "2026-09-20T23:01:12Z",
-      "external_url": "https://www.youtube.com/watch?v=d9N1EX_4slw",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/d9N1EX_4slw/",
-      "image": "https://i.ytimg.com/vi/d9N1EX_4slw/hqdefault.jpg",
-      "title": "Pipkins - Hartley Hare teaches you how to be.. naughty with a glove puppet. (1976)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/d9N1EX_4slw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:cEIfqa85osk",
-        "dateBasis": "publication",
-        "itemId": "cEIfqa85osk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=cEIfqa85osk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wltrq7/",
-            "id": "reddit-obscuremedia-1wltrq7",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wltrq7",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T21:39:22Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T21:39:22Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wltrq7/",
-      "date_published": "2026-09-20T21:39:22Z",
-      "external_url": "https://www.youtube.com/watch?v=cEIfqa85osk",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/cEIfqa85osk/",
-      "image": "https://i.ytimg.com/vi/cEIfqa85osk/hqdefault.jpg",
-      "title": "The Making of Blood Circus (1985) From the huckster who brought you Santo Gold",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/cEIfqa85osk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:bTPC4W1VkeU",
-        "dateBasis": "publication",
-        "itemId": "bTPC4W1VkeU",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=bTPC4W1VkeU"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wlomiz/",
-            "id": "reddit-obscuremedia-1wlomiz",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wlomiz",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T18:24:10Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T18:24:10Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wlomiz/",
-      "date_published": "2026-09-20T18:24:10Z",
-      "external_url": "https://www.youtube.com/watch?v=bTPC4W1VkeU",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/bTPC4W1VkeU/",
-      "image": "https://i.ytimg.com/vi/bTPC4W1VkeU/hqdefault.jpg",
-      "title": "(2001) commercial for a planned outdoor dance series at the World Trade Center, taking place from September 10th to the 16th.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/bTPC4W1VkeU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:s1cu2IdwsHs",
-        "dateBasis": "publication",
-        "itemId": "s1cu2IdwsHs",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=s1cu2IdwsHs"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wl5zfh/",
-            "id": "reddit-obscuremedia-1wl5zfh",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wl5zfh",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T03:32:32Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T03:32:32Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wl5zfh/",
-      "date_published": "2026-09-20T03:32:32Z",
-      "external_url": "https://www.youtube.com/watch?v=s1cu2IdwsHs",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/s1cu2IdwsHs/",
-      "image": "https://i.ytimg.com/vi/s1cu2IdwsHs/hqdefault.jpg",
-      "title": "''The Lurch'' Shindig 65 - (1965)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/s1cu2IdwsHs/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:5S0ePlwsQO4",
-        "dateBasis": "publication",
-        "itemId": "5S0ePlwsQO4",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=5S0ePlwsQO4"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wl5p53/",
-            "id": "reddit-obscuremedia-1wl5p53",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wl5p53",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T03:17:43Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T03:17:43Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wl5p53/",
-      "date_published": "2026-09-20T03:17:43Z",
-      "external_url": "https://www.youtube.com/watch?v=5S0ePlwsQO4",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/5S0ePlwsQO4/",
-      "image": "https://i.ytimg.com/vi/5S0ePlwsQO4/hqdefault.jpg",
-      "title": "Living and Working in Space: The Countdown Has Begun (1993)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/5S0ePlwsQO4/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:iPiPiT02hhM",
-        "dateBasis": "publication",
-        "itemId": "iPiPiT02hhM",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=iPiPiT02hhM"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wl2ea0/",
-            "id": "reddit-obscuremedia-1wl2ea0",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wl2ea0",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T00:35:39Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T00:35:39Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wl2ea0/",
-      "date_published": "2026-09-20T00:35:39Z",
-      "external_url": "https://www.youtube.com/watch?v=iPiPiT02hhM",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/iPiPiT02hhM/",
-      "image": "https://i.ytimg.com/vi/iPiPiT02hhM/hqdefault.jpg",
-      "title": "Molson Export commercial (2001)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/iPiPiT02hhM/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:gLDzYeghsyo",
-        "dateBasis": "publication",
-        "itemId": "gLDzYeghsyo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=gLDzYeghsyo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wl1u2n/",
-            "id": "reddit-obscuremedia-1wl1u2n",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wl1u2n",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-20T00:09:08Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-20T00:09:08Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wl1u2n/",
-      "date_published": "2026-09-20T00:09:08Z",
-      "external_url": "https://www.youtube.com/watch?v=gLDzYeghsyo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/gLDzYeghsyo/",
-      "image": "https://i.ytimg.com/vi/gLDzYeghsyo/hqdefault.jpg",
-      "title": "Big shorts mouse pilot by former spumco animator Gabe Swarr (2003)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/gLDzYeghsyo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:KqH6nRrtm28",
-        "dateBasis": "publication",
-        "itemId": "KqH6nRrtm28",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=KqH6nRrtm28"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wkxtkn/",
-            "id": "reddit-obscuremedia-1wkxtkn",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wkxtkn",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-19T21:14:12Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-19T21:14:12Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wkxtkn/",
-      "date_published": "2026-09-19T21:14:12Z",
-      "external_url": "https://www.youtube.com/watch?v=KqH6nRrtm28",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/KqH6nRrtm28/",
-      "image": "https://i.ytimg.com/vi/KqH6nRrtm28/hqdefault.jpg",
-      "title": "Anti Smoking PSA feat. Rob McElhenney (1999)",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/KqH6nRrtm28/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:ouwptzyfIe4",
-        "dateBasis": "publication",
-        "itemId": "ouwptzyfIe4",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=ouwptzyfIe4"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wkwrww/",
-            "id": "reddit-obscuremedia-1wkwrww",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wkwrww",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-19T20:31:40Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-19T20:31:40Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wkwrww/",
-      "date_published": "2026-09-19T20:31:40Z",
-      "external_url": "https://www.youtube.com/watch?v=ouwptzyfIe4",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/ouwptzyfIe4/",
-      "image": "https://i.ytimg.com/vi/ouwptzyfIe4/hqdefault.jpg",
-      "title": "The Nivens (Norwich) - Shake it from the Top (1989) Directed by Vince Rodgers",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/ouwptzyfIe4/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:P0EWKZkgRwc",
-        "dateBasis": "publication",
-        "itemId": "P0EWKZkgRwc",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=P0EWKZkgRwc"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/obscuremedia/comments/1wkwg9m/",
-            "id": "reddit-obscuremedia-1wkwg9m",
-            "kind": "community",
-            "publisher": {
-              "name": "r/obscuremedia",
-              "url": "https://www.reddit.com/r/obscuremedia/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/obscuremedia/",
-            "upstreamItemId": "1wkwg9m",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-19T20:18:38Z"
-            }
-          }
-        ],
-        "revision": 3,
-        "sortAt": "2026-09-19T20:18:38Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/obscuremedia/comments/1wkwg9m/",
-      "date_published": "2026-09-19T20:18:38Z",
-      "external_url": "https://www.youtube.com/watch?v=P0EWKZkgRwc",
-      "id": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/P0EWKZkgRwc/",
-      "image": "https://i.ytimg.com/vi/P0EWKZkgRwc/hqdefault.jpg",
-      "title": "The Nivens (Northumberland) - I Love Me (1990) From the BBC North program \"Out of our Heads\"",
-      "url": "https://algoplay.com/retoob-feeds/reddit-obscuremedia/items/P0EWKZkgRwc/"
     }
   ],
   "title": "Obscure finds",
