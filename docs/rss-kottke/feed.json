@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 100,
+    "itemCount": 103,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 33,
+    "revision": 34,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,132 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:WbM7GP7QoEM",
+        "dateBasis": "publication",
+        "itemId": "WbM7GP7QoEM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=WbM7GP7QoEM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/rogue-waves-are-real-and-theyre-spectacular",
+            "id": "rss-391050a2640b459fdf3a066e322b57ee",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-15:50176",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T23:30:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-15T23:30:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/rogue-waves-are-real-and-theyre-spectacular. Not a verified endorsement.",
+      "date_published": "2026-12-15T23:30:00Z",
+      "external_url": "https://www.youtube.com/watch?v=WbM7GP7QoEM",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/WbM7GP7QoEM/",
+      "image": "https://i.ytimg.com/vi/WbM7GP7QoEM/hqdefault.jpg",
+      "title": "Rogue Waves Are Real and They’re Spectacular",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/WbM7GP7QoEM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:YLASvQ2c4E0",
+        "dateBasis": "publication",
+        "itemId": "YLASvQ2c4E0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=YLASvQ2c4E0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/lost-footage-from-star-wars-the-empire-strikes-back",
+            "id": "rss-47c825d97fa9dd2507c34971a208cd46",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-15:50172",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T20:58:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-15T20:58:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/lost-footage-from-star-wars-the-empire-strikes-back. Not a verified endorsement.",
+      "date_published": "2026-12-15T20:58:00Z",
+      "external_url": "https://www.youtube.com/watch?v=YLASvQ2c4E0",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/YLASvQ2c4E0/",
+      "image": "https://i.ytimg.com/vi/YLASvQ2c4E0/hqdefault.jpg",
+      "title": "Lost Footage From Star Wars: The Empire Strikes Back",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/YLASvQ2c4E0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:3rvzNEnZ5mc",
+        "dateBasis": "publication",
+        "itemId": "3rvzNEnZ5mc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=3rvzNEnZ5mc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050169-medieval-art-class",
+            "id": "rss-2bde77fe8e63c1136069afbce6362150",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-15:50169",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T19:11:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-15T19:11:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050169-medieval-art-class. Not a verified endorsement.",
+      "date_published": "2026-12-15T19:11:00Z",
+      "external_url": "https://www.youtube.com/watch?v=3rvzNEnZ5mc",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/3rvzNEnZ5mc/",
+      "image": "https://i.ytimg.com/vi/3rvzNEnZ5mc/hqdefault.jpg",
+      "title": "SNL: Medieval Art Class. All the paintings they presented...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/3rvzNEnZ5mc/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:xzusELQ8lJU",
