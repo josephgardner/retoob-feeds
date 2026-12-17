@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 61,
+    "revision": 62,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:EEVQJWduQr8",
+        "dateBasis": "publication",
+        "itemId": "EEVQJWduQr8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=EEVQJWduQr8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yn2uu3/",
+            "id": "reddit-documentaries-1yn2uu3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yn2uu3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-17T13:37:18Z"
+            }
+          }
+        ],
+        "revision": 62,
+        "sortAt": "2026-12-17T13:37:18Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yn2uu3/",
+      "date_published": "2026-12-17T13:37:18Z",
+      "external_url": "https://www.youtube.com/watch?v=EEVQJWduQr8",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/EEVQJWduQr8/",
+      "image": "https://i.ytimg.com/vi/EEVQJWduQr8/hqdefault.jpg",
+      "title": "Sanae Takaichi: Three Teachers Made Japan's First Woman Prime Minister (2026) - How a US congresswoman, Margaret Thatcher and Shinzo Abe shaped her (CC) [00:25:39]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/EEVQJWduQr8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:J7LC5d0QRJk",
+        "dateBasis": "publication",
+        "itemId": "J7LC5d0QRJk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=J7LC5d0QRJk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1ymx36v/",
+            "id": "reddit-documentaries-1ymx36v",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1ymx36v",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-17T07:43:29Z"
+            }
+          }
+        ],
+        "revision": 62,
+        "sortAt": "2026-12-17T07:43:29Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1ymx36v/",
+      "date_published": "2026-12-17T07:43:29Z",
+      "external_url": "https://www.youtube.com/watch?v=J7LC5d0QRJk",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/J7LC5d0QRJk/",
+      "image": "https://i.ytimg.com/vi/J7LC5d0QRJk/hqdefault.jpg",
+      "title": "History Retold",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/J7LC5d0QRJk/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:eHuRMCEujcU",
@@ -21789,88 +21871,6 @@
       "image": "https://i.ytimg.com/vi/OZ2hZE6P37E/hqdefault.jpg",
       "title": "Breaking Ranks: Inside Israel’s War (2025) – Israeli soldiers speak about their experiences and the treatment of civilians in Gaza [01:09:54]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/OZ2hZE6P37E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:dK6vnPToC_E",
-        "dateBasis": "publication",
-        "itemId": "dK6vnPToC_E",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=dK6vnPToC_E"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wruj1t/",
-            "id": "reddit-documentaries-1wruj1t",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wruj1t",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-27T20:21:03Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-27T20:21:03Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wruj1t/",
-      "date_published": "2026-09-27T20:21:03Z",
-      "external_url": "https://www.youtube.com/watch?v=dK6vnPToC_E",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/dK6vnPToC_E/",
-      "image": "https://i.ytimg.com/vi/dK6vnPToC_E/hqdefault.jpg",
-      "title": "Africa Earth’s Wild Home (2026) [Trailer] [0:01:27]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/dK6vnPToC_E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:wQU5vU5ENwo",
-        "dateBasis": "publication",
-        "itemId": "wQU5vU5ENwo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=wQU5vU5ENwo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1wrtbip/",
-            "id": "reddit-documentaries-1wrtbip",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1wrtbip",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-09-27T19:33:26Z"
-            }
-          }
-        ],
-        "revision": 5,
-        "sortAt": "2026-09-27T19:33:26Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1wrtbip/",
-      "date_published": "2026-09-27T19:33:26Z",
-      "external_url": "https://www.youtube.com/watch?v=wQU5vU5ENwo",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wQU5vU5ENwo/",
-      "image": "https://i.ytimg.com/vi/wQU5vU5ENwo/hqdefault.jpg",
-      "title": "the iron giant documentary of brad bird backstory",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/wQU5vU5ENwo/"
     }
   ],
   "title": "Documentaries",

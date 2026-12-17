@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-musicvideos",
     "publicationEpoch": "reddit-public-20261106-musicvideos",
-    "revision": 61,
+    "revision": 62,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,88 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:hPC2Fp7IT7o",
+        "dateBasis": "publication",
+        "itemId": "hPC2Fp7IT7o",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=hPC2Fp7IT7o"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1ymz0mq/",
+            "id": "reddit-musicvideos-1ymz0mq",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1ymz0mq",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-17T09:54:17Z"
+            }
+          }
+        ],
+        "revision": 62,
+        "sortAt": "2026-12-17T09:54:17Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1ymz0mq/",
+      "date_published": "2026-12-17T09:54:17Z",
+      "external_url": "https://www.youtube.com/watch?v=hPC2Fp7IT7o",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/hPC2Fp7IT7o/",
+      "image": "https://i.ytimg.com/vi/hPC2Fp7IT7o/hqdefault.jpg",
+      "title": "Seether ft. Amy Lee - Broken [rock] [2004]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/hPC2Fp7IT7o/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:XjVNlG5cZyQ",
+        "dateBasis": "publication",
+        "itemId": "XjVNlG5cZyQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=XjVNlG5cZyQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1ymynb3/",
+            "id": "reddit-musicvideos-1ymynb3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1ymynb3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-17T09:29:04Z"
+            }
+          }
+        ],
+        "revision": 62,
+        "sortAt": "2026-12-17T09:29:04Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1ymynb3/",
+      "date_published": "2026-12-17T09:29:04Z",
+      "external_url": "https://www.youtube.com/watch?v=XjVNlG5cZyQ",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/XjVNlG5cZyQ/",
+      "image": "https://i.ytimg.com/vi/XjVNlG5cZyQ/hqdefault.jpg",
+      "title": "Pink - raise your glass [pop rock] [2010]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/XjVNlG5cZyQ/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:cF7jM9u_nsw",
@@ -20728,88 +20810,6 @@
       "image": "https://i.ytimg.com/vi/zXF0B2hblUw/hqdefault.jpg",
       "title": "Mirami - The One [Pop]",
       "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/zXF0B2hblUw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:yP6obpCwnDQ",
-        "dateBasis": "publication",
-        "itemId": "yP6obpCwnDQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=yP6obpCwnDQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xwb1xd/",
-            "id": "reddit-musicvideos-1xwb1xd",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xwb1xd",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-14T19:29:38Z"
-            }
-          }
-        ],
-        "revision": 15,
-        "sortAt": "2026-11-14T19:29:38Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xwb1xd/",
-      "date_published": "2026-11-14T19:29:38Z",
-      "external_url": "https://www.youtube.com/watch?v=yP6obpCwnDQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/yP6obpCwnDQ/",
-      "image": "https://i.ytimg.com/vi/yP6obpCwnDQ/hqdefault.jpg",
-      "title": "Aklias - Eye For An Eye [Metal]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/yP6obpCwnDQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:qZZQczKAKzI",
-        "dateBasis": "publication",
-        "itemId": "qZZQczKAKzI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=qZZQczKAKzI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1xw8a2q/",
-            "id": "reddit-musicvideos-1xw8a2q",
-            "kind": "community",
-            "publisher": {
-              "name": "r/musicvideos",
-              "url": "https://www.reddit.com/r/musicvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
-            "upstreamItemId": "1xw8a2q",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-14T17:37:52Z"
-            }
-          }
-        ],
-        "revision": 14,
-        "sortAt": "2026-11-14T17:37:52Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1xw8a2q/",
-      "date_published": "2026-11-14T17:37:52Z",
-      "external_url": "https://www.youtube.com/watch?v=qZZQczKAKzI",
-      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/qZZQczKAKzI/",
-      "image": "https://i.ytimg.com/vi/qZZQczKAKzI/hqdefault.jpg",
-      "title": "Pegg - The Hollow Age [Indie Folk]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/qZZQczKAKzI/"
     }
   ],
   "title": "Music videos",

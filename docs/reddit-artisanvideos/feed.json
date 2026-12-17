@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-artisanvideos",
     "publicationEpoch": "reddit-public-20261106-artisanvideos",
-    "revision": 22,
+    "revision": 23,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:0OVXzX7E0X4",
+        "dateBasis": "publication",
+        "itemId": "0OVXzX7E0X4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=0OVXzX7E0X4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1yjvwb3/",
+            "id": "reddit-artisanvideos-1yjvwb3",
+            "kind": "community",
+            "publisher": {
+              "name": "r/artisanvideos",
+              "url": "https://www.reddit.com/r/artisanvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
+            "upstreamItemId": "1yjvwb3",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-13T14:14:38Z"
+            }
+          }
+        ],
+        "revision": 23,
+        "sortAt": "2026-12-13T14:14:38Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1yjvwb3/",
+      "date_published": "2026-12-13T14:14:38Z",
+      "external_url": "https://www.youtube.com/watch?v=0OVXzX7E0X4",
+      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/0OVXzX7E0X4/",
+      "image": "https://i.ytimg.com/vi/0OVXzX7E0X4/hqdefault.jpg",
+      "title": "An $84,000 custom forged Damascus sword that took 210 days to create. [49:10]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/0OVXzX7E0X4/"
+    },
     {
       "_retoob": {
         "contentKey": "reddit:5s3rbs6okd6i1",
@@ -21747,47 +21788,6 @@
       "image": "https://i.ytimg.com/vi/Zw2KupTiGAI/hqdefault.jpg",
       "title": "I Discovered the PERFECT Brain Fry with Luchi!",
       "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/Zw2KupTiGAI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:R8fQuDg1KYA",
-        "dateBasis": "publication",
-        "itemId": "R8fQuDg1KYA",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=R8fQuDg1KYA"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/artisanvideos/comments/1h5spsg/",
-            "id": "reddit-artisanvideos-1h5spsg",
-            "kind": "community",
-            "publisher": {
-              "name": "r/artisanvideos",
-              "url": "https://www.reddit.com/r/artisanvideos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/artisanvideos/",
-            "upstreamItemId": "1h5spsg",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2024-12-03T17:23:40Z"
-            }
-          }
-        ],
-        "revision": 6,
-        "sortAt": "2024-12-03T17:23:40Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/artisanvideos/comments/1h5spsg/",
-      "date_published": "2024-12-03T17:23:40Z",
-      "external_url": "https://www.youtube.com/watch?v=R8fQuDg1KYA",
-      "id": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/R8fQuDg1KYA/",
-      "image": "https://i.ytimg.com/vi/R8fQuDg1KYA/hqdefault.jpg",
-      "title": "A glass muller being hand made, and used for making paint",
-      "url": "https://algoplay.com/retoob-feeds/reddit-artisanvideos/items/R8fQuDg1KYA/"
     }
   ],
   "title": "Craft & making",
