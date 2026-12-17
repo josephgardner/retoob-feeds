@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 103,
+    "itemCount": 104,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 34,
+    "revision": 35,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:aV5Djos7hYg",
+        "dateBasis": "publication",
+        "itemId": "aV5Djos7hYg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=aV5Djos7hYg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050179-goldfinger",
+            "id": "rss-03e86c5ad4c164c7d51c632a83308bd1",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-16:50179",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-16T22:00:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-16T22:00:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050179-goldfinger. Not a verified endorsement.",
+      "date_published": "2026-12-16T22:00:00Z",
+      "external_url": "https://www.youtube.com/watch?v=aV5Djos7hYg",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/aV5Djos7hYg/",
+      "image": "https://i.ytimg.com/vi/aV5Djos7hYg/hqdefault.jpg",
+      "title": "What an interesting interface: Goldfinger is a matrix...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/aV5Djos7hYg/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:WbM7GP7QoEM",
