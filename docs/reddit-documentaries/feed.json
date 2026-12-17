@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-documentaries",
     "publicationEpoch": "reddit-public-20261106-documentaries",
-    "revision": 62,
+    "revision": 63,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,79 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-documentaries/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:vm_m-93yK7w",
+        "dateBasis": "publication",
+        "itemId": "vm_m-93yK7w",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=vm_m-93yK7w"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1yn58fy/",
+            "id": "reddit-documentaries-1yn58fy",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1yn58fy",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-17T15:22:56Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y7r4ru/",
+            "id": "reddit-documentaries-1y7r4ru",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1y7r4ru",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-28T17:13:19Z"
+            }
+          },
+          {
+            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y0enji/",
+            "id": "reddit-documentaries-1y0enji",
+            "kind": "community",
+            "publisher": {
+              "name": "r/documentaries",
+              "url": "https://www.reddit.com/r/documentaries/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/documentaries/",
+            "upstreamItemId": "1y0enji",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-11-19T17:04:11Z"
+            }
+          }
+        ],
+        "revision": 63,
+        "sortAt": "2026-12-17T15:22:56Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1yn58fy/\nhttps://www.reddit.com/r/documentaries/comments/1y7r4ru/\nhttps://www.reddit.com/r/documentaries/comments/1y0enji/",
+      "date_published": "2026-12-17T15:22:56Z",
+      "external_url": "https://www.youtube.com/watch?v=vm_m-93yK7w",
+      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vm_m-93yK7w/",
+      "image": "https://i.ytimg.com/vi/vm_m-93yK7w/hqdefault.jpg",
+      "title": "A Derailment (2026) East Palestine train explosion Oscar’s shortlist doc [00:26:09]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vm_m-93yK7w/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:EEVQJWduQr8",
@@ -5823,63 +5896,6 @@
       "image": "https://i.ytimg.com/vi/TDwbqZbNhE8/hqdefault.jpg",
       "title": "Joshua Tree National Park: Pioneer & Desert History Documentary (2009) [00:45:09] - After living in the high desert for over 60 years, I finally remastered my former #1 Visitor Center best-seller and NPS ranger training film for online streaming [Trailer]",
       "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/TDwbqZbNhE8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:vm_m-93yK7w",
-        "dateBasis": "publication",
-        "itemId": "vm_m-93yK7w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=vm_m-93yK7w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y7r4ru/",
-            "id": "reddit-documentaries-1y7r4ru",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1y7r4ru",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-28T17:13:19Z"
-            }
-          },
-          {
-            "discussionUrl": "https://www.reddit.com/r/documentaries/comments/1y0enji/",
-            "id": "reddit-documentaries-1y0enji",
-            "kind": "community",
-            "publisher": {
-              "name": "r/documentaries",
-              "url": "https://www.reddit.com/r/documentaries/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/documentaries/",
-            "upstreamItemId": "1y0enji",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-19T17:04:11Z"
-            }
-          }
-        ],
-        "revision": 44,
-        "sortAt": "2026-11-28T17:13:19Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/documentaries/comments/1y7r4ru/\nhttps://www.reddit.com/r/documentaries/comments/1y0enji/",
-      "date_published": "2026-11-28T17:13:19Z",
-      "external_url": "https://www.youtube.com/watch?v=vm_m-93yK7w",
-      "id": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vm_m-93yK7w/",
-      "image": "https://i.ytimg.com/vi/vm_m-93yK7w/hqdefault.jpg",
-      "title": "A Derailment (2026) - a train derailment and subsequent \"controlled explosion\" rocks a small Ohio town [00:26:00]",
-      "url": "https://algoplay.com/retoob-feeds/reddit-documentaries/items/vm_m-93yK7w/"
     },
     {
       "_retoob": {

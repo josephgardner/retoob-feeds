@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-lectures",
     "publicationEpoch": "reddit-public-20261106-lectures",
-    "revision": 11,
+    "revision": 12,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,47 @@
   "feed_url": "https://algoplay.com/retoob-feeds/reddit-lectures/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/reddit-lectures/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:pXJOdzMQy48",
+        "dateBasis": "publication",
+        "itemId": "pXJOdzMQy48",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=pXJOdzMQy48"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/lectures/comments/1yn97ne/",
+            "id": "reddit-lectures-1yn97ne",
+            "kind": "community",
+            "publisher": {
+              "name": "r/lectures",
+              "url": "https://www.reddit.com/r/lectures/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/lectures/",
+            "upstreamItemId": "1yn97ne",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-17T18:04:07Z"
+            }
+          }
+        ],
+        "revision": 12,
+        "sortAt": "2026-12-17T18:04:07Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/lectures/comments/1yn97ne/",
+      "date_published": "2026-12-17T18:04:07Z",
+      "external_url": "https://www.youtube.com/watch?v=pXJOdzMQy48",
+      "id": "https://algoplay.com/retoob-feeds/reddit-lectures/items/pXJOdzMQy48/",
+      "image": "https://i.ytimg.com/vi/pXJOdzMQy48/hqdefault.jpg",
+      "title": "From Vision to Intervention: AI and Engineering in Animal Health (2026) [26 min]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/pXJOdzMQy48/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:BZ7CKIXbkb4",
@@ -20865,47 +20906,6 @@
       "image": "https://i.ytimg.com/vi/-u3Cv8VEjig/hqdefault.jpg",
       "title": "เทคโนโลยีการก่อสร้างถนนแอสฟัลต์สมัยใหม่ที่น่าตื่นตาตื่นใจ, เครื่องปูถนนท...",
       "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/-u3Cv8VEjig/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:eMQmhwBikw0",
-        "dateBasis": "publication",
-        "itemId": "eMQmhwBikw0",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=eMQmhwBikw0"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/lectures/comments/prpobw/",
-            "id": "reddit-lectures-prpobw",
-            "kind": "community",
-            "publisher": {
-              "name": "r/lectures",
-              "url": "https://www.reddit.com/r/lectures/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/lectures/",
-            "upstreamItemId": "prpobw",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2021-09-20T07:12:05Z"
-            }
-          }
-        ],
-        "revision": 7,
-        "sortAt": "2021-09-20T07:12:05Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/lectures/comments/prpobw/",
-      "date_published": "2021-09-20T07:12:05Z",
-      "external_url": "https://www.youtube.com/watch?v=eMQmhwBikw0",
-      "id": "https://algoplay.com/retoob-feeds/reddit-lectures/items/eMQmhwBikw0/",
-      "image": "https://i.ytimg.com/vi/eMQmhwBikw0/hqdefault.jpg",
-      "title": "Deadliest Roads | Brazil: Stronger Together | Free Documentary",
-      "url": "https://algoplay.com/retoob-feeds/reddit-lectures/items/eMQmhwBikw0/"
     }
   ],
   "title": "Talks & lectures",
