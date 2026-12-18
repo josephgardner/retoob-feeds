@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 499,
+    "itemCount": 500,
     "listId": "reddit-musicvideos",
     "publicationEpoch": "reddit-public-20261106-musicvideos",
-    "revision": 64,
+    "revision": 65,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -20769,6 +20769,47 @@
       "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-zyq6emvkwp1i1/",
       "title": "Alice in chains - Down in a hole[Grunge] my current mood",
       "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/reddit-zyq6emvkwp1i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:d5MQR_eb7nA",
+        "dateBasis": "publication",
+        "itemId": "d5MQR_eb7nA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=d5MQR_eb7nA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/musicvideos/comments/1wgsjgt/",
+            "id": "reddit-musicvideos-1wgsjgt",
+            "kind": "community",
+            "publisher": {
+              "name": "r/musicvideos",
+              "url": "https://www.reddit.com/r/musicvideos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/musicvideos/",
+            "upstreamItemId": "1wgsjgt",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-09-15T06:33:28Z"
+            }
+          }
+        ],
+        "revision": 65,
+        "sortAt": "2026-09-15T06:33:28Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/musicvideos/comments/1wgsjgt/",
+      "date_published": "2026-09-15T06:33:28Z",
+      "external_url": "https://www.youtube.com/watch?v=d5MQR_eb7nA",
+      "id": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/d5MQR_eb7nA/",
+      "image": "https://i.ytimg.com/vi/d5MQR_eb7nA/hqdefault.jpg",
+      "title": "Ghost - Square Hammer [Chinese Ruan Instrumental Cover by Nini Music] [2021]",
+      "url": "https://algoplay.com/retoob-feeds/reddit-musicvideos/items/d5MQR_eb7nA/"
     }
   ],
   "title": "Music videos",
