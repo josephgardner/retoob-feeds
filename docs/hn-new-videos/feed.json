@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 11,
+    "itemCount": 15,
     "listId": "hn-new-videos",
     "publicationEpoch": "hn-new-videos-20261105",
-    "revision": 84,
+    "revision": 85,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,342 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-new-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-new-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:8JxKaSzhQxQ",
+        "dateBasis": "publication",
+        "itemId": "8JxKaSzhQxQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=8JxKaSzhQxQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50950823",
+            "id": "hn-50950823",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50950823",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T12:58:43Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T12:58:43Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50950823. Not a verified endorsement.",
+      "date_published": "2026-12-18T12:58:43Z",
+      "external_url": "https://www.youtube.com/watch?v=8JxKaSzhQxQ",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/8JxKaSzhQxQ/",
+      "image": "https://i.ytimg.com/vi/8JxKaSzhQxQ/hqdefault.jpg",
+      "title": "How big should the entrance to pizza oven be? [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/8JxKaSzhQxQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:4OeBc6JJ6LI",
+        "dateBasis": "publication",
+        "itemId": "4OeBc6JJ6LI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=4OeBc6JJ6LI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50950309",
+            "id": "hn-50950309",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50950309",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T12:07:31Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T12:07:31Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50950309. Not a verified endorsement.",
+      "date_published": "2026-12-18T12:07:31Z",
+      "external_url": "https://www.youtube.com/watch?v=4OeBc6JJ6LI",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/4OeBc6JJ6LI/",
+      "image": "https://i.ytimg.com/vi/4OeBc6JJ6LI/hqdefault.jpg",
+      "title": "Can the Buldak CEO Handle Spicy Food? [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/4OeBc6JJ6LI/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:fpmFhbZmNOQ",
+        "dateBasis": "publication",
+        "itemId": "fpmFhbZmNOQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=fpmFhbZmNOQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50950183",
+            "id": "hn-50950183",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50950183",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T11:53:05Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T11:53:05Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50950183. Not a verified endorsement.",
+      "date_published": "2026-12-18T11:53:05Z",
+      "external_url": "https://www.youtube.com/watch?v=fpmFhbZmNOQ",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/fpmFhbZmNOQ/",
+      "image": "https://i.ytimg.com/vi/fpmFhbZmNOQ/hqdefault.jpg",
+      "title": "A one-wheeled nomadic trailer to roam the world [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/fpmFhbZmNOQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:wgltHn-3MCQ",
+        "dateBasis": "publication",
+        "itemId": "wgltHn-3MCQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=wgltHn-3MCQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50950007",
+            "id": "hn-50950007",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50950007",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T11:31:35Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T11:31:35Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50950007. Not a verified endorsement.",
+      "date_published": "2026-12-18T11:31:35Z",
+      "external_url": "https://www.youtube.com/watch?v=wgltHn-3MCQ",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/wgltHn-3MCQ/",
+      "image": "https://i.ytimg.com/vi/wgltHn-3MCQ/hqdefault.jpg",
+      "title": "Quantum superposition of Santa Claus [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/wgltHn-3MCQ/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:MDp3X5CyMkM",
+        "dateBasis": "publication",
+        "itemId": "MDp3X5CyMkM",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=MDp3X5CyMkM"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50949664",
+            "id": "hn-50949664",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50949664",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T10:48:04Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T10:48:04Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50949664. Not a verified endorsement.",
+      "date_published": "2026-12-18T10:48:04Z",
+      "external_url": "https://www.youtube.com/watch?v=MDp3X5CyMkM",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/MDp3X5CyMkM/",
+      "image": "https://i.ytimg.com/vi/MDp3X5CyMkM/hqdefault.jpg",
+      "title": "iFixit: 2026 iPad mini vs. iPhone Duo tear down [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/MDp3X5CyMkM/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:nYNO-f4VChw",
+        "dateBasis": "publication",
+        "itemId": "nYNO-f4VChw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=nYNO-f4VChw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50948837",
+            "id": "hn-50948837",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50948837",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T09:08:55Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T09:08:55Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50948837. Not a verified endorsement.",
+      "date_published": "2026-12-18T09:08:55Z",
+      "external_url": "https://www.youtube.com/watch?v=nYNO-f4VChw",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/nYNO-f4VChw/",
+      "image": "https://i.ytimg.com/vi/nYNO-f4VChw/hqdefault.jpg",
+      "title": "AheadForm Research Internship Program featuring Origin F1 humanoid robot [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/nYNO-f4VChw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:ykamGE8Eghg",
+        "dateBasis": "publication",
+        "itemId": "ykamGE8Eghg",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=ykamGE8Eghg"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50947940",
+            "id": "hn-50947940",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50947940",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T07:08:19Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T07:08:19Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50947940. Not a verified endorsement.",
+      "date_published": "2026-12-18T07:08:19Z",
+      "external_url": "https://www.youtube.com/watch?v=ykamGE8Eghg",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/ykamGE8Eghg/",
+      "image": "https://i.ytimg.com/vi/ykamGE8Eghg/hqdefault.jpg",
+      "title": "Anthropic Is Way Further Ahead Than We Thought [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/ykamGE8Eghg/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:VhWnZdECR_s",
+        "dateBasis": "publication",
+        "itemId": "VhWnZdECR_s",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=VhWnZdECR_s"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50947850",
+            "id": "hn-50947850",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50947850",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T06:54:09Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T06:54:09Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50947850. Not a verified endorsement.",
+      "date_published": "2026-12-18T06:54:09Z",
+      "external_url": "https://www.youtube.com/watch?v=VhWnZdECR_s",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/VhWnZdECR_s/",
+      "image": "https://i.ytimg.com/vi/VhWnZdECR_s/hqdefault.jpg",
+      "title": "Particle Solves the Grandfather Paradox [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/VhWnZdECR_s/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:rsmju4w0nPw",
@@ -40,30 +376,13 @@
               "precision": "exact",
               "value": "2026-12-18T05:24:37Z"
             }
-          },
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50940634",
-            "id": "hn-50940634",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50940634",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-17T18:53:56Z"
-            }
           }
         ],
-        "revision": 3,
+        "revision": 4,
         "sortAt": "2026-12-18T05:24:37Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50947328. Not a verified endorsement.\n\nImported Hacker News mention: https://news.ycombinator.com/item?id=50940634. Not a verified endorsement.",
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50947328. Not a verified endorsement.",
       "date_published": "2026-12-18T05:24:37Z",
       "external_url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
       "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/rsmju4w0nPw/",
@@ -322,174 +641,6 @@
       "image": "https://i.ytimg.com/vi/0JHCpzhH6Zs/hqdefault.jpg",
       "title": "Realistic 3D Free Surface Flip Liquid Simuation in Realtime, Raytraced [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/0JHCpzhH6Zs/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:jA5wcHCIo5U",
-        "dateBasis": "publication",
-        "itemId": "jA5wcHCIo5U",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=jA5wcHCIo5U"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50943181",
-            "id": "hn-50943181",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50943181",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-17T21:41:36Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-17T21:41:36Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50943181. Not a verified endorsement.",
-      "date_published": "2026-12-17T21:41:36Z",
-      "external_url": "https://www.youtube.com/watch?v=jA5wcHCIo5U",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/jA5wcHCIo5U/",
-      "image": "https://i.ytimg.com/vi/jA5wcHCIo5U/hqdefault.jpg",
-      "title": "Industrial USB Duplicator [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/jA5wcHCIo5U/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:1rHSu2oDZXE",
-        "dateBasis": "publication",
-        "itemId": "1rHSu2oDZXE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=1rHSu2oDZXE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50943033",
-            "id": "hn-50943033",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50943033",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-17T21:28:33Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-17T21:28:33Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50943033. Not a verified endorsement.",
-      "date_published": "2026-12-17T21:28:33Z",
-      "external_url": "https://www.youtube.com/watch?v=1rHSu2oDZXE",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/1rHSu2oDZXE/",
-      "image": "https://i.ytimg.com/vi/1rHSu2oDZXE/hqdefault.jpg",
-      "title": "Witchcraft and Magic (2009) [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/1rHSu2oDZXE/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:gnOr9TbViPk",
-        "dateBasis": "publication",
-        "itemId": "gnOr9TbViPk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=gnOr9TbViPk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50940970",
-            "id": "hn-50940970",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50940970",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-17T19:13:42Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-17T19:13:42Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50940970. Not a verified endorsement.",
-      "date_published": "2026-12-17T19:13:42Z",
-      "external_url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/gnOr9TbViPk/",
-      "image": "https://i.ytimg.com/vi/gnOr9TbViPk/hqdefault.jpg",
-      "title": "The day mathematics changed: the AI crisis [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/gnOr9TbViPk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:o7lEs6zIvYY",
-        "dateBasis": "publication",
-        "itemId": "o7lEs6zIvYY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=o7lEs6zIvYY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50940631",
-            "id": "hn-50940631",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50940631",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-17T18:53:37Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-17T18:53:37Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50940631. Not a verified endorsement.",
-      "date_published": "2026-12-17T18:53:37Z",
-      "external_url": "https://www.youtube.com/watch?v=o7lEs6zIvYY",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/o7lEs6zIvYY/",
-      "image": "https://i.ytimg.com/vi/o7lEs6zIvYY/hqdefault.jpg",
-      "title": "\"Privacy Death \" AI Lip Reading, Password Guessing Unlocks New Dystopia [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/o7lEs6zIvYY/"
     }
   ],
   "title": "New on HN",
