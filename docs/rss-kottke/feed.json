@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 105,
+    "itemCount": 108,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 36,
+    "revision": 37,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,132 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:mOIO_pmKdmU",
+        "dateBasis": "publication",
+        "itemId": "mOIO_pmKdmU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=mOIO_pmKdmU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050197-ask-yourself-this",
+            "id": "rss-f407d52b92f3a6e77b37f46bea38e75e",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-18:50197",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T20:49:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T20:49:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050197-ask-yourself-this. Not a verified endorsement.",
+      "date_published": "2026-12-18T20:49:00Z",
+      "external_url": "https://www.youtube.com/watch?v=mOIO_pmKdmU",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/mOIO_pmKdmU/",
+      "image": "https://i.ytimg.com/vi/mOIO_pmKdmU/hqdefault.jpg",
+      "title": "“Ask yourself this: Do you want to be able to think for...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/mOIO_pmKdmU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:6PTeVPZ_tc4",
+        "dateBasis": "publication",
+        "itemId": "6PTeVPZ_tc4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=6PTeVPZ_tc4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/nasas-climate-spiral-visualization-1880-to-the-present",
+            "id": "rss-ff51037e82690bd2c339c60affbc8f02",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-18:50189",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T16:07:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T16:07:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/nasas-climate-spiral-visualization-1880-to-the-present. Not a verified endorsement.",
+      "date_published": "2026-12-18T16:07:00Z",
+      "external_url": "https://www.youtube.com/watch?v=6PTeVPZ_tc4",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/6PTeVPZ_tc4/",
+      "image": "https://i.ytimg.com/vi/6PTeVPZ_tc4/hqdefault.jpg",
+      "title": "NASA’s Climate Spiral Visualization, 1880 to the Present",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/6PTeVPZ_tc4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:0YJefjO5WwQ",
+        "dateBasis": "publication",
+        "itemId": "0YJefjO5WwQ",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=0YJefjO5WwQ"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050190-breaks-down",
+            "id": "rss-2ecba32bd41a82a3ac8ff09df6ad50a6",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-18:50190",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-18T15:03:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-18T15:03:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050190-breaks-down. Not a verified endorsement.",
+      "date_published": "2026-12-18T15:03:00Z",
+      "external_url": "https://www.youtube.com/watch?v=0YJefjO5WwQ",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/0YJefjO5WwQ/",
+      "image": "https://i.ytimg.com/vi/0YJefjO5WwQ/hqdefault.jpg",
+      "title": "Production designer Ruth De Jong breaks down how she and...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/0YJefjO5WwQ/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:FtR2lOTN7ic",
