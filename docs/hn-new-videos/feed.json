@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 20,
+    "itemCount": 18,
     "listId": "hn-new-videos",
     "publicationEpoch": "hn-new-videos-20261105",
-    "revision": 87,
+    "revision": 88,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-new-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-new-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:7Pq-S557XQU",
+        "dateBasis": "publication",
+        "itemId": "7Pq-S557XQU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=7Pq-S557XQU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50963645",
+            "id": "hn-50963645",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50963645",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-19T10:27:03Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-19T10:27:03Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50963645. Not a verified endorsement.",
+      "date_published": "2026-12-19T10:27:03Z",
+      "external_url": "https://www.youtube.com/watch?v=7Pq-S557XQU",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/7Pq-S557XQU/",
+      "image": "https://i.ytimg.com/vi/7Pq-S557XQU/hqdefault.jpg",
+      "title": "Humans Need Not Apply [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/7Pq-S557XQU/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:1bp12w_olDQ",
@@ -124,30 +166,13 @@
               "precision": "exact",
               "value": "2026-12-19T04:03:51Z"
             }
-          },
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50955224",
-            "id": "hn-50955224",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50955224",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-18T18:21:02Z"
-            }
           }
         ],
-        "revision": 2,
+        "revision": 3,
         "sortAt": "2026-12-19T04:03:51Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50961254. Not a verified endorsement.\n\nImported Hacker News mention: https://news.ycombinator.com/item?id=50955224. Not a verified endorsement.",
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50961254. Not a verified endorsement.",
       "date_published": "2026-12-19T04:03:51Z",
       "external_url": "https://www.youtube.com/watch?v=8v0lqe8j58Y",
       "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/8v0lqe8j58Y/",
@@ -742,132 +767,6 @@
       "image": "https://i.ytimg.com/vi/K3at7uMetOY/hqdefault.jpg",
       "title": "Veto Corleone",
       "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/K3at7uMetOY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:1g6jpmTdvfM",
-        "dateBasis": "publication",
-        "itemId": "1g6jpmTdvfM",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=1g6jpmTdvfM"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50955424",
-            "id": "hn-50955424",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50955424",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-18T18:34:18Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-18T18:34:18Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50955424. Not a verified endorsement.",
-      "date_published": "2026-12-18T18:34:18Z",
-      "external_url": "https://www.youtube.com/watch?v=1g6jpmTdvfM",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/1g6jpmTdvfM/",
-      "image": "https://i.ytimg.com/vi/1g6jpmTdvfM/hqdefault.jpg",
-      "title": "An 8yo controls Mac with OpenAI Skydive [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/1g6jpmTdvfM/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:ifZK5qrgHGY",
-        "dateBasis": "publication",
-        "itemId": "ifZK5qrgHGY",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=ifZK5qrgHGY"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50954960",
-            "id": "hn-50954960",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50954960",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-18T18:02:44Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-18T18:02:44Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50954960. Not a verified endorsement.",
-      "date_published": "2026-12-18T18:02:44Z",
-      "external_url": "https://www.youtube.com/watch?v=ifZK5qrgHGY",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/ifZK5qrgHGY/",
-      "image": "https://i.ytimg.com/vi/ifZK5qrgHGY/hqdefault.jpg",
-      "title": "Most Realistic Realtime Sand Simulation [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/ifZK5qrgHGY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:U9pXa5tCrVw",
-        "dateBasis": "publication",
-        "itemId": "U9pXa5tCrVw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=U9pXa5tCrVw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50954719",
-            "id": "hn-50954719",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50954719",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-18T17:42:37Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-18T17:42:37Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50954719. Not a verified endorsement.",
-      "date_published": "2026-12-18T17:42:37Z",
-      "external_url": "https://www.youtube.com/watch?v=U9pXa5tCrVw",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/U9pXa5tCrVw/",
-      "image": "https://i.ytimg.com/vi/U9pXa5tCrVw/hqdefault.jpg",
-      "title": "New video shows international crime ring members installing credit card skimmers",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/U9pXa5tCrVw/"
     }
   ],
   "title": "New on HN",
