@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 499,
+    "itemCount": 500,
     "listId": "reddit-nextfuckinglevel",
     "publicationEpoch": "reddit-public-20261106-nextfuckinglevel",
-    "revision": 43,
+    "revision": 44,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -20423,6 +20423,46 @@
       "image": "https://external-preview.redd.it/Mmhqb3pqOWwwenhoMb0jxLtoiKmGDsH6aJSo_zLhaXNl5JG-DrnDJCkggomw.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=fdda17915d7b1c091f8ba7ee88c959e20252c81a",
       "title": "A very, very strong woman",
       "url": "https://algoplay.com/retoob-feeds/reddit-nextfuckinglevel/items/reddit-qasix2bl0zxh1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:2oddfxr60txh1",
+        "dateBasis": "publication",
+        "itemId": "reddit-2oddfxr60txh1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/2oddfxr60txh1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/nextfuckinglevel/comments/1xfv6sq/",
+            "id": "reddit-nextfuckinglevel-1xfv6sq",
+            "kind": "community",
+            "publisher": {
+              "name": "r/nextfuckinglevel",
+              "url": "https://www.reddit.com/r/nextfuckinglevel/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/nextfuckinglevel/",
+            "upstreamItemId": "1xfv6sq",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-10-26T12:17:17Z"
+            }
+          }
+        ],
+        "revision": 44,
+        "sortAt": "2026-10-26T12:17:17Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/nextfuckinglevel/comments/1xfv6sq/",
+      "date_published": "2026-10-26T12:17:17Z",
+      "external_url": "https://v.redd.it/2oddfxr60txh1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-nextfuckinglevel/items/reddit-2oddfxr60txh1/",
+      "title": "The physics behind the Titan submersible implosion: Occurring in just milliseconds, it happened faster than the human brain could even process pain.",
+      "url": "https://algoplay.com/retoob-feeds/reddit-nextfuckinglevel/items/reddit-2oddfxr60txh1/"
     }
   ],
   "title": "Next level",
