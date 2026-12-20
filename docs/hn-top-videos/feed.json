@@ -3,7 +3,7 @@
     "itemCount": 10,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 83,
+    "revision": 84,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:i0Su6MQBm0E",
+        "dateBasis": "publication",
+        "itemId": "i0Su6MQBm0E",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=i0Su6MQBm0E"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50981244",
+            "id": "hn-50981244",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50981244",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T20:24:51Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T20:24:51Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50981244. Not a verified endorsement.",
+      "date_published": "2026-12-20T20:24:51Z",
+      "external_url": "https://www.youtube.com/watch?v=i0Su6MQBm0E",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/i0Su6MQBm0E/",
+      "image": "https://i.ytimg.com/vi/i0Su6MQBm0E/hqdefault.jpg",
+      "title": "Help I've been hacked (The Hoof GP on YouTube) [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/i0Su6MQBm0E/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:5Xhs11FMI0w",
@@ -24,6 +66,23 @@
           "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w"
         },
         "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975916",
+            "id": "hn-50975916",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975916",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:56:08Z"
+            }
+          },
           {
             "discussionUrl": "https://news.ycombinator.com/item?id=50973035",
             "id": "hn-50973035",
@@ -42,16 +101,16 @@
             }
           }
         ],
-        "revision": 1,
-        "sortAt": "2026-12-20T03:12:12Z",
+        "revision": 2,
+        "sortAt": "2026-12-20T11:56:08Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50973035. Not a verified endorsement.",
-      "date_published": "2026-12-20T03:12:12Z",
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975916. Not a verified endorsement.\n\nImported Hacker News mention: https://news.ycombinator.com/item?id=50973035. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:56:08Z",
       "external_url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
       "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/5Xhs11FMI0w/",
       "image": "https://i.ytimg.com/vi/5Xhs11FMI0w/hqdefault.jpg",
-      "title": "Adobe Must Die",
+      "title": "Adobe Must Die [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/5Xhs11FMI0w/"
     },
     {
@@ -95,48 +154,6 @@
       "image": "https://i.ytimg.com/vi/LaBg1WP0kcY/hqdefault.jpg",
       "title": "The A1200 Amiga Unboxing and Review [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/LaBg1WP0kcY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:WBFmvjLVSio",
-        "dateBasis": "publication",
-        "itemId": "WBFmvjLVSio",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50968618",
-            "id": "hn-50968618",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50968618",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T18:52:36Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T18:52:36Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50968618. Not a verified endorsement.",
-      "date_published": "2026-12-19T18:52:36Z",
-      "external_url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/WBFmvjLVSio/",
-      "image": "https://i.ytimg.com/vi/WBFmvjLVSio/hqdefault.jpg",
-      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/WBFmvjLVSio/"
     },
     {
       "_retoob": {
