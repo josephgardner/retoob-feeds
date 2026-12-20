@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-videos",
     "publicationEpoch": "reddit-public-20261106-videos",
-    "revision": 65,
+    "revision": 66,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -4872,6 +4872,47 @@
       "image": "https://i.ytimg.com/vi/v71hWZ-bSmA/hqdefault.jpg",
       "title": "what everyone gets wrong about youtube",
       "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/v71hWZ-bSmA/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:KZEg5gIj9Ts",
+        "dateBasis": "publication",
+        "itemId": "KZEg5gIj9Ts",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=KZEg5gIj9Ts"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/videos/comments/1ylhplx/",
+            "id": "reddit-videos-1ylhplx",
+            "kind": "community",
+            "publisher": {
+              "name": "r/videos",
+              "url": "https://www.reddit.com/r/videos/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/videos/",
+            "upstreamItemId": "1ylhplx",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-15T14:33:31Z"
+            }
+          }
+        ],
+        "revision": 66,
+        "sortAt": "2026-12-15T14:33:31Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1ylhplx/",
+      "date_published": "2026-12-15T14:33:31Z",
+      "external_url": "https://www.youtube.com/watch?v=KZEg5gIj9Ts",
+      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/KZEg5gIj9Ts/",
+      "image": "https://i.ytimg.com/vi/KZEg5gIj9Ts/hqdefault.jpg",
+      "title": "All Light Is Gone - Official Trailer",
+      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/KZEg5gIj9Ts/"
     },
     {
       "_retoob": {
@@ -20918,47 +20959,6 @@
       "image": "https://i.ytimg.com/vi/zSECV9fetTg/hqdefault.jpg",
       "title": "After Musk and Pentagon denied report Iran used Starlink to target U.S., Trump says it's 'possible'",
       "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/zSECV9fetTg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:m4KE8Iy0FTQ",
-        "dateBasis": "publication",
-        "itemId": "m4KE8Iy0FTQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=m4KE8Iy0FTQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/videos/comments/1yabfma/",
-            "id": "reddit-videos-1yabfma",
-            "kind": "community",
-            "publisher": {
-              "name": "r/videos",
-              "url": "https://www.reddit.com/r/videos/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/videos/",
-            "upstreamItemId": "1yabfma",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-01T18:43:59Z"
-            }
-          }
-        ],
-        "revision": 65,
-        "sortAt": "2026-12-01T18:43:59Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/videos/comments/1yabfma/",
-      "date_published": "2026-12-01T18:43:59Z",
-      "external_url": "https://www.youtube.com/watch?v=m4KE8Iy0FTQ",
-      "id": "https://algoplay.com/retoob-feeds/reddit-videos/items/m4KE8Iy0FTQ/",
-      "image": "https://i.ytimg.com/vi/m4KE8Iy0FTQ/hqdefault.jpg",
-      "title": "Every year this man spends 3 weeks hand-building this massive Christmas Village featuring 250 houses and 11 running trains.",
-      "url": "https://algoplay.com/retoob-feeds/reddit-videos/items/m4KE8Iy0FTQ/"
     }
   ],
   "title": "Reddit picks",
