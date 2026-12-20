@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 19,
+    "itemCount": 28,
     "listId": "hn-new-videos",
     "publicationEpoch": "hn-new-videos-20261105",
-    "revision": 90,
+    "revision": 91,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,737 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-new-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-new-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:BoW_3545O0c",
+        "dateBasis": "publication",
+        "itemId": "BoW_3545O0c",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=BoW_3545O0c"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975924",
+            "id": "hn-50975924",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975924",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:57:46Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T11:57:46Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975924. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:57:46Z",
+      "external_url": "https://www.youtube.com/watch?v=BoW_3545O0c",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/BoW_3545O0c/",
+      "image": "https://i.ytimg.com/vi/BoW_3545O0c/hqdefault.jpg",
+      "title": "Atari XE Mechanical Replacement Keyboard [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/BoW_3545O0c/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:5Xhs11FMI0w",
+        "dateBasis": "publication",
+        "itemId": "5Xhs11FMI0w",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975916",
+            "id": "hn-50975916",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975916",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:56:08Z"
+            }
+          },
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50973035",
+            "id": "hn-50973035",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50973035",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T03:12:12Z"
+            }
+          }
+        ],
+        "revision": 2,
+        "sortAt": "2026-12-20T11:56:08Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975916. Not a verified endorsement.\n\nImported Hacker News mention: https://news.ycombinator.com/item?id=50973035. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:56:08Z",
+      "external_url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/5Xhs11FMI0w/",
+      "image": "https://i.ytimg.com/vi/5Xhs11FMI0w/hqdefault.jpg",
+      "title": "Adobe Must Die [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/5Xhs11FMI0w/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:2Zue0fbg4i0",
+        "dateBasis": "publication",
+        "itemId": "2Zue0fbg4i0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=2Zue0fbg4i0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975873",
+            "id": "hn-50975873",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975873",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:48:13Z"
+            }
+          }
+        ],
+        "revision": 5,
+        "sortAt": "2026-12-20T11:48:13Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975873. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:48:13Z",
+      "external_url": "https://www.youtube.com/watch?v=2Zue0fbg4i0",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/2Zue0fbg4i0/",
+      "image": "https://i.ytimg.com/vi/2Zue0fbg4i0/hqdefault.jpg",
+      "title": "Why do sea urchins wear hats?",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/2Zue0fbg4i0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:oPD66dnnJoU",
+        "dateBasis": "publication",
+        "itemId": "oPD66dnnJoU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=oPD66dnnJoU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975743",
+            "id": "hn-50975743",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975743",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:30:46Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T11:30:46Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975743. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:30:46Z",
+      "external_url": "https://www.youtube.com/watch?v=oPD66dnnJoU",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/oPD66dnnJoU/",
+      "image": "https://i.ytimg.com/vi/oPD66dnnJoU/hqdefault.jpg",
+      "title": "We Put a Tracking Device on an Aircraft Carrier [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/oPD66dnnJoU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:7QNpzD75ya0",
+        "dateBasis": "publication",
+        "itemId": "7QNpzD75ya0",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=7QNpzD75ya0"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975709",
+            "id": "hn-50975709",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975709",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:25:10Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T11:25:10Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975709. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:25:10Z",
+      "external_url": "https://www.youtube.com/watch?v=7QNpzD75ya0",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/7QNpzD75ya0/",
+      "image": "https://i.ytimg.com/vi/7QNpzD75ya0/hqdefault.jpg",
+      "title": "Procedural Planets – An Engine Showcase [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/7QNpzD75ya0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:W4EwfEU8CGA",
+        "dateBasis": "publication",
+        "itemId": "W4EwfEU8CGA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=W4EwfEU8CGA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975704",
+            "id": "hn-50975704",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975704",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T11:24:48Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T11:24:48Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975704. Not a verified endorsement.",
+      "date_published": "2026-12-20T11:24:48Z",
+      "external_url": "https://www.youtube.com/watch?v=W4EwfEU8CGA",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/W4EwfEU8CGA/",
+      "image": "https://i.ytimg.com/vi/W4EwfEU8CGA/hqdefault.jpg",
+      "title": "Let's Handle 1M Requests per Second [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/W4EwfEU8CGA/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:_-feKGb6-gc",
+        "dateBasis": "publication",
+        "itemId": "_-feKGb6-gc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=_-feKGb6-gc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975461",
+            "id": "hn-50975461",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975461",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T10:45:04Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T10:45:04Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975461. Not a verified endorsement.",
+      "date_published": "2026-12-20T10:45:04Z",
+      "external_url": "https://www.youtube.com/watch?v=_-feKGb6-gc",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/_-feKGb6-gc/",
+      "image": "https://i.ytimg.com/vi/_-feKGb6-gc/hqdefault.jpg",
+      "title": "Manjul Bhargava: What Is the Birch and Swinnerton-Dyer Conjecture? [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/_-feKGb6-gc/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:VWZ2a3SzV3A",
+        "dateBasis": "publication",
+        "itemId": "VWZ2a3SzV3A",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=VWZ2a3SzV3A"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975447",
+            "id": "hn-50975447",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975447",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T10:43:01Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T10:43:01Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975447. Not a verified endorsement.",
+      "date_published": "2026-12-20T10:43:01Z",
+      "external_url": "https://www.youtube.com/watch?v=VWZ2a3SzV3A",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/VWZ2a3SzV3A/",
+      "image": "https://i.ytimg.com/vi/VWZ2a3SzV3A/hqdefault.jpg",
+      "title": "Why Developers Stopped Using Soap [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/VWZ2a3SzV3A/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:PRwg2ZJK9So",
+        "dateBasis": "publication",
+        "itemId": "PRwg2ZJK9So",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=PRwg2ZJK9So"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975210",
+            "id": "hn-50975210",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975210",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T10:06:31Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T10:06:31Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975210. Not a verified endorsement.",
+      "date_published": "2026-12-20T10:06:31Z",
+      "external_url": "https://www.youtube.com/watch?v=PRwg2ZJK9So",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/PRwg2ZJK9So/",
+      "image": "https://i.ytimg.com/vi/PRwg2ZJK9So/hqdefault.jpg",
+      "title": "Building a DVD Player for the Sega Genesis [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/PRwg2ZJK9So/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:QGIY1frbVik",
+        "dateBasis": "publication",
+        "itemId": "QGIY1frbVik",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=QGIY1frbVik"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975104",
+            "id": "hn-50975104",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975104",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T09:44:48Z"
+            }
+          }
+        ],
+        "revision": 2,
+        "sortAt": "2026-12-20T09:44:48Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975104. Not a verified endorsement.",
+      "date_published": "2026-12-20T09:44:48Z",
+      "external_url": "https://www.youtube.com/watch?v=QGIY1frbVik",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/QGIY1frbVik/",
+      "image": "https://i.ytimg.com/vi/QGIY1frbVik/hqdefault.jpg",
+      "title": "Why the Internet is Dying [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/QGIY1frbVik/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:FKPw0JcmFrE",
+        "dateBasis": "publication",
+        "itemId": "FKPw0JcmFrE",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=FKPw0JcmFrE"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50975033",
+            "id": "hn-50975033",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50975033",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T09:30:27Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T09:30:27Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975033. Not a verified endorsement.",
+      "date_published": "2026-12-20T09:30:27Z",
+      "external_url": "https://www.youtube.com/watch?v=FKPw0JcmFrE",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/FKPw0JcmFrE/",
+      "image": "https://i.ytimg.com/vi/FKPw0JcmFrE/hqdefault.jpg",
+      "title": "Smartphone Awards 2026 [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/FKPw0JcmFrE/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:BOCtu-rXfPk",
+        "dateBasis": "publication",
+        "itemId": "BOCtu-rXfPk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=BOCtu-rXfPk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50974805",
+            "id": "hn-50974805",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50974805",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T08:53:46Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-20T08:53:46Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50974805. Not a verified endorsement.",
+      "date_published": "2026-12-20T08:53:46Z",
+      "external_url": "https://www.youtube.com/watch?v=BOCtu-rXfPk",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/BOCtu-rXfPk/",
+      "image": "https://i.ytimg.com/vi/BOCtu-rXfPk/hqdefault.jpg",
+      "title": "Jacques Ellul, the Betrayal by Technology [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/BOCtu-rXfPk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:HEcgfYmVHBw",
+        "dateBasis": "publication",
+        "itemId": "HEcgfYmVHBw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=HEcgfYmVHBw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50974674",
+            "id": "hn-50974674",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50974674",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T08:29:19Z"
+            }
+          }
+        ],
+        "revision": 2,
+        "sortAt": "2026-12-20T08:29:19Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50974674. Not a verified endorsement.",
+      "date_published": "2026-12-20T08:29:19Z",
+      "external_url": "https://www.youtube.com/watch?v=HEcgfYmVHBw",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/HEcgfYmVHBw/",
+      "image": "https://i.ytimg.com/vi/HEcgfYmVHBw/hqdefault.jpg",
+      "title": "2026 LLVM Dev Meeting: Thr Future of Compilers in the Age of AI",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/HEcgfYmVHBw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:mM-j6xI2rsk",
+        "dateBasis": "publication",
+        "itemId": "mM-j6xI2rsk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=mM-j6xI2rsk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50974666",
+            "id": "hn-50974666",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50974666",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T08:28:24Z"
+            }
+          }
+        ],
+        "revision": 2,
+        "sortAt": "2026-12-20T08:28:24Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50974666. Not a verified endorsement.",
+      "date_published": "2026-12-20T08:28:24Z",
+      "external_url": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/mM-j6xI2rsk/",
+      "image": "https://i.ytimg.com/vi/mM-j6xI2rsk/hqdefault.jpg",
+      "title": "The state of mathematics and AI [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/mM-j6xI2rsk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:rsmju4w0nPw",
+        "dateBasis": "publication",
+        "itemId": "rsmju4w0nPw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=rsmju4w0nPw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50974439",
+            "id": "hn-50974439",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50974439",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T07:46:29Z"
+            }
+          }
+        ],
+        "revision": 5,
+        "sortAt": "2026-12-20T07:46:29Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50974439. Not a verified endorsement.",
+      "date_published": "2026-12-20T07:46:29Z",
+      "external_url": "https://www.youtube.com/watch?v=rsmju4w0nPw",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/rsmju4w0nPw/",
+      "image": "https://i.ytimg.com/vi/rsmju4w0nPw/hqdefault.jpg",
+      "title": "Execution in the Kingdom of Agents – Bryan Cantrill [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/rsmju4w0nPw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:gnOr9TbViPk",
+        "dateBasis": "publication",
+        "itemId": "gnOr9TbViPk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=gnOr9TbViPk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50974082",
+            "id": "hn-50974082",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50974082",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T06:41:54Z"
+            }
+          }
+        ],
+        "revision": 3,
+        "sortAt": "2026-12-20T06:41:54Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50974082. Not a verified endorsement.",
+      "date_published": "2026-12-20T06:41:54Z",
+      "external_url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/gnOr9TbViPk/",
+      "image": "https://i.ytimg.com/vi/gnOr9TbViPk/hqdefault.jpg",
+      "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/gnOr9TbViPk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:PFJg8_-cTds",
+        "dateBasis": "publication",
+        "itemId": "PFJg8_-cTds",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=PFJg8_-cTds"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50973834",
+            "id": "hn-50973834",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50973834",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-20T05:44:34Z"
+            }
+          }
+        ],
+        "revision": 2,
+        "sortAt": "2026-12-20T05:44:34Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50973834. Not a verified endorsement.",
+      "date_published": "2026-12-20T05:44:34Z",
+      "external_url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
+      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/PFJg8_-cTds/",
+      "image": "https://i.ytimg.com/vi/PFJg8_-cTds/hqdefault.jpg",
+      "title": "The Year Mathematics Changed Forever [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/PFJg8_-cTds/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:00WUkXaDm-s",
@@ -53,48 +784,6 @@
       "image": "https://i.ytimg.com/vi/00WUkXaDm-s/hqdefault.jpg",
       "title": "Manjul Bhargava: What Is the Birch and Swinnerton-Dyer Conjecture? (2020)",
       "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/00WUkXaDm-s/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:5Xhs11FMI0w",
-        "dateBasis": "publication",
-        "itemId": "5Xhs11FMI0w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50973035",
-            "id": "hn-50973035",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50973035",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-20T03:12:12Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-20T03:12:12Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50973035. Not a verified endorsement.",
-      "date_published": "2026-12-20T03:12:12Z",
-      "external_url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/5Xhs11FMI0w/",
-      "image": "https://i.ytimg.com/vi/5Xhs11FMI0w/hqdefault.jpg",
-      "title": "Adobe Must Die",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/5Xhs11FMI0w/"
     },
     {
       "_retoob": {
@@ -515,300 +1204,6 @@
       "image": "https://i.ytimg.com/vi/8v0lqe8j58Y/hqdefault.jpg",
       "title": "\"The Invisible Prison\" by Steve Cutts [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/8v0lqe8j58Y/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:PFJg8_-cTds",
-        "dateBasis": "publication",
-        "itemId": "PFJg8_-cTds",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=PFJg8_-cTds"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50969205",
-            "id": "hn-50969205",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50969205",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T19:42:10Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T19:42:10Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50969205. Not a verified endorsement.",
-      "date_published": "2026-12-19T19:42:10Z",
-      "external_url": "https://www.youtube.com/watch?v=PFJg8_-cTds",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/PFJg8_-cTds/",
-      "image": "https://i.ytimg.com/vi/PFJg8_-cTds/hqdefault.jpg",
-      "title": "The Year Mathematics Changed Forever [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/PFJg8_-cTds/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:86roxjw8kIk",
-        "dateBasis": "publication",
-        "itemId": "86roxjw8kIk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=86roxjw8kIk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50968935",
-            "id": "hn-50968935",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50968935",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T19:20:53Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T19:20:53Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50968935. Not a verified endorsement.",
-      "date_published": "2026-12-19T19:20:53Z",
-      "external_url": "https://www.youtube.com/watch?v=86roxjw8kIk",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/86roxjw8kIk/",
-      "image": "https://i.ytimg.com/vi/86roxjw8kIk/hqdefault.jpg",
-      "title": "We Reinvented Private Messaging for Canada [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/86roxjw8kIk/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:WBFmvjLVSio",
-        "dateBasis": "publication",
-        "itemId": "WBFmvjLVSio",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=WBFmvjLVSio"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50968618",
-            "id": "hn-50968618",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50968618",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T18:52:36Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T18:52:36Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50968618. Not a verified endorsement.",
-      "date_published": "2026-12-19T18:52:36Z",
-      "external_url": "https://www.youtube.com/watch?v=WBFmvjLVSio",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/WBFmvjLVSio/",
-      "image": "https://i.ytimg.com/vi/WBFmvjLVSio/hqdefault.jpg",
-      "title": "Everyone Is Leaving Anthropic Claude cannot be trusted [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/WBFmvjLVSio/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:gSd9tSn4i3s",
-        "dateBasis": "publication",
-        "itemId": "gSd9tSn4i3s",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=gSd9tSn4i3s"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50968498",
-            "id": "hn-50968498",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50968498",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T18:41:38Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T18:41:38Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50968498. Not a verified endorsement.",
-      "date_published": "2026-12-19T18:41:38Z",
-      "external_url": "https://www.youtube.com/watch?v=gSd9tSn4i3s",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/gSd9tSn4i3s/",
-      "image": "https://i.ytimg.com/vi/gSd9tSn4i3s/hqdefault.jpg",
-      "title": "Interview with Depressed AI PM (Skit)",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/gSd9tSn4i3s/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:6PTeVPZ_tc4",
-        "dateBasis": "publication",
-        "itemId": "6PTeVPZ_tc4",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=6PTeVPZ_tc4"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50968304",
-            "id": "hn-50968304",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50968304",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T18:25:23Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T18:25:23Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50968304. Not a verified endorsement.",
-      "date_published": "2026-12-19T18:25:23Z",
-      "external_url": "https://www.youtube.com/watch?v=6PTeVPZ_tc4",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/6PTeVPZ_tc4/",
-      "image": "https://i.ytimg.com/vi/6PTeVPZ_tc4/hqdefault.jpg",
-      "title": "NASA Climate Spiral 1880-Present [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/6PTeVPZ_tc4/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:JEJPDlj5MFI",
-        "dateBasis": "publication",
-        "itemId": "JEJPDlj5MFI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=JEJPDlj5MFI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50968094",
-            "id": "hn-50968094",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50968094",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T18:06:32Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T18:06:32Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50968094. Not a verified endorsement.",
-      "date_published": "2026-12-19T18:06:32Z",
-      "external_url": "https://www.youtube.com/watch?v=JEJPDlj5MFI",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/JEJPDlj5MFI/",
-      "image": "https://i.ytimg.com/vi/JEJPDlj5MFI/hqdefault.jpg",
-      "title": "Show HN: House of Cards Intro (Palo Alto Remix)",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/JEJPDlj5MFI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:n4iX1vKXza8",
-        "dateBasis": "publication",
-        "itemId": "n4iX1vKXza8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=n4iX1vKXza8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50967819",
-            "id": "hn-50967819",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50967819",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T17:44:43Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T17:44:43Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50967819. Not a verified endorsement.",
-      "date_published": "2026-12-19T17:44:43Z",
-      "external_url": "https://www.youtube.com/watch?v=n4iX1vKXza8",
-      "id": "https://algoplay.com/retoob-feeds/hn-new-videos/items/n4iX1vKXza8/",
-      "image": "https://i.ytimg.com/vi/n4iX1vKXza8/hqdefault.jpg",
-      "title": "Alex Kontorovich on the Wildest Year in Math History",
-      "url": "https://algoplay.com/retoob-feeds/hn-new-videos/items/n4iX1vKXza8/"
     }
   ],
   "title": "New on HN",
