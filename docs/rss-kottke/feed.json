@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 108,
+    "itemCount": 109,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 37,
+    "revision": 38,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -3875,6 +3875,48 @@
       "image": "https://i.ytimg.com/vi/3n115MgLFz0/hqdefault.jpg",
       "title": "What’s the largest tweetable number? You’ve got 280...",
       "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/3n115MgLFz0/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:_cgTVTwu4nw",
+        "dateBasis": "publication",
+        "itemId": "_cgTVTwu4nw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=_cgTVTwu4nw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/24/12/nasas-rocket-engine-fireplace",
+            "id": "rss-ddd04338d071eb2a016562a842e565ca",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2024-12-06:45798",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2024-12-06T15:56:04Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2024-12-06T15:56:04Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/24/12/nasas-rocket-engine-fireplace. Not a verified endorsement.",
+      "date_published": "2024-12-06T15:56:04Z",
+      "external_url": "https://www.youtube.com/watch?v=_cgTVTwu4nw",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/_cgTVTwu4nw/",
+      "image": "https://i.ytimg.com/vi/_cgTVTwu4nw/hqdefault.jpg",
+      "title": "NASA’s Rocket Engine Fireplace",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/_cgTVTwu4nw/"
     },
     {
       "_retoob": {
