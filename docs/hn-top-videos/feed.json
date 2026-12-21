@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 10,
+    "itemCount": 9,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 84,
+    "revision": 85,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:VCc0MMd1SWw",
+        "dateBasis": "publication",
+        "itemId": "VCc0MMd1SWw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50985969",
+            "id": "hn-50985969",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50985969",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T05:05:39Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T05:05:39Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50985969. Not a verified endorsement.",
+      "date_published": "2026-12-21T05:05:39Z",
+      "external_url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/VCc0MMd1SWw/",
+      "image": "https://i.ytimg.com/vi/VCc0MMd1SWw/hqdefault.jpg",
+      "title": "The Scam of AI \"Demand\" [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/VCc0MMd1SWw/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:UyCY_q9NUEo",
+        "dateBasis": "publication",
+        "itemId": "UyCY_q9NUEo",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=UyCY_q9NUEo"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50985313",
+            "id": "hn-50985313",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50985313",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T03:50:09Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T03:50:09Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50985313. Not a verified endorsement.",
+      "date_published": "2026-12-21T03:50:09Z",
+      "external_url": "https://www.youtube.com/watch?v=UyCY_q9NUEo",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/UyCY_q9NUEo/",
+      "image": "https://i.ytimg.com/vi/UyCY_q9NUEo/hqdefault.jpg",
+      "title": "The downfall of Anna's Archive is fishy [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/UyCY_q9NUEo/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:i0Su6MQBm0E",
@@ -199,48 +283,6 @@
     },
     {
       "_retoob": {
-        "contentKey": "youtube:VO6Dql9YrCE",
-        "dateBasis": "publication",
-        "itemId": "VO6Dql9YrCE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=VO6Dql9YrCE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50966178",
-            "id": "hn-50966178",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50966178",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-19T15:47:06Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-19T15:47:06Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50966178. Not a verified endorsement.",
-      "date_published": "2026-12-19T15:47:06Z",
-      "external_url": "https://www.youtube.com/watch?v=VO6Dql9YrCE",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/VO6Dql9YrCE/",
-      "image": "https://i.ytimg.com/vi/VO6Dql9YrCE/hqdefault.jpg",
-      "title": "YouTube Demonetizing Creators for No Apparent Reason [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/VO6Dql9YrCE/"
-    },
-    {
-      "_retoob": {
         "contentKey": "youtube:t78lDbjub_c",
         "dateBasis": "publication",
         "itemId": "t78lDbjub_c",
@@ -280,90 +322,6 @@
       "image": "https://i.ytimg.com/vi/t78lDbjub_c/hqdefault.jpg",
       "title": "Flipping 450 pixels with 9 solenoids and precision timing [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/t78lDbjub_c/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:a6qA68Wehkw",
-        "dateBasis": "publication",
-        "itemId": "a6qA68Wehkw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=a6qA68Wehkw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50956701",
-            "id": "hn-50956701",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50956701",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-18T20:10:21Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-18T20:10:21Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50956701. Not a verified endorsement.",
-      "date_published": "2026-12-18T20:10:21Z",
-      "external_url": "https://www.youtube.com/watch?v=a6qA68Wehkw",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/a6qA68Wehkw/",
-      "image": "https://i.ytimg.com/vi/a6qA68Wehkw/hqdefault.jpg",
-      "title": "The Last Humans Writing Code Have One Move Left",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/a6qA68Wehkw/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:U9pXa5tCrVw",
-        "dateBasis": "publication",
-        "itemId": "U9pXa5tCrVw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=U9pXa5tCrVw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50954719",
-            "id": "hn-50954719",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50954719",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-18T17:42:37Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-18T17:42:37Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50954719. Not a verified endorsement.",
-      "date_published": "2026-12-18T17:42:37Z",
-      "external_url": "https://www.youtube.com/watch?v=U9pXa5tCrVw",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/U9pXa5tCrVw/",
-      "image": "https://i.ytimg.com/vi/U9pXa5tCrVw/hqdefault.jpg",
-      "title": "New video shows international crime ring members installing credit card skimmers",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/U9pXa5tCrVw/"
     },
     {
       "_retoob": {
