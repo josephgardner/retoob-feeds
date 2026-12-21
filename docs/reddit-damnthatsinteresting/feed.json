@@ -3,7 +3,7 @@
     "itemCount": 500,
     "listId": "reddit-damnthatsinteresting",
     "publicationEpoch": "reddit-public-20261106-damnthatsinteresting",
-    "revision": 52,
+    "revision": 53,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -7392,6 +7392,47 @@
       "image": "https://external-preview.redd.it/eTQ0Z3dhZ2ZrNDZpMcGoOSVG3pv5WAO4-IAGa1W0uIocXBpIheCjlNkvEGTJ.jpeg?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=45e11adc8150cd8824ac8d2dab63eaefeb247512",
       "title": "How to be untraceable on the internet",
       "url": "https://algoplay.com/retoob-feeds/reddit-damnthatsinteresting/items/reddit-ugk24jkfk46i1/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "reddit:coe13zm9u36i1",
+        "dateBasis": "publication",
+        "itemId": "reddit-coe13zm9u36i1",
+        "playback": {
+          "mimeType": "application/dash+xml",
+          "mode": "direct",
+          "startSeconds": 0,
+          "url": "https://v.redd.it/coe13zm9u36i1/DASHPlaylist.mpd"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://www.reddit.com/r/damnthatsinteresting/comments/1yeysze/",
+            "id": "reddit-damnthatsinteresting-1yeysze",
+            "kind": "community",
+            "publisher": {
+              "name": "r/damnthatsinteresting",
+              "url": "https://www.reddit.com/r/damnthatsinteresting/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://www.reddit.com/r/damnthatsinteresting/",
+            "upstreamItemId": "1yeysze",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-07T09:17:17Z"
+            }
+          }
+        ],
+        "revision": 53,
+        "sortAt": "2026-12-07T09:17:17Z",
+        "version": 1
+      },
+      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/damnthatsinteresting/comments/1yeysze/",
+      "date_published": "2026-12-07T09:17:17Z",
+      "external_url": "https://v.redd.it/coe13zm9u36i1",
+      "id": "https://algoplay.com/retoob-feeds/reddit-damnthatsinteresting/items/reddit-coe13zm9u36i1/",
+      "image": "https://external-preview.redd.it/aXF0bmM4ajl1MzZpMTs7PznykI8IF-0hfs2SnbYxLvU-8ZYvN_YjcJM8YGwI.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=7fa7d06e0ff2139f2d0d0f57fa132b27d9202fb0",
+      "title": "Daniel Hansen makes a flute using shed elk antlers",
+      "url": "https://algoplay.com/retoob-feeds/reddit-damnthatsinteresting/items/reddit-coe13zm9u36i1/"
     },
     {
       "_retoob": {
@@ -20378,46 +20419,6 @@
       "image": "https://external-preview.redd.it/c2p5ZDJtYTJoZTJpMc-q-VtgdXV2nvYLoeXBgGFlMRS9e1uV96N_QPK-GfQJ.png?width=140&height=140&crop=1%3A1%2Csmart&format=jpg&auto=webp&s=8827b624a4d88d42fe453184dd173ff85d5c67f2",
       "title": "The gorget and face of a male Anna’s hummingbird go from appearing black to shimmering shades of red, magenta, green and even yellow as the light catches those feathers at various angles (by@mukul.soman)",
       "url": "https://algoplay.com/retoob-feeds/reddit-damnthatsinteresting/items/reddit-0e1gzs92he2i1/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "reddit:vasplwklge2i1",
-        "dateBasis": "publication",
-        "itemId": "reddit-vasplwklge2i1",
-        "playback": {
-          "mimeType": "application/dash+xml",
-          "mode": "direct",
-          "startSeconds": 0,
-          "url": "https://v.redd.it/vasplwklge2i1/DASHPlaylist.mpd"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://www.reddit.com/r/damnthatsinteresting/comments/1xzjyui/",
-            "id": "reddit-damnthatsinteresting-1xzjyui",
-            "kind": "community",
-            "publisher": {
-              "name": "r/damnthatsinteresting",
-              "url": "https://www.reddit.com/r/damnthatsinteresting/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://www.reddit.com/r/damnthatsinteresting/",
-            "upstreamItemId": "1xzjyui",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-11-18T16:43:42Z"
-            }
-          }
-        ],
-        "revision": 9,
-        "sortAt": "2026-11-18T16:43:42Z",
-        "version": 1
-      },
-      "content_text": "Imported subreddit listing via Arctic Shift. Not a verified endorsement.\nhttps://www.reddit.com/r/damnthatsinteresting/comments/1xzjyui/",
-      "date_published": "2026-11-18T16:43:42Z",
-      "external_url": "https://v.redd.it/vasplwklge2i1",
-      "id": "https://algoplay.com/retoob-feeds/reddit-damnthatsinteresting/items/reddit-vasplwklge2i1/",
-      "title": "A man has driven an excavator into a civic affairs centre, damaging entrances and several buildings amid a dispute over alleged unpaid villagers' compensation",
-      "url": "https://algoplay.com/retoob-feeds/reddit-damnthatsinteresting/items/reddit-vasplwklge2i1/"
     }
   ],
   "title": "That's interesting",
