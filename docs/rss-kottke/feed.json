@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 109,
+    "itemCount": 113,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 38,
+    "revision": 39,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,174 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:FnwcU-XDyJ4",
+        "dateBasis": "publication",
+        "itemId": "FnwcU-XDyJ4",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=FnwcU-XDyJ4"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050200-ive-decided-im-not-going-",
+            "id": "rss-d2228469c5f9856a46a02c6e89172136",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-21:50200",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T21:30:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T21:30:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050200-ive-decided-im-not-going-. Not a verified endorsement.",
+      "date_published": "2026-12-21T21:30:00Z",
+      "external_url": "https://www.youtube.com/watch?v=FnwcU-XDyJ4",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/FnwcU-XDyJ4/",
+      "image": "https://i.ytimg.com/vi/FnwcU-XDyJ4/hqdefault.jpg",
+      "title": "I have to get this out of a browser tab bc I’ve decided...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/FnwcU-XDyJ4/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:fiAmFrRsh0k",
+        "dateBasis": "publication",
+        "itemId": "fiAmFrRsh0k",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=fiAmFrRsh0k"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell",
+            "id": "rss-a9986178d9533cfc36c240c2cf745f53",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-21:50204",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T18:08:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T18:08:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell. Not a verified endorsement.",
+      "date_published": "2026-12-21T18:08:00Z",
+      "external_url": "https://www.youtube.com/watch?v=fiAmFrRsh0k",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/fiAmFrRsh0k/",
+      "image": "https://i.ytimg.com/vi/fiAmFrRsh0k/hqdefault.jpg",
+      "title": "The Patriots Lost the 2008 Super Bowl Because the Giants Figured Out Tom Brady’s Tell",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/fiAmFrRsh0k/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:J-b0o22TUJk",
+        "dateBasis": "publication",
+        "itemId": "J-b0o22TUJk",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=J-b0o22TUJk"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell",
+            "id": "rss-af99cce87ef7534414e7a0b314651908",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-21:50204",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T18:08:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T18:08:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell. Not a verified endorsement.",
+      "date_published": "2026-12-21T18:08:00Z",
+      "external_url": "https://www.youtube.com/watch?v=J-b0o22TUJk",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/J-b0o22TUJk/",
+      "image": "https://i.ytimg.com/vi/J-b0o22TUJk/hqdefault.jpg",
+      "title": "The Patriots Lost the 2008 Super Bowl Because the Giants Figured Out Tom Brady’s Tell",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/J-b0o22TUJk/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:57BMzCM6hQI",
+        "dateBasis": "publication",
+        "itemId": "57BMzCM6hQI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=57BMzCM6hQI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell",
+            "id": "rss-39f840f1f9ff08ecf180755dc1c85b5e",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-21:50204",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T18:08:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T18:08:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/the-patriots-lost-the-2008-super-bowl-because-the-giants-figured-out-tom-bradys-tell. Not a verified endorsement.",
+      "date_published": "2026-12-21T18:08:00Z",
+      "external_url": "https://www.youtube.com/watch?v=57BMzCM6hQI",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/57BMzCM6hQI/",
+      "image": "https://i.ytimg.com/vi/57BMzCM6hQI/hqdefault.jpg",
+      "title": "The Patriots Lost the 2008 Super Bowl Because the Giants Figured Out Tom Brady’s Tell",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/57BMzCM6hQI/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:mOIO_pmKdmU",
