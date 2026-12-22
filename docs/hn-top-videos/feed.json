@@ -3,7 +3,7 @@
     "itemCount": 9,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 88,
+    "revision": 89,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -14,19 +14,19 @@
   "items": [
     {
       "_retoob": {
-        "contentKey": "youtube:0alUVbKHQbw",
+        "contentKey": "youtube:KNFvvAEeWZ0",
         "dateBasis": "publication",
-        "itemId": "0alUVbKHQbw",
+        "itemId": "KNFvvAEeWZ0",
         "playback": {
           "mode": "external",
           "provider": "youtube",
           "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=0alUVbKHQbw"
+          "url": "https://www.youtube.com/watch?v=KNFvvAEeWZ0"
         },
         "recommendations": [
           {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50999254",
-            "id": "hn-50999254",
+            "discussionUrl": "https://news.ycombinator.com/item?id=51012130",
+            "id": "hn-51012130",
             "kind": "community",
             "publisher": {
               "name": "Hacker News",
@@ -35,40 +35,40 @@
             "recommendationBasis": "mention",
             "sourceUrl": "https://news.ycombinator.com/",
             "startSeconds": 0,
-            "upstreamItemId": "50999254",
+            "upstreamItemId": "51012130",
             "upstreamPublishedAt": {
               "precision": "exact",
-              "value": "2026-12-21T23:37:55Z"
+              "value": "2026-12-22T19:45:10Z"
             }
           }
         ],
         "revision": 1,
-        "sortAt": "2026-12-21T23:37:55Z",
+        "sortAt": "2026-12-22T19:45:10Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50999254. Not a verified endorsement.",
-      "date_published": "2026-12-21T23:37:55Z",
-      "external_url": "https://www.youtube.com/watch?v=0alUVbKHQbw",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/0alUVbKHQbw/",
-      "image": "https://i.ytimg.com/vi/0alUVbKHQbw/hqdefault.jpg",
-      "title": "Rex: The First Non-Terminal Blocks [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/0alUVbKHQbw/"
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51012130. Not a verified endorsement.",
+      "date_published": "2026-12-22T19:45:10Z",
+      "external_url": "https://www.youtube.com/watch?v=KNFvvAEeWZ0",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/KNFvvAEeWZ0/",
+      "image": "https://i.ytimg.com/vi/KNFvvAEeWZ0/hqdefault.jpg",
+      "title": "Jonathan Blow: If AI Makes Us 10x Faster, Where's the Software? [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/KNFvvAEeWZ0/"
     },
     {
       "_retoob": {
-        "contentKey": "youtube:-x8V1sE9WLc",
+        "contentKey": "youtube:Atc9VPrTp7Q",
         "dateBasis": "publication",
-        "itemId": "-x8V1sE9WLc",
+        "itemId": "Atc9VPrTp7Q",
         "playback": {
           "mode": "external",
           "provider": "youtube",
           "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc"
+          "url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q"
         },
         "recommendations": [
           {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50996897",
-            "id": "hn-50996897",
+            "discussionUrl": "https://news.ycombinator.com/item?id=51012027",
+            "id": "hn-51012027",
             "kind": "community",
             "publisher": {
               "name": "Hacker News",
@@ -77,24 +77,66 @@
             "recommendationBasis": "mention",
             "sourceUrl": "https://news.ycombinator.com/",
             "startSeconds": 0,
-            "upstreamItemId": "50996897",
+            "upstreamItemId": "51012027",
             "upstreamPublishedAt": {
               "precision": "exact",
-              "value": "2026-12-21T20:35:49Z"
+              "value": "2026-12-22T19:38:56Z"
             }
           }
         ],
         "revision": 1,
-        "sortAt": "2026-12-21T20:35:49Z",
+        "sortAt": "2026-12-22T19:38:56Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50996897. Not a verified endorsement.",
-      "date_published": "2026-12-21T20:35:49Z",
-      "external_url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/-x8V1sE9WLc/",
-      "image": "https://i.ytimg.com/vi/-x8V1sE9WLc/hqdefault.jpg",
-      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/-x8V1sE9WLc/"
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51012027. Not a verified endorsement.",
+      "date_published": "2026-12-22T19:38:56Z",
+      "external_url": "https://www.youtube.com/watch?v=Atc9VPrTp7Q",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/Atc9VPrTp7Q/",
+      "image": "https://i.ytimg.com/vi/Atc9VPrTp7Q/hqdefault.jpg",
+      "title": "Starship Flight 16 catch [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/Atc9VPrTp7Q/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:8_8XxPhEukA",
+        "dateBasis": "publication",
+        "itemId": "8_8XxPhEukA",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=8_8XxPhEukA"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=51010661",
+            "id": "hn-51010661",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "51010661",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-22T18:07:13Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-22T18:07:13Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51010661. Not a verified endorsement.",
+      "date_published": "2026-12-22T18:07:13Z",
+      "external_url": "https://www.youtube.com/watch?v=8_8XxPhEukA",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/8_8XxPhEukA/",
+      "image": "https://i.ytimg.com/vi/8_8XxPhEukA/hqdefault.jpg",
+      "title": "The Legend of Zelda – Official Trailer [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/8_8XxPhEukA/"
     },
     {
       "_retoob": {
@@ -137,48 +179,6 @@
       "image": "https://i.ytimg.com/vi/A2WoI4e50XU/hqdefault.jpg",
       "title": "We Investigated Modern Slavery for 4 Years. It's Worse [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/A2WoI4e50XU/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:UyCY_q9NUEo",
-        "dateBasis": "publication",
-        "itemId": "UyCY_q9NUEo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=UyCY_q9NUEo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50985313",
-            "id": "hn-50985313",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50985313",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-21T03:50:09Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-21T03:50:09Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50985313. Not a verified endorsement.",
-      "date_published": "2026-12-21T03:50:09Z",
-      "external_url": "https://www.youtube.com/watch?v=UyCY_q9NUEo",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/UyCY_q9NUEo/",
-      "image": "https://i.ytimg.com/vi/UyCY_q9NUEo/hqdefault.jpg",
-      "title": "The downfall of Anna's Archive is fishy [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/UyCY_q9NUEo/"
     },
     {
       "_retoob": {
