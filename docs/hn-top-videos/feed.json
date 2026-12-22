@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 9,
+    "itemCount": 8,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 86,
+    "revision": 87,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:-x8V1sE9WLc",
+        "dateBasis": "publication",
+        "itemId": "-x8V1sE9WLc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=-x8V1sE9WLc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50996897",
+            "id": "hn-50996897",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50996897",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T20:35:49Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T20:35:49Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50996897. Not a verified endorsement.",
+      "date_published": "2026-12-21T20:35:49Z",
+      "external_url": "https://www.youtube.com/watch?v=-x8V1sE9WLc",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/-x8V1sE9WLc/",
+      "image": "https://i.ytimg.com/vi/-x8V1sE9WLc/hqdefault.jpg",
+      "title": "Anthropic Just Exposed the Whole AI Shitshow [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/-x8V1sE9WLc/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:A2WoI4e50XU",
@@ -40,30 +82,13 @@
               "precision": "exact",
               "value": "2026-12-21T09:02:41Z"
             }
-          },
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50982251",
-            "id": "hn-50982251",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50982251",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-20T21:57:23Z"
-            }
           }
         ],
-        "revision": 1,
+        "revision": 2,
         "sortAt": "2026-12-21T09:02:41Z",
         "version": 1
       },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50987861. Not a verified endorsement.\n\nImported Hacker News mention: https://news.ycombinator.com/item?id=50982251. Not a verified endorsement.",
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50987861. Not a verified endorsement.",
       "date_published": "2026-12-21T09:02:41Z",
       "external_url": "https://www.youtube.com/watch?v=A2WoI4e50XU",
       "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/A2WoI4e50XU/",
@@ -154,107 +179,6 @@
       "image": "https://i.ytimg.com/vi/UyCY_q9NUEo/hqdefault.jpg",
       "title": "The downfall of Anna's Archive is fishy [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/UyCY_q9NUEo/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:i0Su6MQBm0E",
-        "dateBasis": "publication",
-        "itemId": "i0Su6MQBm0E",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=i0Su6MQBm0E"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50981244",
-            "id": "hn-50981244",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50981244",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-20T20:24:51Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-20T20:24:51Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50981244. Not a verified endorsement.",
-      "date_published": "2026-12-20T20:24:51Z",
-      "external_url": "https://www.youtube.com/watch?v=i0Su6MQBm0E",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/i0Su6MQBm0E/",
-      "image": "https://i.ytimg.com/vi/i0Su6MQBm0E/hqdefault.jpg",
-      "title": "Help I've been hacked (The Hoof GP on YouTube) [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/i0Su6MQBm0E/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:5Xhs11FMI0w",
-        "dateBasis": "publication",
-        "itemId": "5Xhs11FMI0w",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50975916",
-            "id": "hn-50975916",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50975916",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-20T11:56:08Z"
-            }
-          },
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50973035",
-            "id": "hn-50973035",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50973035",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-20T03:12:12Z"
-            }
-          }
-        ],
-        "revision": 2,
-        "sortAt": "2026-12-20T11:56:08Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50975916. Not a verified endorsement.\n\nImported Hacker News mention: https://news.ycombinator.com/item?id=50973035. Not a verified endorsement.",
-      "date_published": "2026-12-20T11:56:08Z",
-      "external_url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/5Xhs11FMI0w/",
-      "image": "https://i.ytimg.com/vi/5Xhs11FMI0w/hqdefault.jpg",
-      "title": "Adobe Must Die [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/5Xhs11FMI0w/"
     },
     {
       "_retoob": {
