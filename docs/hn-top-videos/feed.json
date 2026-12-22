@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 8,
+    "itemCount": 9,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 87,
+    "revision": 88,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:0alUVbKHQbw",
+        "dateBasis": "publication",
+        "itemId": "0alUVbKHQbw",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=0alUVbKHQbw"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50999254",
+            "id": "hn-50999254",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50999254",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T23:37:55Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T23:37:55Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50999254. Not a verified endorsement.",
+      "date_published": "2026-12-21T23:37:55Z",
+      "external_url": "https://www.youtube.com/watch?v=0alUVbKHQbw",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/0alUVbKHQbw/",
+      "image": "https://i.ytimg.com/vi/0alUVbKHQbw/hqdefault.jpg",
+      "title": "Rex: The First Non-Terminal Blocks [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/0alUVbKHQbw/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:-x8V1sE9WLc",
@@ -98,48 +140,6 @@
     },
     {
       "_retoob": {
-        "contentKey": "youtube:VCc0MMd1SWw",
-        "dateBasis": "publication",
-        "itemId": "VCc0MMd1SWw",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=VCc0MMd1SWw"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=50985969",
-            "id": "hn-50985969",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "50985969",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-21T05:05:39Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-21T05:05:39Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50985969. Not a verified endorsement.",
-      "date_published": "2026-12-21T05:05:39Z",
-      "external_url": "https://www.youtube.com/watch?v=VCc0MMd1SWw",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/VCc0MMd1SWw/",
-      "image": "https://i.ytimg.com/vi/VCc0MMd1SWw/hqdefault.jpg",
-      "title": "The Scam of AI \"Demand\" [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/VCc0MMd1SWw/"
-    },
-    {
-      "_retoob": {
         "contentKey": "youtube:UyCY_q9NUEo",
         "dateBasis": "publication",
         "itemId": "UyCY_q9NUEo",
@@ -179,6 +179,48 @@
       "image": "https://i.ytimg.com/vi/UyCY_q9NUEo/hqdefault.jpg",
       "title": "The downfall of Anna's Archive is fishy [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/UyCY_q9NUEo/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:4_C30Rx6row",
+        "dateBasis": "publication",
+        "itemId": "4_C30Rx6row",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=4_C30Rx6row"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=50983711",
+            "id": "hn-50983711",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "50983711",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-21T00:48:09Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-21T00:48:09Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=50983711. Not a verified endorsement.",
+      "date_published": "2026-12-21T00:48:09Z",
+      "external_url": "https://www.youtube.com/watch?v=4_C30Rx6row",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/4_C30Rx6row/",
+      "image": "https://i.ytimg.com/vi/4_C30Rx6row/hqdefault.jpg",
+      "title": "A Plan 9-Style OS on a Teensy, and My Plan to Make It a Phone [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/4_C30Rx6row/"
     },
     {
       "_retoob": {
