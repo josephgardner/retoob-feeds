@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 119,
+    "itemCount": 121,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 40,
+    "revision": 41,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:J7-0pas72KI",
+        "dateBasis": "publication",
+        "itemId": "J7-0pas72KI",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=J7-0pas72KI"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/some-recent-links-from-the-inbox",
+            "id": "rss-917d9171a6bcbd671ede9f7a16157e96",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-23:50219",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-23T23:30:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-23T23:30:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/some-recent-links-from-the-inbox. Not a verified endorsement.",
+      "date_published": "2026-12-23T23:30:00Z",
+      "external_url": "https://www.youtube.com/watch?v=J7-0pas72KI",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/J7-0pas72KI/",
+      "image": "https://i.ytimg.com/vi/J7-0pas72KI/hqdefault.jpg",
+      "title": "Some Recent Links From the Inbox",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/J7-0pas72KI/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:nij2SeF120M",
+        "dateBasis": "publication",
+        "itemId": "nij2SeF120M",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=nij2SeF120M"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/0050220-heres-the-trailer",
+            "id": "rss-f044f89835b55d27e604f6511113e13c",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-23:50220",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-23T22:16:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-23T22:16:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/0050220-heres-the-trailer. Not a verified endorsement.",
+      "date_published": "2026-12-23T22:16:00Z",
+      "external_url": "https://www.youtube.com/watch?v=nij2SeF120M",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/nij2SeF120M/",
+      "image": "https://i.ytimg.com/vi/nij2SeF120M/hqdefault.jpg",
+      "title": "There’s a live-action The Legend of Zelda movie coming...",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/nij2SeF120M/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:i9mnL6QGebs",
