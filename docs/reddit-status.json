@@ -1,14 +1,14 @@
 {
-  "checkedAt": "2026-12-24T06:40:46Z",
+  "checkedAt": "2026-12-24T14:21:24Z",
   "configuredCommunities": 12,
   "provider": "https://arctic-shift.photon-reddit.com",
   "providerPauseUntil": 1798180846,
   "publicationEnabled": true,
-  "requestsThisRun": 2,
+  "requestsThisRun": 0,
   "scheduledIntervalHours": 6,
   "sources": [
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "http_500",
       "errorContext": {
@@ -21,7 +21,7 @@
       "lastSuccessAt": 1797869246,
       "newestRetainedSubmissionAt": 1797530493,
       "nextDueAt": 1798180846,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 526,
       "subreddit": "videos",
@@ -71,7 +71,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": true,
+      "attemptedThisRun": false,
       "backfillComplete": false,
       "error": "upstream_unavailable",
       "errorContext": {
@@ -82,7 +82,7 @@
       "lastSuccessAt": 1797869246,
       "newestRetainedSubmissionAt": 1797530647,
       "nextDueAt": 1798180846,
-      "requestsThisRun": 1,
+      "requestsThisRun": 0,
       "retainedMedia": 500,
       "retainedPosts": 525,
       "subreddit": "lectures",
@@ -260,5 +260,5 @@
   ],
   "successfulSourcesThisRun": 0,
   "lastSuccessfulRefreshAt": "2026-12-22T14:34:35Z",
-  "lastAttemptAt": "2026-12-24T06:40:50Z"
+  "lastAttemptAt": "2026-12-24T14:21:30Z"
 }
