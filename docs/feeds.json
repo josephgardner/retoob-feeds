@@ -267,12 +267,12 @@
       "scheduledIntervalHours": 6
     },
     "reddit": {
-      "checkedAt": "2026-12-25T06:55:53Z",
+      "checkedAt": "2026-12-25T18:59:04Z",
       "configuredCommunities": 12,
       "provider": "https://arctic-shift.photon-reddit.com",
       "providerPauseUntil": 1798268153,
       "publicationEnabled": true,
-      "requestsThisRun": 2,
+      "requestsThisRun": 0,
       "scheduledIntervalHours": 6,
       "sources": [
         {
@@ -400,7 +400,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -413,7 +413,7 @@
           "lastSuccessAt": 1797869246,
           "newestRetainedSubmissionAt": 1797528620,
           "nextDueAt": 1798268153,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 519,
           "subreddit": "musicvideos",
@@ -421,7 +421,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "upstream_unavailable",
           "errorContext": {
@@ -432,7 +432,7 @@
           "lastSuccessAt": 1797869246,
           "newestRetainedSubmissionAt": 1797510741,
           "nextDueAt": 1798268153,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 543,
           "subreddit": "youtubehaiku",
@@ -526,7 +526,7 @@
       ],
       "successfulSourcesThisRun": 0,
       "lastSuccessfulRefreshAt": "2026-12-22T14:34:35Z",
-      "lastAttemptAt": "2026-12-25T06:56:00Z"
+      "lastAttemptAt": "2026-12-25T18:59:09Z"
     },
     "rss": {
       "cards": 122,
