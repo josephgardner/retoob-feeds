@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-24T23:14:12Z",
+  "checkedAt": "2026-12-25T06:55:53Z",
   "configuredCommunities": 12,
   "provider": "https://arctic-shift.photon-reddit.com",
-  "providerPauseUntil": 1798180846,
+  "providerPauseUntil": 1798268153,
   "publicationEnabled": true,
-  "requestsThisRun": 0,
+  "requestsThisRun": 2,
   "scheduledIntervalHours": 6,
   "sources": [
     {
@@ -132,28 +132,7 @@
       "unavailableMedia": 0
     },
     {
-      "attemptedThisRun": false,
-      "backfillComplete": false,
-      "error": "http_500",
-      "errorContext": {
-        "endpoint": "/api/posts/ids",
-        "httpStatus": 500,
-        "message": "Technical difficulties",
-        "requestedRecords": 100
-      },
-      "initialized": true,
-      "lastSuccessAt": 1797869246,
-      "newestRetainedSubmissionAt": 1797528620,
-      "nextDueAt": 1798093051,
-      "requestsThisRun": 0,
-      "retainedMedia": 500,
-      "retainedPosts": 519,
-      "subreddit": "musicvideos",
-      "supportedMedia": 500,
-      "unavailableMedia": 0
-    },
-    {
-      "attemptedThisRun": false,
+      "attemptedThisRun": true,
       "backfillComplete": false,
       "error": "http_500",
       "errorContext": {
@@ -164,9 +143,28 @@
       },
       "initialized": true,
       "lastSuccessAt": 1797869246,
+      "newestRetainedSubmissionAt": 1797528620,
+      "nextDueAt": 1798268153,
+      "requestsThisRun": 1,
+      "retainedMedia": 500,
+      "retainedPosts": 519,
+      "subreddit": "musicvideos",
+      "supportedMedia": 500,
+      "unavailableMedia": 0
+    },
+    {
+      "attemptedThisRun": true,
+      "backfillComplete": false,
+      "error": "upstream_unavailable",
+      "errorContext": {
+        "endpoint": "/api/posts/search",
+        "requestedRecords": 50
+      },
+      "initialized": true,
+      "lastSuccessAt": 1797869246,
       "newestRetainedSubmissionAt": 1797510741,
-      "nextDueAt": 1798093051,
-      "requestsThisRun": 0,
+      "nextDueAt": 1798268153,
+      "requestsThisRun": 1,
       "retainedMedia": 500,
       "retainedPosts": 543,
       "subreddit": "youtubehaiku",
@@ -260,5 +258,5 @@
   ],
   "successfulSourcesThisRun": 0,
   "lastSuccessfulRefreshAt": "2026-12-22T14:34:35Z",
-  "lastAttemptAt": "2026-12-24T23:14:17Z"
+  "lastAttemptAt": "2026-12-25T06:56:00Z"
 }
