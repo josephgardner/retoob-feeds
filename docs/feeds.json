@@ -267,12 +267,12 @@
       "scheduledIntervalHours": 6
     },
     "reddit": {
-      "checkedAt": "2026-12-26T06:35:07Z",
+      "checkedAt": "2026-12-26T13:41:05Z",
       "configuredCommunities": 12,
       "provider": "https://arctic-shift.photon-reddit.com",
-      "providerPauseUntil": 1798268153,
+      "providerPauseUntil": 1798378865,
       "publicationEnabled": true,
-      "requestsThisRun": 0,
+      "requestsThisRun": 2,
       "scheduledIntervalHours": 6,
       "sources": [
         {
@@ -461,7 +461,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": false,
+          "attemptedThisRun": true,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -473,8 +473,8 @@
           "initialized": true,
           "lastSuccessAt": 1797869246,
           "newestRetainedSubmissionAt": 1797530863,
-          "nextDueAt": 1798093051,
-          "requestsThisRun": 0,
+          "nextDueAt": 1798378865,
+          "requestsThisRun": 1,
           "retainedMedia": 500,
           "retainedPosts": 506,
           "subreddit": "beamazed",
@@ -482,20 +482,18 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": false,
+          "attemptedThisRun": true,
           "backfillComplete": false,
-          "error": "http_500",
+          "error": "upstream_unavailable",
           "errorContext": {
             "endpoint": "/api/posts/search",
-            "httpStatus": 500,
-            "message": "Technical difficulties",
             "requestedRecords": 50
           },
           "initialized": true,
           "lastSuccessAt": 1797869246,
           "newestRetainedSubmissionAt": 1797529798,
-          "nextDueAt": 1798093051,
-          "requestsThisRun": 0,
+          "nextDueAt": 1798378865,
+          "requestsThisRun": 1,
           "retainedMedia": 500,
           "retainedPosts": 500,
           "subreddit": "damnthatsinteresting",
@@ -526,7 +524,7 @@
       ],
       "successfulSourcesThisRun": 0,
       "lastSuccessfulRefreshAt": "2026-12-22T14:34:35Z",
-      "lastAttemptAt": "2026-12-26T06:35:12Z"
+      "lastAttemptAt": "2026-12-26T13:41:11Z"
     },
     "rss": {
       "cards": 122,
