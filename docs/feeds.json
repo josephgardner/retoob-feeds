@@ -267,12 +267,12 @@
       "scheduledIntervalHours": 6
     },
     "reddit": {
-      "checkedAt": "2026-12-26T13:41:05Z",
+      "checkedAt": "2026-12-26T22:23:59Z",
       "configuredCommunities": 12,
       "provider": "https://arctic-shift.photon-reddit.com",
       "providerPauseUntil": 1798378865,
       "publicationEnabled": true,
-      "requestsThisRun": 2,
+      "requestsThisRun": 0,
       "scheduledIntervalHours": 6,
       "sources": [
         {
@@ -461,7 +461,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -474,7 +474,7 @@
           "lastSuccessAt": 1797869246,
           "newestRetainedSubmissionAt": 1797530863,
           "nextDueAt": 1798378865,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 506,
           "subreddit": "beamazed",
@@ -482,7 +482,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "upstream_unavailable",
           "errorContext": {
@@ -493,7 +493,7 @@
           "lastSuccessAt": 1797869246,
           "newestRetainedSubmissionAt": 1797529798,
           "nextDueAt": 1798378865,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 500,
           "subreddit": "damnthatsinteresting",
@@ -524,7 +524,7 @@
       ],
       "successfulSourcesThisRun": 0,
       "lastSuccessfulRefreshAt": "2026-12-22T14:34:35Z",
-      "lastAttemptAt": "2026-12-26T13:41:11Z"
+      "lastAttemptAt": "2026-12-26T22:24:03Z"
     },
     "rss": {
       "cards": 122,
