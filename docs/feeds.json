@@ -267,12 +267,12 @@
       "scheduledIntervalHours": 6
     },
     "reddit": {
-      "checkedAt": "2026-12-27T13:55:39Z",
+      "checkedAt": "2026-12-27T22:39:07Z",
       "configuredCommunities": 12,
       "provider": "https://arctic-shift.photon-reddit.com",
       "providerPauseUntil": 1798466139,
       "publicationEnabled": true,
-      "requestsThisRun": 5,
+      "requestsThisRun": 0,
       "scheduledIntervalHours": 6,
       "sources": [
         {
@@ -297,7 +297,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -310,7 +310,7 @@
           "lastSuccessAt": 1797803752,
           "newestRetainedSubmissionAt": 1797520976,
           "nextDueAt": 1798466139,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 586,
           "subreddit": "documentaries",
@@ -318,7 +318,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -331,7 +331,7 @@
           "lastSuccessAt": 1797950054,
           "newestRetainedSubmissionAt": 1797171278,
           "nextDueAt": 1798466139,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 582,
           "subreddit": "artisanvideos",
@@ -358,7 +358,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -371,7 +371,7 @@
           "lastSuccessAt": 1797833687,
           "newestRetainedSubmissionAt": 1797528456,
           "nextDueAt": 1798466139,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 518,
           "subreddit": "deepintoyoutube",
@@ -379,7 +379,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "upstream_unavailable",
           "errorContext": {
@@ -390,7 +390,7 @@
           "lastSuccessAt": 1797833687,
           "newestRetainedSubmissionAt": 1797485966,
           "nextDueAt": 1798466139,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 540,
           "subreddit": "obscuremedia",
@@ -499,7 +499,7 @@
           "unavailableMedia": 0
         },
         {
-          "attemptedThisRun": true,
+          "attemptedThisRun": false,
           "backfillComplete": false,
           "error": "http_500",
           "errorContext": {
@@ -512,7 +512,7 @@
           "lastSuccessAt": 1797833687,
           "newestRetainedSubmissionAt": 1797525904,
           "nextDueAt": 1798466139,
-          "requestsThisRun": 1,
+          "requestsThisRun": 0,
           "retainedMedia": 500,
           "retainedPosts": 532,
           "subreddit": "mealtimevideos",
@@ -522,7 +522,7 @@
       ],
       "successfulSourcesThisRun": 0,
       "lastSuccessfulRefreshAt": "2026-12-22T14:34:35Z",
-      "lastAttemptAt": "2026-12-27T13:55:46Z"
+      "lastAttemptAt": "2026-12-27T22:39:12Z"
     },
     "rss": {
       "cards": 122,
