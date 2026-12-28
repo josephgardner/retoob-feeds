@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 8,
+    "itemCount": 3,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 104,
+    "revision": 105,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,174 +12,6 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
-    {
-      "_retoob": {
-        "contentKey": "youtube:1iT2IlCkCE8",
-        "dateBasis": "publication",
-        "itemId": "1iT2IlCkCE8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=1iT2IlCkCE8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51081299",
-            "id": "hn-51081299",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51081299",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-28T03:25:45Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-28T03:25:45Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51081299. Not a verified endorsement.",
-      "date_published": "2026-12-28T03:25:45Z",
-      "external_url": "https://www.youtube.com/watch?v=1iT2IlCkCE8",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/1iT2IlCkCE8/",
-      "image": "https://i.ytimg.com/vi/1iT2IlCkCE8/hqdefault.jpg",
-      "title": "Meredith Whittaker explains risks of Agentic AI [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/1iT2IlCkCE8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:33vso3WumjI",
-        "dateBasis": "publication",
-        "itemId": "33vso3WumjI",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=33vso3WumjI"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51080841",
-            "id": "hn-51080841",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51080841",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-28T02:33:00Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-28T02:33:00Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51080841. Not a verified endorsement.",
-      "date_published": "2026-12-28T02:33:00Z",
-      "external_url": "https://www.youtube.com/watch?v=33vso3WumjI",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/33vso3WumjI/",
-      "image": "https://i.ytimg.com/vi/33vso3WumjI/hqdefault.jpg",
-      "title": "Star Trek's Most Inventive Episode",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/33vso3WumjI/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:kjMS5bSsTgc",
-        "dateBasis": "publication",
-        "itemId": "kjMS5bSsTgc",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=kjMS5bSsTgc"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51079656",
-            "id": "hn-51079656",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51079656",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-27T23:55:24Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-27T23:55:24Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51079656. Not a verified endorsement.",
-      "date_published": "2026-12-27T23:55:24Z",
-      "external_url": "https://www.youtube.com/watch?v=kjMS5bSsTgc",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/kjMS5bSsTgc/",
-      "image": "https://i.ytimg.com/vi/kjMS5bSsTgc/hqdefault.jpg",
-      "title": "Red Alert 2 in Full 3D – Teaser Trailer [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/kjMS5bSsTgc/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:DAMiS2PGTEE",
-        "dateBasis": "publication",
-        "itemId": "DAMiS2PGTEE",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=DAMiS2PGTEE"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51079135",
-            "id": "hn-51079135",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51079135",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-27T22:54:17Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-27T22:54:17Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51079135. Not a verified endorsement.",
-      "date_published": "2026-12-27T22:54:17Z",
-      "external_url": "https://www.youtube.com/watch?v=DAMiS2PGTEE",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/DAMiS2PGTEE/",
-      "image": "https://i.ytimg.com/vi/DAMiS2PGTEE/hqdefault.jpg",
-      "title": "Inigo Quilez – Coding a procedural brick tower (SDF)",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/DAMiS2PGTEE/"
-    },
     {
       "_retoob": {
         "contentKey": "youtube:ILOnf8ZRgcY",
@@ -221,48 +53,6 @@
       "image": "https://i.ytimg.com/vi/ILOnf8ZRgcY/hqdefault.jpg",
       "title": "PlayStation's new policy allows AI training on player-data and no opt out [video",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/ILOnf8ZRgcY/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:WHIRZWgNsHo",
-        "dateBasis": "publication",
-        "itemId": "WHIRZWgNsHo",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=WHIRZWgNsHo"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51066902",
-            "id": "hn-51066902",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51066902",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-26T21:27:34Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-26T21:27:34Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51066902. Not a verified endorsement.",
-      "date_published": "2026-12-26T21:27:34Z",
-      "external_url": "https://www.youtube.com/watch?v=WHIRZWgNsHo",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/WHIRZWgNsHo/",
-      "image": "https://i.ytimg.com/vi/WHIRZWgNsHo/hqdefault.jpg",
-      "title": "How Coding with AI Made Me a Dumber Software Engineer",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/WHIRZWgNsHo/"
     },
     {
       "_retoob": {
