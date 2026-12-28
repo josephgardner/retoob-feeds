@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 122,
+    "itemCount": 123,
     "listId": "rss-kottke",
     "publicationEpoch": "rss-kottke-v1",
-    "revision": 42,
+    "revision": 43,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,48 @@
   "feed_url": "https://algoplay.com/retoob-feeds/rss-kottke/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/rss-kottke/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:dDtgXDHSN6g",
+        "dateBasis": "publication",
+        "itemId": "dDtgXDHSN6g",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=dDtgXDHSN6g"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://kottke.org/26/12/secretly-recorded-louis-armstrong-concert-now-out-as-an-album",
+            "id": "rss-28ae0c12fb1cac9f4be8d204507513d5",
+            "kind": "feed",
+            "publisher": {
+              "name": "Kottke",
+              "url": "https://kottke.org/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://kottke.org/",
+            "startSeconds": 0,
+            "upstreamItemId": "tag:kottke.org,2026-12-28:50226",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-28T15:30:00Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-28T15:30:00Z",
+        "version": 1
+      },
+      "content_text": "Imported Kottke mention: https://kottke.org/26/12/secretly-recorded-louis-armstrong-concert-now-out-as-an-album. Not a verified endorsement.",
+      "date_published": "2026-12-28T15:30:00Z",
+      "external_url": "https://www.youtube.com/watch?v=dDtgXDHSN6g",
+      "id": "https://algoplay.com/retoob-feeds/rss-kottke/items/dDtgXDHSN6g/",
+      "image": "https://i.ytimg.com/vi/dDtgXDHSN6g/hqdefault.jpg",
+      "title": "Secretly Recorded Louis Armstrong Concert Now Out as an Album",
+      "url": "https://algoplay.com/retoob-feeds/rss-kottke/items/dDtgXDHSN6g/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:J7-0pas72KI",
