@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 3,
+    "itemCount": 5,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 107,
+    "revision": 108,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,90 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:E0KVozPoZOc",
+        "dateBasis": "publication",
+        "itemId": "E0KVozPoZOc",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=E0KVozPoZOc"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=51120028",
+            "id": "hn-51120028",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "51120028",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-30T15:31:47Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-30T15:31:47Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51120028. Not a verified endorsement.",
+      "date_published": "2026-12-30T15:31:47Z",
+      "external_url": "https://www.youtube.com/watch?v=E0KVozPoZOc",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/E0KVozPoZOc/",
+      "image": "https://i.ytimg.com/vi/E0KVozPoZOc/hqdefault.jpg",
+      "title": "Don't Mess with Cuba – The CIA Learned That the Hard Way – Episode 51 [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/E0KVozPoZOc/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:JqJ159pngY8",
+        "dateBasis": "publication",
+        "itemId": "JqJ159pngY8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=JqJ159pngY8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=51118309",
+            "id": "hn-51118309",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "51118309",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2026-12-30T12:53:45Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2026-12-30T12:53:45Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51118309. Not a verified endorsement.",
+      "date_published": "2026-12-30T12:53:45Z",
+      "external_url": "https://www.youtube.com/watch?v=JqJ159pngY8",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/JqJ159pngY8/",
+      "image": "https://i.ytimg.com/vi/JqJ159pngY8/hqdefault.jpg",
+      "title": "1986: Email – The Perfect Tech for the Jet Set – Micro Live – BBC Archives",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/JqJ159pngY8/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:X0w_iz7OM_o",
