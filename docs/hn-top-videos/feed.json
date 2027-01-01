@@ -1,9 +1,9 @@
 {
   "_retoob": {
-    "itemCount": 7,
+    "itemCount": 5,
     "listId": "hn-top-videos",
     "publicationEpoch": "hn-top-videos-20261105",
-    "revision": 111,
+    "revision": 112,
     "schema": "https://algoplay.com/retoob-feeds/schemas/retoob-feed-v1.schema.json",
     "semantics": "snapshot",
     "version": 1
@@ -12,6 +12,132 @@
   "feed_url": "https://algoplay.com/retoob-feeds/hn-top-videos/feed.json",
   "home_page_url": "https://algoplay.com/retoob-feeds/hn-top-videos/",
   "items": [
+    {
+      "_retoob": {
+        "contentKey": "youtube:evstzzv_ZjU",
+        "dateBasis": "publication",
+        "itemId": "evstzzv_ZjU",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=evstzzv_ZjU"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=51148112",
+            "id": "hn-51148112",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "51148112",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2027-01-01T16:00:44Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2027-01-01T16:00:44Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51148112. Not a verified endorsement.",
+      "date_published": "2027-01-01T16:00:44Z",
+      "external_url": "https://www.youtube.com/watch?v=evstzzv_ZjU",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/evstzzv_ZjU/",
+      "image": "https://i.ytimg.com/vi/evstzzv_ZjU/hqdefault.jpg",
+      "title": "If Coding Is Solved, Why Does It Suck Now? [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/evstzzv_ZjU/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:u4XSH6x8Kd8",
+        "dateBasis": "publication",
+        "itemId": "u4XSH6x8Kd8",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=u4XSH6x8Kd8"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=51148026",
+            "id": "hn-51148026",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "51148026",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2027-01-01T15:52:49Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2027-01-01T15:52:49Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51148026. Not a verified endorsement.",
+      "date_published": "2027-01-01T15:52:49Z",
+      "external_url": "https://www.youtube.com/watch?v=u4XSH6x8Kd8",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/u4XSH6x8Kd8/",
+      "image": "https://i.ytimg.com/vi/u4XSH6x8Kd8/hqdefault.jpg",
+      "title": "When the system makes things worse for everyone [video]",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/u4XSH6x8Kd8/"
+    },
+    {
+      "_retoob": {
+        "contentKey": "youtube:eo3Nnk1qKXY",
+        "dateBasis": "publication",
+        "itemId": "eo3Nnk1qKXY",
+        "playback": {
+          "mode": "external",
+          "provider": "youtube",
+          "startSeconds": 0,
+          "url": "https://www.youtube.com/watch?v=eo3Nnk1qKXY"
+        },
+        "recommendations": [
+          {
+            "discussionUrl": "https://news.ycombinator.com/item?id=51145247",
+            "id": "hn-51145247",
+            "kind": "community",
+            "publisher": {
+              "name": "Hacker News",
+              "url": "https://news.ycombinator.com/"
+            },
+            "recommendationBasis": "mention",
+            "sourceUrl": "https://news.ycombinator.com/",
+            "startSeconds": 0,
+            "upstreamItemId": "51145247",
+            "upstreamPublishedAt": {
+              "precision": "exact",
+              "value": "2027-01-01T10:53:30Z"
+            }
+          }
+        ],
+        "revision": 1,
+        "sortAt": "2027-01-01T10:53:30Z",
+        "version": 1
+      },
+      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51145247. Not a verified endorsement.",
+      "date_published": "2027-01-01T10:53:30Z",
+      "external_url": "https://www.youtube.com/watch?v=eo3Nnk1qKXY",
+      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/eo3Nnk1qKXY/",
+      "image": "https://i.ytimg.com/vi/eo3Nnk1qKXY/hqdefault.jpg",
+      "title": "Mattarella (president of Italian Republic) end of year speech on AI (4:54-6:00)",
+      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/eo3Nnk1qKXY/"
+    },
     {
       "_retoob": {
         "contentKey": "youtube:LBdsGnrhres",
@@ -56,132 +182,6 @@
     },
     {
       "_retoob": {
-        "contentKey": "youtube:RDQ47ujYMxQ",
-        "dateBasis": "publication",
-        "itemId": "RDQ47ujYMxQ",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=RDQ47ujYMxQ"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51141638",
-            "id": "hn-51141638",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51141638",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2027-01-01T01:51:55Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2027-01-01T01:51:55Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51141638. Not a verified endorsement.",
-      "date_published": "2027-01-01T01:51:55Z",
-      "external_url": "https://www.youtube.com/watch?v=RDQ47ujYMxQ",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/RDQ47ujYMxQ/",
-      "image": "https://i.ytimg.com/vi/RDQ47ujYMxQ/hqdefault.jpg",
-      "title": "Remember the Illegal Cable Box? This Is How It Ended [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/RDQ47ujYMxQ/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:izqHdwMnU7g",
-        "dateBasis": "publication",
-        "itemId": "izqHdwMnU7g",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=izqHdwMnU7g"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51140858",
-            "id": "hn-51140858",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51140858",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2027-01-01T00:36:39Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2027-01-01T00:36:39Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51140858. Not a verified endorsement.",
-      "date_published": "2027-01-01T00:36:39Z",
-      "external_url": "https://www.youtube.com/watch?v=izqHdwMnU7g",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/izqHdwMnU7g/",
-      "image": "https://i.ytimg.com/vi/izqHdwMnU7g/hqdefault.jpg",
-      "title": "DIY \"Mainframe\" computer with eight Z80 / Z180 CPUs [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/izqHdwMnU7g/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:KdCq9suNQmk",
-        "dateBasis": "publication",
-        "itemId": "KdCq9suNQmk",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=KdCq9suNQmk"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51138303",
-            "id": "hn-51138303",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51138303",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-31T20:21:18Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-31T20:21:18Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51138303. Not a verified endorsement.",
-      "date_published": "2026-12-31T20:21:18Z",
-      "external_url": "https://www.youtube.com/watch?v=KdCq9suNQmk",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/KdCq9suNQmk/",
-      "image": "https://i.ytimg.com/vi/KdCq9suNQmk/hqdefault.jpg",
-      "title": "Optimus Gen 3 Soccer [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/KdCq9suNQmk/"
-    },
-    {
-      "_retoob": {
         "contentKey": "youtube:QdqXwaX1sqg",
         "dateBasis": "publication",
         "itemId": "QdqXwaX1sqg",
@@ -221,90 +221,6 @@
       "image": "https://i.ytimg.com/vi/QdqXwaX1sqg/hqdefault.jpg",
       "title": "Optimus Gen 3 plays soccer [video]",
       "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/QdqXwaX1sqg/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:y982L9vAwN8",
-        "dateBasis": "publication",
-        "itemId": "y982L9vAwN8",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=y982L9vAwN8"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51136552",
-            "id": "hn-51136552",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51136552",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-31T18:15:24Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-31T18:15:24Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51136552. Not a verified endorsement.",
-      "date_published": "2026-12-31T18:15:24Z",
-      "external_url": "https://www.youtube.com/watch?v=y982L9vAwN8",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/y982L9vAwN8/",
-      "image": "https://i.ytimg.com/vi/y982L9vAwN8/hqdefault.jpg",
-      "title": "Anthropic keeps on chugging, includes spyware in Claude Desktop [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/y982L9vAwN8/"
-    },
-    {
-      "_retoob": {
-        "contentKey": "youtube:HjKRaty1dU4",
-        "dateBasis": "publication",
-        "itemId": "HjKRaty1dU4",
-        "playback": {
-          "mode": "external",
-          "provider": "youtube",
-          "startSeconds": 0,
-          "url": "https://www.youtube.com/watch?v=HjKRaty1dU4"
-        },
-        "recommendations": [
-          {
-            "discussionUrl": "https://news.ycombinator.com/item?id=51123829",
-            "id": "hn-51123829",
-            "kind": "community",
-            "publisher": {
-              "name": "Hacker News",
-              "url": "https://news.ycombinator.com/"
-            },
-            "recommendationBasis": "mention",
-            "sourceUrl": "https://news.ycombinator.com/",
-            "startSeconds": 0,
-            "upstreamItemId": "51123829",
-            "upstreamPublishedAt": {
-              "precision": "exact",
-              "value": "2026-12-30T20:20:51Z"
-            }
-          }
-        ],
-        "revision": 1,
-        "sortAt": "2026-12-30T20:20:51Z",
-        "version": 1
-      },
-      "content_text": "Imported Hacker News mention: https://news.ycombinator.com/item?id=51123829. Not a verified endorsement.",
-      "date_published": "2026-12-30T20:20:51Z",
-      "external_url": "https://www.youtube.com/watch?v=HjKRaty1dU4",
-      "id": "https://algoplay.com/retoob-feeds/hn-top-videos/items/HjKRaty1dU4/",
-      "image": "https://i.ytimg.com/vi/HjKRaty1dU4/hqdefault.jpg",
-      "title": "AI Memorized the Internet. That's Not Intelligence. – Yann LeCun [video]",
-      "url": "https://algoplay.com/retoob-feeds/hn-top-videos/items/HjKRaty1dU4/"
     }
   ],
   "title": "Top on HN",
